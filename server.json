@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.CodeWever/wever-labs-products",
-  "description": "899 main tools, 882 production tools for agents, 197 free tools; Base USDC x402, shared free tier.",
+  "description": "907 main tools, 890 production tools for agents, 199 free tools; Base USDC x402, shared free tier.",
   "title": "Wever Labs Agent Products",
   "repository": {
     "url": "https://github.com/CodeWever/wever-labs-mcp-registry",
     "source": "github"
   },
-  "version": "0.8.2-registry.81",
+  "version": "0.8.2-registry.82",
   "websiteUrl": "https://weverlabs.com",
   "icons": [
     {
