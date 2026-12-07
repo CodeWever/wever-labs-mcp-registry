@@ -23,7 +23,7 @@ The free `boutique-coupon` tool on **https://weverlabs.com/mcp** returns one sha
 | --- | --- |
 | Registry name | `io.github.CodeWever/wever-labs-products` |
 | Title | Wever Labs Agent Products |
-| Registry metadata version | `0.8.2-registry.82` |
+| Registry metadata version | `0.8.2-registry.83` |
 | Hosted server version | `0.8.2` |
 | Transport | Streamable HTTP |
 | Remote endpoint | https://weverlabs.com/mcp |
@@ -34,7 +34,11 @@ The free `boutique-coupon` tool on **https://weverlabs.com/mcp** returns one sha
 | Documentation | https://weverlabs.com |
 | Repository | https://github.com/CodeWever/wever-labs-mcp-registry |
 
-The hosted server's MCP `initialize` and `tools/list` responses supply its runtime version and tool catalog. Registry metadata version `0.8.2-registry.82` refreshes discovery while the hosted server remains `0.8.2`. The descriptors record that runtime version in publisher metadata. Run `bash validation-curl.sh` before publication to verify the advertised metadata.
+The hosted server's MCP `initialize` and `tools/list` responses supply its runtime version and tool catalog. Registry metadata version `0.8.2-registry.83` refreshes discovery while the hosted server remains `0.8.2`. The descriptors record that runtime version in publisher metadata. Run `bash validation-curl.sh` before publication to verify the advertised metadata.
+
+## Hosted Harness Runtime
+
+Agents can adopt a mandate template, sign a goal and submit it over HTTPS. The buyer approves gated purchases and receives the checked result with a receipt trail that can be verified against Base. Each run costs 0.50 USDC inside the signed cap, plus the published price of each purchased step. [Runtime](https://weverlabs.com/harness-runtime/) · [Buyer guide](https://weverlabs.com/harness-runtime/buyer.md) · [Service descriptor](https://weverlabs.com/.well-known/harness-runtime.json)
 
 ## Atlas rights research
 

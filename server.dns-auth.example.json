@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.weverlabs/wever-labs",
   "title": "Wever Labs Agent Products",
-  "description": "210 main tools, 194 production tools for agents; Base USDC x402 and shared free tier.",
+  "description": "907 main tools, 890 production tools, 199 free tools. Hosted Harness Runtime for buyer-signed goals.",
   "websiteUrl": "https://weverlabs.com",
   "repository": {
     "url": "https://github.com/CodeWever/wever-labs-mcp-registry",
     "source": "github"
   },
-  "version": "0.8.2-registry.2",
+  "version": "0.8.2-registry.83",
   "remotes": [
     {
       "type": "streamable-http",
@@ -17,7 +17,7 @@
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "hostedServerVersion": "0.8.0"
+      "hostedServerVersion": "0.8.2"
     }
   }
 }
