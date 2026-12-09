@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.weverlabs/agentic-rails",
-  "description": "923 main tools, 906 production tools, 203 free tools. Hosted Harness Runtime for buyer-signed goals.",
+  "description": "939 main tools, 922 production tools, 207 free tools. Hosted Harness Runtime for buyer-signed goals.",
   "title": "Wever Labs Agentic Rails",
-  "version": "1.8.84",
+  "version": "1.8.86",
   "remotes": [
     {
       "type": "streamable-http",
