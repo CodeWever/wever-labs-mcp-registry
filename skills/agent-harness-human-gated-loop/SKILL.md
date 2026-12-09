@@ -1,0 +1,17 @@
+---
+name: agent-harness-human-gated-loop
+description: "Run an agent loop in which payments, sends, deletions and other irreversible steps wait at an expiring gate for a human yes, and everything else runs."
+---
+
+# Human-gated loop
+
+Use this loop when an agent works mostly on its own and some of its steps move money or cannot be undone. Those steps wait at a gate until a named person says yes. Everything else runs. Start with an inventory of the loop's action classes, the named approver for each gated class, the expiry for each gate and the buyer or owner who hears when a run stops.
+
+1. **Sort the actions.** List every action class the loop can take, with its category and the most one action or one period can carry. Payments, limit changes, external sends, deletions and any other step that cannot be undone are gated. Reads, drafts and computations run ungated.
+2. **Design the gates and the stop.** Give each gated class a gate that pauses for approval, or a threshold in amount or count that actually fires within the range the loop can reach. Use `wever_action-threshold-check` with the action inventory. The report names every payment, limit change, send or deletion with no gate or with a threshold that never fires. Write the kill switch: what fires it, what it stops, what it leaves running, what happens to in-flight, queued and scheduled work and who can restart. Use `wever_kill-switch-check` with the switch, its components and any test runs. The report names every part and every in-flight or queued action the switch leaves running and every restart path around it.
+3. **Wait at the gate.** At a gated step, the loop records the proposed action, its amount and recipient and the evidence, sends the request to the named approver and holds that step. Ungated steps that do not depend on it keep running.
+4. **Check a challenged payment.** When a gated payment arrives as an x402 challenge, use `wever_payment-policy-check` with the challenge and the spending policy before the approver decides. The report gives a pay or refuse verdict, the reason for every failed rule and the amount, asset, network, recipient and expiry restated from the challenge. Put the report in front of the approver with the request.
+5. **Expire the gate.** Each gate carries an expiry. A run that waits past it dies waiting: the step is left untaken, the run records which approval it waited for and when the gate expired, and the buyer or owner is told which step expired and what was left undone. A yes that arrives after the expiry starts a fresh request.
+6. **Act on the answer and record.** On a yes, the loop takes exactly the approved action with the approved amount and recipient, and records the approver, the time and the result. A no ends the step, and the reason goes in the handoff with every gate, decision and expiry from the run.
+
+Read each tool's `inputSchema` and access terms from `tools/list` on `https://weverlabs.com/mcp`. Each check named here is 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days, and returns a signed report on the material in the call. Submit only task-relevant evidence. Execute a check only with the operator's authorization under those terms. For anything awaiting authorization or evidence, return the prepared request and mark the step pending. The loop runs in the operator's own harness under the operator's own controls, and approvals stay with the named people.
