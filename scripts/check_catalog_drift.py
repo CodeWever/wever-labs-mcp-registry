@@ -217,10 +217,10 @@ def check_current_registry(files, tools, free_count, priced_count, checks, label
         (r'^\| Production tools \| (\d+) \|$', priced_count, 1),
         (r'^\| Free tools \| (\d+) \|$', free_count, 1),
         (r'current (\d+)-tool server', total, 1),
-        (r'(\d+) tools with no authentication', free_count, 1),
+        (r'separate free tier[^\n]+exposes \*\*(\d+) free tools\*\*', free_count, 1),
         (r'Main discovery remains \*\*(\d+) tools', total, 1),
         (r'free endpoint remains \*\*(\d+) tools', free_count, 1),
-        (r'To use the (\d+) anonymous free tools', free_count, 1),
+        (r'To use the (\d+) free tools', free_count, 1),
     ]: checks.counts(text, pattern, expected, count, f'{label}/README.md:{pattern}')
     for name, occurrences in [('REGISTRY_COPY_BLOCKS.md', 3), ('VERIFY_CHECKLIST.md', 2)]:
         text = files[name]
