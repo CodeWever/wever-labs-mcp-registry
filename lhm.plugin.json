@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.92",
+  "version": "0.8.2-registry.93",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 970 main tools, including 953 production tools. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 216 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 977 main tools, including 960 production tools. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 218 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -178665,6 +178665,1678 @@
         }
       },
       "description": "Agent Florist Records: submit a florist waste record, the production loss at the bench by stream and outlet class, read against the stem lots and arrangements it comes from and the operator register: the reading moment; the stream classes (trim, spent stems, damaged stems, spent arrangements or other) and outlet classes (compost, green collection, reuse or other) the register lists; each stem lot the stem record carries, with its id, the lot code, the stated stem figure received and the stated loss total for it; each arrangement the arrangement record carries, with its id, the arrangement code, the stated stem figure drawn and the stated loss total for it; each removal with its id, the removal code, the lot code or arrangement code it comes from, the stream class, the outlet class, the stated stem figure and the span by start and end, as a day or a day and time in UTC. The signed report gives the removals and the records behind them, each stated loss total against the removals behind it and the removals against the stated stem figure they come from, each removal’s stream and outlet class against the register, each removal against the lot or arrangement it names, and each span against itself, and counts them, and names divergent florist waste records: a stated loss total the removals do not recompute or removals beyond the stated stem figure they come from, a stream or outlet class the register does not list, a removal naming no lot or arrangement the records carry, and a span that ends before it starts; then a removal code entered twice and a removal with no span, with the fix for each and what would change the verdict. No lots, arrangements or register classes leave those points unverified. Removals, lots and arrangements match by letters and digits, classes as written, figures as written numbers, spans as moments. An entry is a removal of production loss: a removal code, a lot or arrangement code, classes, a stated stem figure and a span. Verdict florist_waste_record_divergent, florist_waste_record_partial, florist_waste_record_unverified or florist_waste_record_consistent. POST /api/florist-waste-record-check. Reads the florist records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the findings with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch or external write. Agent Florist Records reads a retail florist’s own bench paper: the florist operator, arrangement, stem, design, conditioning, program, event and waste records, as entries by shop class, product class, variety class, color class, supplier class, design class, method class, program class, account class, event class, bench class, crew class, stream class and outlet class with arrangement codes, lot codes, version codes, program codes, event codes, removal codes, stated figures, spans and days only: what the operator registered by kind, each arrangement made under the arrangement code issued here with its product class, the design version it cites, the stem lots it draws and its bench class, each cut-stem lot received at the shop under the lot code issued here with its supplier, variety and color classes and its stated stem figure, each design version as an identity with its product class and effective span, each conditioning entry by stem lot and method class with its span, each standing program as a cadence window by program code, account class and product classes, each event entry as bench work assigned to an event code, and each removal of production loss by stem lot or arrangement with its stream and outlet classes. Each entry is a class, an arrangement, a stem lot, a design version, a conditioning entry, a program window, an event entry, a removal, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a message. Orders, customers, recipients, buyers, cards and messages, delivery, address, route, driver, carrier, shipment and tracking paper, cooler, cold room, temperature, cold-chain, monitoring, equipment, maintenance and refrigerant paper, chemical, preservative, solution, dose, pesticide, herbicide, fertilizer and allergen paper, import, customs, origin, duty, broker, phytosanitary and plant health paper, growing, field, crop, planting, harvest and greenhouse paper, vase life, quality, lab, test, sample and inspection results, licenses, permits, filings, certifications and credentials, safety, incident, injury and exposure paper, stock on hand, counts, storage, reorder, shrinkage write-offs and valuations, manifests and hauler, disposal and diversion paper, design contents, proportions, recipes and instructions, tickets, registrations, speakers, guests and attendees, funeral and sympathy paper, rosters, hours and training, contract clauses and signatures, prices, rates, fees, quotes, invoices, payments, claims, refunds and guarantees, and records naming a worker are no input to these checks. The ground is the retail florist’s own bench paper, from the shop gate to the bench: the operator register’s entries by kind (retail shop, studio shop, market shop or other) with the classes each lists and a stated bench count, and a stated shop count; arrangements by arrangement code with a product class, the design version cited, the stem lots drawn with stated stem figures, a bench class, a span, and the program or event code the arrangement answers to, the arrangement code issued here; stem lots by lot code with a supplier class, a variety class, a color class, a stated stem figure and a receipt span, the lot code issued here; design versions by version code with a design class, a product class and an effective span; conditioning entries by entry code with a stem lot, a method class (recut, leaf strip, hydration, holding span or other) and a span; program windows by program code with a program class, an account class, product classes, a cadence class, a status and a window, read against the arrangements that answer to them; event entries by event code with an event class, a crew class with its stated count, the arrangements assigned with stated counts, a stated arrangement count and a span; and removals by removal code with a stem lot or an arrangement, a stream class (trim, spent stems, damaged stems, spent arrangements or other), an outlet class, a stated stem figure and a span, read against the stated loss totals. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-florist-records-contract. Human page: https://weverlabs.com/agent-florist-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_plumbing-operator-record-check",
+      "title": "Plumbing Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "branch",
+                    "service_center",
+                    "satellite",
+                    "other_entry"
+                  ],
+                  "description": "The entry class."
+                },
+                "site_classes": {
+                  "type": "array",
+                  "maxItems": 9,
+                  "items": {
+                    "enum": [
+                      "office",
+                      "retail",
+                      "restaurant",
+                      "warehouse",
+                      "school",
+                      "medical_office",
+                      "multifamily_common_areas",
+                      "single_family_residence",
+                      "other_site"
+                    ]
+                  }
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "fixture_service",
+                      "drain_service",
+                      "supply_service"
+                    ]
+                  }
+                },
+                "fixture_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "toilet",
+                      "sink",
+                      "faucet",
+                      "bath_or_shower",
+                      "water_heater",
+                      "sump_pump"
+                    ]
+                  }
+                },
+                "line_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "fixture_branch",
+                      "branch",
+                      "stack",
+                      "building_drain",
+                      "other_line"
+                    ]
+                  }
+                },
+                "material_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "pvc",
+                      "abs",
+                      "cast_iron",
+                      "copper",
+                      "galvanized_steel",
+                      "other_material"
+                    ]
+                  }
+                },
+                "plan_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "preventive_plan",
+                      "fixture_plan",
+                      "drain_plan"
+                    ]
+                  }
+                },
+                "coverage_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "manufacturer_parts",
+                      "manufacturer_labor",
+                      "workmanship",
+                      "other_coverage"
+                    ]
+                  }
+                },
+                "crew_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "small_crew",
+                      "standard_crew",
+                      "large_crew",
+                      "install_crew",
+                      "other_crew"
+                    ]
+                  }
+                },
+                "territory_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "local",
+                      "metro",
+                      "regional",
+                      "multi_region",
+                      "other_territory"
+                    ]
+                  }
+                },
+                "site_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of sites stated."
+                },
+                "fixtures": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "fixture_class",
+                      "count"
+                    ],
+                    "properties": {
+                      "fixture_class": {
+                        "enum": [
+                          "toilet",
+                          "sink",
+                          "faucet",
+                          "bath_or_shower",
+                          "water_heater",
+                          "sump_pump"
+                        ]
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of fixtures stated."
+                      }
+                    }
+                  },
+                  "description": "Stated fixture counts by class."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "planned",
+                    "retired"
+                  ]
+                },
+                "in_service_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by kind with their classes and figures."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "site",
+                    "installation",
+                    "fixture",
+                    "drain",
+                    "maintenance",
+                    "warranty",
+                    "other_source"
+                  ],
+                  "description": "The record the entry comes from."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily_common_areas",
+                    "single_family_residence",
+                    "other_site"
+                  ]
+                },
+                "service_class": {
+                  "enum": [
+                    "fixture_service",
+                    "drain_service",
+                    "supply_service"
+                  ]
+                },
+                "fixture_class": {
+                  "enum": [
+                    "toilet",
+                    "sink",
+                    "faucet",
+                    "bath_or_shower",
+                    "water_heater",
+                    "sump_pump"
+                  ]
+                },
+                "line_class": {
+                  "enum": [
+                    "fixture_branch",
+                    "branch",
+                    "stack",
+                    "building_drain",
+                    "other_line"
+                  ]
+                },
+                "material_class": {
+                  "enum": [
+                    "pvc",
+                    "abs",
+                    "cast_iron",
+                    "copper",
+                    "galvanized_steel",
+                    "other_material"
+                  ]
+                },
+                "plan_class": {
+                  "enum": [
+                    "preventive_plan",
+                    "fixture_plan",
+                    "drain_plan"
+                  ]
+                },
+                "coverage_class": {
+                  "enum": [
+                    "manufacturer_parts",
+                    "manufacturer_labor",
+                    "workmanship",
+                    "other_coverage"
+                  ]
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "install_crew",
+                    "other_crew"
+                  ]
+                },
+                "territory_class": {
+                  "enum": [
+                    "local",
+                    "metro",
+                    "regional",
+                    "multi_region",
+                    "other_territory"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Plumbing Records: submit a plumbing operator record, the operator register of entries by kind and classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (branch, service center, satellite or other), the site classes (office, retail, restaurant, warehouse, school, medical office, multifamily common areas, single-family residence or other), service classes (fixture service, drain service or supply service), fixture classes (toilet, sink, faucet, bath or shower, water heater or sump pump), drain line classes (fixture branch, branch, stack, building drain or other), drain material classes (PVC, ABS, cast iron, copper, galvanized steel or other), plan classes (preventive plan, fixture plan or drain plan), coverage classes (manufacturer parts, manufacturer labor, workmanship or other), crew classes (small crew, standard crew, large crew, install crew or other) and territory classes (local, metro, regional, multi region or other) the register lists there, the stated site count, the stated fixture count for each fixture class, the status (active, planned or retired) and the day in service; each entry in the other records that names a register entry, with its id, the register entry code, the record it comes from (visit, site, installation, fixture, drain, maintenance, warranty or other), the site code, the site, service, fixture, drain line, drain material, plan, coverage, crew and territory class it uses and the day recorded. The signed report gives the register and the entries behind it, each entry another record names against a register entry, each class a later entry uses against the classes the register lists at its entry, each class a live register entry lists against the classes the later entries carry, each stated site count against the distinct sites named at its entry, and each stated fixture count against the fixture entries naming its fixture class at its entry, and counts them, and names divergent plumbing operator records: a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a class a live register entry lists that no later entry carries, and a stated site count or fixture count below what the records name at its entry; then an entry registered twice and an undated entry, with the fix for each and what would change the verdict. No later entries leave those points unverified. Register entries and the entries naming them match by letters and digits, classes and statuses as written, figures as written numbers, dates by the day. A register of entries by kind and classes with stated figures, fixtures in it as classes and stated counts alone: every entry carries codes, classes, figures and days. Verdict plumbing_operator_record_divergent, plumbing_operator_record_partial, plumbing_operator_record_unverified or plumbing_operator_record_consistent. POST /api/plumbing-operator-record-check. Reads the plumbing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Plumbing Records reads a plumbing service operator’s own service paper: the plumbing operator, visit, site, installation, fixture, drain and maintenance records, as entries by serviced site, site class, service class, work class, crew class, fixture class, drain line class, drain material class, plan class, cadence class, coverage class and territory class with visit codes, site codes, install codes, fixture codes, line codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the fixture or drain line it answers to, its service classes, work class and crew class, each serviced site with the service classes in force there and its stated fixture and drain line counts, each install entered under the install code issued here with the fixture code it issues and the fixture it replaces at the same site, each installed fixture with its fixture class and the install behind it, each drain line entered under the line code issued here with its line class and drain material class, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a fixture, a drain line, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, building codes, inspections and authority determinations, certifications, credentials and training, backflow, cross-connection, potable water, water quality, treatment, softener, meter, well and water rights paper, public main, sewer utility, lateral, septic, grease, outfall and discharge paper, gas, fuel, venting, combustion, pressure, temperature, sizing, slope, grade, diameter, depth, flow and capacity figures, test, lab and sample results, camera, condition, finding, cause, leak, damage and loss paper, safety, incident, injury, exposure and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, shutoff, valve and layout records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, storage, manifests and hauler, disposal and diversion paper, shipment, carrier, delivery, route and vehicle paper, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the plumbing service operator’s own service paper: the operator register’s entries by kind (branch, service center, satellite or other) with the site, service, fixture, drain line, drain material, plan, coverage, crew and territory classes each lists, a stated site count and stated fixture counts by fixture class; service visits by visit code with a site code, the fixture code or line code the work answers to where the record states one, service classes, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated fixture and drain line counts and a service span; installs by install code with a site code, a fixture class, the fixture code the install issues, the fixture code it replaces at the same site, an install span and a removal span, the install code issued here; installed fixtures by fixture code with a site code, a fixture class (toilet, sink, faucet, bath or shower, water heater or sump pump), the install code behind the fixture and a service span; drain lines by line code with a site code, a line class (fixture branch, branch, stack, building drain on the premises side, or other), a drain material class and a span, the line code issued here, read against the visits that name them and the stated drain line count at the site; and maintenance plans by plan code with a site code, a service class, a plan class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. The service classes are fixture service, drain service and supply service, each a class alone, and the territory classes (local, metro, regional, multi-region or other) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-plumbing-records-contract. Human page: https://weverlabs.com/agent-plumbing-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_plumbing-visit-record-check",
+      "title": "Plumbing Visit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "fixtures": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fixture"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "fixture": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The fixture code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                }
+              }
+            },
+            "description": "Fixtures the fixture record carries, each with its site."
+          },
+          "lines": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "line"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The drain line code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                }
+              }
+            },
+            "description": "Drain lines the drain record carries, each with its site."
+          },
+          "plans": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plan"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "plan": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The plan code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "service_class": {
+                  "enum": [
+                    "fixture_service",
+                    "drain_service",
+                    "supply_service"
+                  ],
+                  "description": "The service class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance plans by plan code, each with its site, service class and window."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "fixture": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The fixture code."
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The drain line code."
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "fixture_service",
+                      "drain_service",
+                      "supply_service"
+                    ]
+                  },
+                  "description": "Service classes the visit states."
+                },
+                "work_class": {
+                  "enum": [
+                    "planned_maintenance",
+                    "repair_work",
+                    "installation_work",
+                    "removal_work",
+                    "other_work"
+                  ],
+                  "description": "The work class."
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "install_crew",
+                    "other_crew"
+                  ],
+                  "description": "The crew class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Service visits by visit code, each with its site, the fixture or drain line it answers to, classes and span."
+          }
+        }
+      },
+      "description": "Agent Plumbing Records: submit a plumbing visit record, the spine of the seven checks, where each service visit to a serviced site enters under the visit code issued here, read against the site record, the fixture record, the drain record and the maintenance record: the reading moment; each site the site record carries, with its id and the site code; each fixture the fixture record carries, with its id, the fixture code and the site code; each drain line the drain record carries, with its id, the line code and the site code; each maintenance plan the maintenance record carries, with its id, the plan code, the site code, the service class and the window by start and end day; each service visit with its id, the visit code, the site code, the fixture code or the line code the work answers to where the record states one, the service classes (fixture service, drain service or supply service), the work class (planned maintenance, repair work, installation work, removal work or other), the crew class (small crew, standard crew, large crew, install crew or other) and the span by start and end, as a day or a day and time in UTC. The signed report gives the visits and the records behind them, each visit site against the sites the site record carries, each visit fixture against the fixtures the fixture record carries at the visit site, each visit drain line against the lines the drain record carries at the visit site, each service class a planned-maintenance visit states against the plans for its site and service class whose window holds the visit start, and each span against itself, and counts them, and names divergent plumbing visit records: a visit at a site the site record does not carry, a visit naming a fixture the fixture record or a drain line the drain record does not carry at its site, a service class no maintenance plan covers for a planned-maintenance visit in its window, and a span that ends before it starts; then a visit code entered twice, a visit with no span and a visit naming both a fixture and a drain line, with the fix for each and what would change the verdict. No sites, fixtures, drain lines or plans leave those points unverified. Visits, sites, fixtures, drain lines and plans match by letters and digits, classes as written, spans as calendar days or days and times in UTC. An entry is a service visit: a visit code, a site code, one fixture code or one line code, classes and a span. Verdict plumbing_visit_record_divergent, plumbing_visit_record_partial, plumbing_visit_record_unverified or plumbing_visit_record_consistent. POST /api/plumbing-visit-record-check. Reads the plumbing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Plumbing Records reads a plumbing service operator’s own service paper: the plumbing operator, visit, site, installation, fixture, drain and maintenance records, as entries by serviced site, site class, service class, work class, crew class, fixture class, drain line class, drain material class, plan class, cadence class, coverage class and territory class with visit codes, site codes, install codes, fixture codes, line codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the fixture or drain line it answers to, its service classes, work class and crew class, each serviced site with the service classes in force there and its stated fixture and drain line counts, each install entered under the install code issued here with the fixture code it issues and the fixture it replaces at the same site, each installed fixture with its fixture class and the install behind it, each drain line entered under the line code issued here with its line class and drain material class, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a fixture, a drain line, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, building codes, inspections and authority determinations, certifications, credentials and training, backflow, cross-connection, potable water, water quality, treatment, softener, meter, well and water rights paper, public main, sewer utility, lateral, septic, grease, outfall and discharge paper, gas, fuel, venting, combustion, pressure, temperature, sizing, slope, grade, diameter, depth, flow and capacity figures, test, lab and sample results, camera, condition, finding, cause, leak, damage and loss paper, safety, incident, injury, exposure and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, shutoff, valve and layout records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, storage, manifests and hauler, disposal and diversion paper, shipment, carrier, delivery, route and vehicle paper, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the plumbing service operator’s own service paper: the operator register’s entries by kind (branch, service center, satellite or other) with the site, service, fixture, drain line, drain material, plan, coverage, crew and territory classes each lists, a stated site count and stated fixture counts by fixture class; service visits by visit code with a site code, the fixture code or line code the work answers to where the record states one, service classes, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated fixture and drain line counts and a service span; installs by install code with a site code, a fixture class, the fixture code the install issues, the fixture code it replaces at the same site, an install span and a removal span, the install code issued here; installed fixtures by fixture code with a site code, a fixture class (toilet, sink, faucet, bath or shower, water heater or sump pump), the install code behind the fixture and a service span; drain lines by line code with a site code, a line class (fixture branch, branch, stack, building drain on the premises side, or other), a drain material class and a span, the line code issued here, read against the visits that name them and the stated drain line count at the site; and maintenance plans by plan code with a site code, a service class, a plan class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. The service classes are fixture service, drain service and supply service, each a class alone, and the territory classes (local, metro, regional, multi-region or other) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-plumbing-records-contract. Human page: https://weverlabs.com/agent-plumbing-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_plumbing-site-record-check",
+      "title": "Plumbing Site Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "site_classes": {
+                "type": "array",
+                "maxItems": 9,
+                "items": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily_common_areas",
+                    "single_family_residence",
+                    "other_site"
+                  ]
+                },
+                "description": "Site classes the operator register lists."
+              },
+              "service_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "fixture_service",
+                    "drain_service",
+                    "supply_service"
+                  ]
+                },
+                "description": "Service classes the operator register lists."
+              }
+            }
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily_common_areas",
+                    "single_family_residence",
+                    "other_site"
+                  ],
+                  "description": "The site class."
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "fixture_service",
+                      "drain_service",
+                      "supply_service"
+                    ]
+                  },
+                  "description": "Service classes in force at the site."
+                },
+                "fixture_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of fixtures the site states."
+                },
+                "line_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of drain lines the site states."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Serviced sites by site code, each with its site class, service classes, stated fixture and drain line counts and service span."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "installation",
+                    "maintenance",
+                    "other_source"
+                  ],
+                  "description": "The record the entry comes from."
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit, installation and maintenance records naming sites."
+          },
+          "fixtures": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fixture"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "fixture": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The fixture code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                }
+              }
+            },
+            "description": "Fixtures the fixture record carries, each with its site."
+          },
+          "lines": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "line"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The drain line code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                }
+              }
+            },
+            "description": "Drain lines the drain record carries, each with its site."
+          }
+        }
+      },
+      "description": "Agent Plumbing Records: submit a plumbing site record, the serviced premises as the operator’s own record of site codes and classes, read against the entries that name them, the operator register, the fixture record and the drain record: the reading moment; the site classes (office, retail, restaurant, warehouse, school, medical office, multifamily common areas, single-family residence or other) and service classes (fixture service, drain service or supply service) the register lists; each site entry with its id, the site code, the site class, the service classes in force there, the stated fixture count, the stated drain line count and the service span by start and end day; each visit, install or plan entry that names a site, with its id, the site code, the record it comes from (visit, installation, maintenance or other) and the day; each fixture the fixture record carries, with its id, the fixture code and the site code; each drain line the drain record carries, with its id, the line code and the site code. The signed report gives the sites and the records behind them, each site a visit, install or plan names against the sites the record carries, each site and service class against the register, each stated fixture count against the fixtures the fixture record carries at the site and each stated drain line count against the lines the drain record carries there, and each span against itself, and counts them, and names divergent plumbing site records: a site another record names that the site record does not carry, a site or service class the register does not list, a stated fixture or drain line count the fixture or drain entries do not answer to, and a span that ends before it starts; then a site code entered twice and a site with no service start, with the fix for each and what would change the verdict. No naming entries, register classes, fixtures or drain lines leave those points unverified. Sites and the entries naming them match by letters and digits, classes as written, figures as written numbers, days and spans as calendar days. An entry is a serviced site: a site code, classes, stated figures and a span. Verdict plumbing_site_record_divergent, plumbing_site_record_partial, plumbing_site_record_unverified or plumbing_site_record_consistent. POST /api/plumbing-site-record-check. Reads the plumbing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Plumbing Records reads a plumbing service operator’s own service paper: the plumbing operator, visit, site, installation, fixture, drain and maintenance records, as entries by serviced site, site class, service class, work class, crew class, fixture class, drain line class, drain material class, plan class, cadence class, coverage class and territory class with visit codes, site codes, install codes, fixture codes, line codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the fixture or drain line it answers to, its service classes, work class and crew class, each serviced site with the service classes in force there and its stated fixture and drain line counts, each install entered under the install code issued here with the fixture code it issues and the fixture it replaces at the same site, each installed fixture with its fixture class and the install behind it, each drain line entered under the line code issued here with its line class and drain material class, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a fixture, a drain line, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, building codes, inspections and authority determinations, certifications, credentials and training, backflow, cross-connection, potable water, water quality, treatment, softener, meter, well and water rights paper, public main, sewer utility, lateral, septic, grease, outfall and discharge paper, gas, fuel, venting, combustion, pressure, temperature, sizing, slope, grade, diameter, depth, flow and capacity figures, test, lab and sample results, camera, condition, finding, cause, leak, damage and loss paper, safety, incident, injury, exposure and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, shutoff, valve and layout records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, storage, manifests and hauler, disposal and diversion paper, shipment, carrier, delivery, route and vehicle paper, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the plumbing service operator’s own service paper: the operator register’s entries by kind (branch, service center, satellite or other) with the site, service, fixture, drain line, drain material, plan, coverage, crew and territory classes each lists, a stated site count and stated fixture counts by fixture class; service visits by visit code with a site code, the fixture code or line code the work answers to where the record states one, service classes, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated fixture and drain line counts and a service span; installs by install code with a site code, a fixture class, the fixture code the install issues, the fixture code it replaces at the same site, an install span and a removal span, the install code issued here; installed fixtures by fixture code with a site code, a fixture class (toilet, sink, faucet, bath or shower, water heater or sump pump), the install code behind the fixture and a service span; drain lines by line code with a site code, a line class (fixture branch, branch, stack, building drain on the premises side, or other), a drain material class and a span, the line code issued here, read against the visits that name them and the stated drain line count at the site; and maintenance plans by plan code with a site code, a service class, a plan class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. The service classes are fixture service, drain service and supply service, each a class alone, and the territory classes (local, metro, regional, multi-region or other) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-plumbing-records-contract. Human page: https://weverlabs.com/agent-plumbing-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_plumbing-installation-record-check",
+      "title": "Plumbing Installation Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "fixture_classes": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "enum": [
+                    "toilet",
+                    "sink",
+                    "faucet",
+                    "bath_or_shower",
+                    "water_heater",
+                    "sump_pump"
+                  ]
+                },
+                "description": "Fixture classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "install"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The install code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "fixture": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The fixture code."
+                },
+                "fixture_class": {
+                  "enum": [
+                    "toilet",
+                    "sink",
+                    "faucet",
+                    "bath_or_shower",
+                    "water_heater",
+                    "sump_pump"
+                  ],
+                  "description": "The fixture class."
+                },
+                "replaced_fixture": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The replaced fixture code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "removal_starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "removal_ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Installs by install code, each with its site, the fixture code it issues, the fixture class, the fixture it replaces at the same site, the install span and the removal span."
+          },
+          "fixtures": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fixture"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "fixture": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The fixture code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The install code."
+                }
+              }
+            },
+            "description": "Fixtures the fixture record carries, each with its site and the install code it names."
+          }
+        }
+      },
+      "description": "Agent Plumbing Records: submit a plumbing installation record, where each install enters under the install code issued here and issues the fixture code of the fixture it installs, read against the site record, the operator register and the fixture record: the reading moment; the fixture classes (toilet, sink, faucet, bath or shower, water heater or sump pump) the register lists; each site the site record carries, with its id and the site code; each install with its id, the install code, the site code, the fixture code the install issues, the fixture class, the fixture code it replaces at the same site, the install span by start and end day and the removal span of the fixture it replaces by start and end day; each fixture the fixture record carries, with its id, the fixture code, the site code and the install code it names. The signed report gives the installs and the records behind them, each install site against the sites the site record carries, each fixture class against the register, each install code a fixture names against the installs issued here and the fixture code each issues, each replaced fixture against the install site, and each install and removal span against itself, and counts them, and names divergent plumbing installation records: an install at a site the site record does not carry, a fixture class the register does not list, a fixture naming an install code no install issued for that fixture code, a replaced fixture carried at another site, and an install or removal span that ends before it starts; then an install code entered twice and an install with no install span, with the fix for each and what would change the verdict. No sites, register classes or fixtures leave those points unverified. Installs, sites and fixtures match by letters and digits, classes as written, spans as calendar days. An entry is an install: an install code, a site code, the fixture code it issues, a fixture class, the fixture it replaces and spans. Verdict plumbing_installation_record_divergent, plumbing_installation_record_partial, plumbing_installation_record_unverified or plumbing_installation_record_consistent. POST /api/plumbing-installation-record-check. Reads the plumbing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Plumbing Records reads a plumbing service operator’s own service paper: the plumbing operator, visit, site, installation, fixture, drain and maintenance records, as entries by serviced site, site class, service class, work class, crew class, fixture class, drain line class, drain material class, plan class, cadence class, coverage class and territory class with visit codes, site codes, install codes, fixture codes, line codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the fixture or drain line it answers to, its service classes, work class and crew class, each serviced site with the service classes in force there and its stated fixture and drain line counts, each install entered under the install code issued here with the fixture code it issues and the fixture it replaces at the same site, each installed fixture with its fixture class and the install behind it, each drain line entered under the line code issued here with its line class and drain material class, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a fixture, a drain line, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, building codes, inspections and authority determinations, certifications, credentials and training, backflow, cross-connection, potable water, water quality, treatment, softener, meter, well and water rights paper, public main, sewer utility, lateral, septic, grease, outfall and discharge paper, gas, fuel, venting, combustion, pressure, temperature, sizing, slope, grade, diameter, depth, flow and capacity figures, test, lab and sample results, camera, condition, finding, cause, leak, damage and loss paper, safety, incident, injury, exposure and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, shutoff, valve and layout records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, storage, manifests and hauler, disposal and diversion paper, shipment, carrier, delivery, route and vehicle paper, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the plumbing service operator’s own service paper: the operator register’s entries by kind (branch, service center, satellite or other) with the site, service, fixture, drain line, drain material, plan, coverage, crew and territory classes each lists, a stated site count and stated fixture counts by fixture class; service visits by visit code with a site code, the fixture code or line code the work answers to where the record states one, service classes, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated fixture and drain line counts and a service span; installs by install code with a site code, a fixture class, the fixture code the install issues, the fixture code it replaces at the same site, an install span and a removal span, the install code issued here; installed fixtures by fixture code with a site code, a fixture class (toilet, sink, faucet, bath or shower, water heater or sump pump), the install code behind the fixture and a service span; drain lines by line code with a site code, a line class (fixture branch, branch, stack, building drain on the premises side, or other), a drain material class and a span, the line code issued here, read against the visits that name them and the stated drain line count at the site; and maintenance plans by plan code with a site code, a service class, a plan class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. The service classes are fixture service, drain service and supply service, each a class alone, and the territory classes (local, metro, regional, multi-region or other) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-plumbing-records-contract. Human page: https://weverlabs.com/agent-plumbing-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_plumbing-fixture-record-check",
+      "title": "Plumbing Fixture Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "fixture_classes": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "enum": [
+                    "toilet",
+                    "sink",
+                    "faucet",
+                    "bath_or_shower",
+                    "water_heater",
+                    "sump_pump"
+                  ]
+                },
+                "description": "Fixture classes the operator register lists."
+              }
+            }
+          },
+          "installs": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "install"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The install code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "fixture_class": {
+                  "enum": [
+                    "toilet",
+                    "sink",
+                    "faucet",
+                    "bath_or_shower",
+                    "water_heater",
+                    "sump_pump"
+                  ],
+                  "description": "The fixture class."
+                }
+              }
+            },
+            "description": "Installs the installation record issues, each with its site and fixture class."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fixture"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "fixture": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The fixture code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "fixture_class": {
+                  "enum": [
+                    "toilet",
+                    "sink",
+                    "faucet",
+                    "bath_or_shower",
+                    "water_heater",
+                    "sump_pump"
+                  ],
+                  "description": "The fixture class."
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The install code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Fixtures by fixture code, each with its site, fixture class, install code and service span."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fixture"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "fixture": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The fixture code."
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "warranty",
+                    "other_source"
+                  ],
+                  "description": "The record the entry comes from."
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit and warranty records naming fixtures."
+          }
+        }
+      },
+      "description": "Agent Plumbing Records: submit a plumbing fixture record, the installed-fixture register by fixture code, read against the entries that name fixtures, the operator register and the installation record: the reading moment; the fixture classes (toilet, sink, faucet, bath or shower, water heater or sump pump) the register lists; each install the installation record issues, with its id, the install code, the site code and the fixture class; each fixture entry with its id, the fixture code, the site code, the fixture class, the install code behind the fixture and the service span by start and end day; each visit or coverage entry that names a fixture, with its id, the fixture code, the record it comes from (visit, warranty or other) and the day. The signed report gives the fixtures and the records behind them, each fixture another entry names against the fixtures the record carries, each fixture class against the register, each install code a fixture names against the installs issued at its site for its fixture class, and each span against itself, and counts them, and names divergent plumbing fixture records: a fixture another record names that the fixture record does not carry, a fixture class the register does not list, a fixture naming an install code no install issued at its site for its class, and a span that ends before it starts; then a fixture code entered twice and a fixture with no service start, with the fix for each and what would change the verdict. No naming entries, register classes or installs leave those points unverified. Fixtures, entries naming fixtures and installs match by letters and digits, classes as written, days and spans as calendar days. An entry is an installed fixture: a fixture code, a site code, a fixture class, an install code and a span. Verdict plumbing_fixture_record_divergent, plumbing_fixture_record_partial, plumbing_fixture_record_unverified or plumbing_fixture_record_consistent. POST /api/plumbing-fixture-record-check. Reads the plumbing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Plumbing Records reads a plumbing service operator’s own service paper: the plumbing operator, visit, site, installation, fixture, drain and maintenance records, as entries by serviced site, site class, service class, work class, crew class, fixture class, drain line class, drain material class, plan class, cadence class, coverage class and territory class with visit codes, site codes, install codes, fixture codes, line codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the fixture or drain line it answers to, its service classes, work class and crew class, each serviced site with the service classes in force there and its stated fixture and drain line counts, each install entered under the install code issued here with the fixture code it issues and the fixture it replaces at the same site, each installed fixture with its fixture class and the install behind it, each drain line entered under the line code issued here with its line class and drain material class, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a fixture, a drain line, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, building codes, inspections and authority determinations, certifications, credentials and training, backflow, cross-connection, potable water, water quality, treatment, softener, meter, well and water rights paper, public main, sewer utility, lateral, septic, grease, outfall and discharge paper, gas, fuel, venting, combustion, pressure, temperature, sizing, slope, grade, diameter, depth, flow and capacity figures, test, lab and sample results, camera, condition, finding, cause, leak, damage and loss paper, safety, incident, injury, exposure and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, shutoff, valve and layout records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, storage, manifests and hauler, disposal and diversion paper, shipment, carrier, delivery, route and vehicle paper, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the plumbing service operator’s own service paper: the operator register’s entries by kind (branch, service center, satellite or other) with the site, service, fixture, drain line, drain material, plan, coverage, crew and territory classes each lists, a stated site count and stated fixture counts by fixture class; service visits by visit code with a site code, the fixture code or line code the work answers to where the record states one, service classes, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated fixture and drain line counts and a service span; installs by install code with a site code, a fixture class, the fixture code the install issues, the fixture code it replaces at the same site, an install span and a removal span, the install code issued here; installed fixtures by fixture code with a site code, a fixture class (toilet, sink, faucet, bath or shower, water heater or sump pump), the install code behind the fixture and a service span; drain lines by line code with a site code, a line class (fixture branch, branch, stack, building drain on the premises side, or other), a drain material class and a span, the line code issued here, read against the visits that name them and the stated drain line count at the site; and maintenance plans by plan code with a site code, a service class, a plan class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. The service classes are fixture service, drain service and supply service, each a class alone, and the territory classes (local, metro, regional, multi-region or other) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-plumbing-records-contract. Human page: https://weverlabs.com/agent-plumbing-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_plumbing-drain-record-check",
+      "title": "Plumbing Drain Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "line_classes": {
+                "type": "array",
+                "maxItems": 5,
+                "items": {
+                  "enum": [
+                    "fixture_branch",
+                    "branch",
+                    "stack",
+                    "building_drain",
+                    "other_line"
+                  ]
+                },
+                "description": "Drain line classes the operator register lists."
+              },
+              "material_classes": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "enum": [
+                    "pvc",
+                    "abs",
+                    "cast_iron",
+                    "copper",
+                    "galvanized_steel",
+                    "other_material"
+                  ]
+                },
+                "description": "Drain material classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "line_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of drain lines the site record states at the site."
+                }
+              }
+            },
+            "description": "Sites the site record carries, each with the drain line count it states."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The drain line code."
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a drain line, each with its site and line code."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "line"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The drain line code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "line_class": {
+                  "enum": [
+                    "fixture_branch",
+                    "branch",
+                    "stack",
+                    "building_drain",
+                    "other_line"
+                  ],
+                  "description": "The drain line class."
+                },
+                "material_class": {
+                  "enum": [
+                    "pvc",
+                    "abs",
+                    "cast_iron",
+                    "copper",
+                    "galvanized_steel",
+                    "other_material"
+                  ],
+                  "description": "The drain material class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Drain lines by line code, each with its site, drain line class, drain material class and span."
+          }
+        }
+      },
+      "description": "Agent Plumbing Records: submit a plumbing drain record, the register of a building’s drain lines on the premises side, where each drain line enters under the line code issued here, read against the site record, the visit record and the operator register: the reading moment; the drain line classes (fixture branch, branch, stack, building drain or other) and drain material classes (PVC, ABS, cast iron, copper, galvanized steel or other) the register lists; each site the site record carries, with its id, the site code and the stated drain line count; each visit the visit record carries that names a drain line, with its id, the visit code, the site code and the line code; each drain line with its id, the line code, the site code, the drain line class, the drain material class and the span by start and end day. The signed report gives the drain lines and the records behind them, each drain line site against the sites the site record carries, each drain line and drain material class against the register, each drain line a visit names against the lines the record carries at the visit site, each stated drain line count against the lines the record carries at the site, and each span against itself, and counts them, and names divergent plumbing drain records: a drain line at a site the site record does not carry, a drain line or drain material class the register does not list, a visit naming a drain line the drain record does not carry at its site, a stated drain line count the lines at the site do not answer to, and a span that ends before it starts; then a line code entered twice and a drain line with no span start, with the fix for each and what would change the verdict. No sites, register classes or visits leave those points unverified. Drain lines, sites and visits match by letters and digits, classes as written, figures as written numbers, days and spans as calendar days. An entry is a registered drain line: a line code, a site code, a drain line class, a drain material class and a span, with the visits that answer to it. Verdict plumbing_drain_record_divergent, plumbing_drain_record_partial, plumbing_drain_record_unverified or plumbing_drain_record_consistent. POST /api/plumbing-drain-record-check. Reads the plumbing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Plumbing Records reads a plumbing service operator’s own service paper: the plumbing operator, visit, site, installation, fixture, drain and maintenance records, as entries by serviced site, site class, service class, work class, crew class, fixture class, drain line class, drain material class, plan class, cadence class, coverage class and territory class with visit codes, site codes, install codes, fixture codes, line codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the fixture or drain line it answers to, its service classes, work class and crew class, each serviced site with the service classes in force there and its stated fixture and drain line counts, each install entered under the install code issued here with the fixture code it issues and the fixture it replaces at the same site, each installed fixture with its fixture class and the install behind it, each drain line entered under the line code issued here with its line class and drain material class, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a fixture, a drain line, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, building codes, inspections and authority determinations, certifications, credentials and training, backflow, cross-connection, potable water, water quality, treatment, softener, meter, well and water rights paper, public main, sewer utility, lateral, septic, grease, outfall and discharge paper, gas, fuel, venting, combustion, pressure, temperature, sizing, slope, grade, diameter, depth, flow and capacity figures, test, lab and sample results, camera, condition, finding, cause, leak, damage and loss paper, safety, incident, injury, exposure and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, shutoff, valve and layout records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, storage, manifests and hauler, disposal and diversion paper, shipment, carrier, delivery, route and vehicle paper, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the plumbing service operator’s own service paper: the operator register’s entries by kind (branch, service center, satellite or other) with the site, service, fixture, drain line, drain material, plan, coverage, crew and territory classes each lists, a stated site count and stated fixture counts by fixture class; service visits by visit code with a site code, the fixture code or line code the work answers to where the record states one, service classes, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated fixture and drain line counts and a service span; installs by install code with a site code, a fixture class, the fixture code the install issues, the fixture code it replaces at the same site, an install span and a removal span, the install code issued here; installed fixtures by fixture code with a site code, a fixture class (toilet, sink, faucet, bath or shower, water heater or sump pump), the install code behind the fixture and a service span; drain lines by line code with a site code, a line class (fixture branch, branch, stack, building drain on the premises side, or other), a drain material class and a span, the line code issued here, read against the visits that name them and the stated drain line count at the site; and maintenance plans by plan code with a site code, a service class, a plan class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. The service classes are fixture service, drain service and supply service, each a class alone, and the territory classes (local, metro, regional, multi-region or other) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-plumbing-records-contract. Human page: https://weverlabs.com/agent-plumbing-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_plumbing-maintenance-record-check",
+      "title": "Plumbing Maintenance Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "service_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "fixture_service",
+                    "drain_service",
+                    "supply_service"
+                  ]
+                },
+                "description": "Service classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "fixture_service",
+                      "drain_service",
+                      "supply_service"
+                    ]
+                  },
+                  "description": "Service classes the visit states."
+                },
+                "work_class": {
+                  "enum": [
+                    "planned_maintenance",
+                    "repair_work",
+                    "installation_work",
+                    "removal_work",
+                    "other_work"
+                  ],
+                  "description": "The work class."
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Visits the visit record carries, each with its site, service classes, work class and day."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plan"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "plan": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The plan code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "service_class": {
+                  "enum": [
+                    "fixture_service",
+                    "drain_service",
+                    "supply_service"
+                  ],
+                  "description": "The service class."
+                },
+                "plan_class": {
+                  "enum": [
+                    "preventive_plan",
+                    "fixture_plan",
+                    "drain_plan"
+                  ],
+                  "description": "The plan class."
+                },
+                "cadence_class": {
+                  "enum": [
+                    "monthly",
+                    "quarterly",
+                    "semiannual",
+                    "annual"
+                  ],
+                  "description": "The cadence class."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "ended"
+                  ],
+                  "description": "The plan status."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance plans by plan code, each with its site, service class, plan class, cadence class, status and window."
+          }
+        }
+      },
+      "description": "Agent Plumbing Records: submit a plumbing maintenance record, the standing maintenance plans by site and service class with cadence windows, read against the site record, the operator register and the visit record: the reading moment; the service classes (fixture service, drain service or supply service) the register lists; each site the site record carries, with its id and the site code; each visit the visit record carries, with its id, the visit code, the site code, the service classes, the work class (planned maintenance, repair work, installation work, removal work or other) and the day; each plan with its id, the plan code, the site code, the service class, the plan class (preventive plan, fixture plan or drain plan), the cadence class (monthly, quarterly, semiannual or annual), the status (active or ended) and the window by start and end day. The signed report gives the plans and the records behind them, each plan site against the sites the site record carries and each plan service class against the register, each window against itself, each active plan against the other active plans for the same site and service class, and each active plan window, up to its end or the reading moment, against the planned-maintenance visits at its site stating its service class that keep it within its cadence, and counts them, and names divergent plumbing maintenance records: a plan at a site the site record does not carry or of a service class the register does not list, a window that ends before it starts, two active plans for one site and service class with overlapping windows, and an active plan with a stretch longer than its cadence and no planned-maintenance visit in it; then a plan code entered twice and a plan with no window, with the fix for each and what would change the verdict. No sites, register classes or visits leave those points unverified. Plans, sites and visits match by letters and digits, classes and statuses as written, windows and days as calendar days; a cadence is the operator’s own stated cadence and allows at most 31, 92, 183 or 366 days between visits. An entry is a standing maintenance plan at a site: a plan code, a site code, classes, a status and a window. Verdict plumbing_maintenance_record_divergent, plumbing_maintenance_record_partial, plumbing_maintenance_record_unverified or plumbing_maintenance_record_consistent. POST /api/plumbing-maintenance-record-check. Reads the plumbing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Plumbing Records reads a plumbing service operator’s own service paper: the plumbing operator, visit, site, installation, fixture, drain and maintenance records, as entries by serviced site, site class, service class, work class, crew class, fixture class, drain line class, drain material class, plan class, cadence class, coverage class and territory class with visit codes, site codes, install codes, fixture codes, line codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the fixture or drain line it answers to, its service classes, work class and crew class, each serviced site with the service classes in force there and its stated fixture and drain line counts, each install entered under the install code issued here with the fixture code it issues and the fixture it replaces at the same site, each installed fixture with its fixture class and the install behind it, each drain line entered under the line code issued here with its line class and drain material class, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a fixture, a drain line, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, building codes, inspections and authority determinations, certifications, credentials and training, backflow, cross-connection, potable water, water quality, treatment, softener, meter, well and water rights paper, public main, sewer utility, lateral, septic, grease, outfall and discharge paper, gas, fuel, venting, combustion, pressure, temperature, sizing, slope, grade, diameter, depth, flow and capacity figures, test, lab and sample results, camera, condition, finding, cause, leak, damage and loss paper, safety, incident, injury, exposure and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, shutoff, valve and layout records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, storage, manifests and hauler, disposal and diversion paper, shipment, carrier, delivery, route and vehicle paper, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the plumbing service operator’s own service paper: the operator register’s entries by kind (branch, service center, satellite or other) with the site, service, fixture, drain line, drain material, plan, coverage, crew and territory classes each lists, a stated site count and stated fixture counts by fixture class; service visits by visit code with a site code, the fixture code or line code the work answers to where the record states one, service classes, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated fixture and drain line counts and a service span; installs by install code with a site code, a fixture class, the fixture code the install issues, the fixture code it replaces at the same site, an install span and a removal span, the install code issued here; installed fixtures by fixture code with a site code, a fixture class (toilet, sink, faucet, bath or shower, water heater or sump pump), the install code behind the fixture and a service span; drain lines by line code with a site code, a line class (fixture branch, branch, stack, building drain on the premises side, or other), a drain material class and a span, the line code issued here, read against the visits that name them and the stated drain line count at the site; and maintenance plans by plan code with a site code, a service class, a plan class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. The service classes are fixture service, drain service and supply service, each a class alone, and the territory classes (local, metro, regional, multi-region or other) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-plumbing-records-contract. Human page: https://weverlabs.com/agent-plumbing-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
