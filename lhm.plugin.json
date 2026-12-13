@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.93",
+  "version": "0.8.2-registry.94",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 977 main tools, including 960 production tools. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 218 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 985 main tools, including 968 production tools. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 220 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -180337,6 +180337,1927 @@
         }
       },
       "description": "Agent Plumbing Records: submit a plumbing maintenance record, the standing maintenance plans by site and service class with cadence windows, read against the site record, the operator register and the visit record: the reading moment; the service classes (fixture service, drain service or supply service) the register lists; each site the site record carries, with its id and the site code; each visit the visit record carries, with its id, the visit code, the site code, the service classes, the work class (planned maintenance, repair work, installation work, removal work or other) and the day; each plan with its id, the plan code, the site code, the service class, the plan class (preventive plan, fixture plan or drain plan), the cadence class (monthly, quarterly, semiannual or annual), the status (active or ended) and the window by start and end day. The signed report gives the plans and the records behind them, each plan site against the sites the site record carries and each plan service class against the register, each window against itself, each active plan against the other active plans for the same site and service class, and each active plan window, up to its end or the reading moment, against the planned-maintenance visits at its site stating its service class that keep it within its cadence, and counts them, and names divergent plumbing maintenance records: a plan at a site the site record does not carry or of a service class the register does not list, a window that ends before it starts, two active plans for one site and service class with overlapping windows, and an active plan with a stretch longer than its cadence and no planned-maintenance visit in it; then a plan code entered twice and a plan with no window, with the fix for each and what would change the verdict. No sites, register classes or visits leave those points unverified. Plans, sites and visits match by letters and digits, classes and statuses as written, windows and days as calendar days; a cadence is the operator’s own stated cadence and allows at most 31, 92, 183 or 366 days between visits. An entry is a standing maintenance plan at a site: a plan code, a site code, classes, a status and a window. Verdict plumbing_maintenance_record_divergent, plumbing_maintenance_record_partial, plumbing_maintenance_record_unverified or plumbing_maintenance_record_consistent. POST /api/plumbing-maintenance-record-check. Reads the plumbing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Plumbing Records reads a plumbing service operator’s own service paper: the plumbing operator, visit, site, installation, fixture, drain and maintenance records, as entries by serviced site, site class, service class, work class, crew class, fixture class, drain line class, drain material class, plan class, cadence class, coverage class and territory class with visit codes, site codes, install codes, fixture codes, line codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the fixture or drain line it answers to, its service classes, work class and crew class, each serviced site with the service classes in force there and its stated fixture and drain line counts, each install entered under the install code issued here with the fixture code it issues and the fixture it replaces at the same site, each installed fixture with its fixture class and the install behind it, each drain line entered under the line code issued here with its line class and drain material class, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a fixture, a drain line, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, building codes, inspections and authority determinations, certifications, credentials and training, backflow, cross-connection, potable water, water quality, treatment, softener, meter, well and water rights paper, public main, sewer utility, lateral, septic, grease, outfall and discharge paper, gas, fuel, venting, combustion, pressure, temperature, sizing, slope, grade, diameter, depth, flow and capacity figures, test, lab and sample results, camera, condition, finding, cause, leak, damage and loss paper, safety, incident, injury, exposure and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, shutoff, valve and layout records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, storage, manifests and hauler, disposal and diversion paper, shipment, carrier, delivery, route and vehicle paper, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the plumbing service operator’s own service paper: the operator register’s entries by kind (branch, service center, satellite or other) with the site, service, fixture, drain line, drain material, plan, coverage, crew and territory classes each lists, a stated site count and stated fixture counts by fixture class; service visits by visit code with a site code, the fixture code or line code the work answers to where the record states one, service classes, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated fixture and drain line counts and a service span; installs by install code with a site code, a fixture class, the fixture code the install issues, the fixture code it replaces at the same site, an install span and a removal span, the install code issued here; installed fixtures by fixture code with a site code, a fixture class (toilet, sink, faucet, bath or shower, water heater or sump pump), the install code behind the fixture and a service span; drain lines by line code with a site code, a line class (fixture branch, branch, stack, building drain on the premises side, or other), a drain material class and a span, the line code issued here, read against the visits that name them and the stated drain line count at the site; and maintenance plans by plan code with a site code, a service class, a plan class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. The service classes are fixture service, drain service and supply service, each a class alone, and the territory classes (local, metro, regional, multi-region or other) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-plumbing-records-contract. Human page: https://weverlabs.com/agent-plumbing-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_electric-operator-record-check",
+      "title": "Electrical Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "branch",
+                    "service_center",
+                    "satellite"
+                  ],
+                  "description": "The entry class."
+                },
+                "site_classes": {
+                  "type": "array",
+                  "maxItems": 8,
+                  "items": {
+                    "enum": [
+                      "office",
+                      "retail",
+                      "restaurant",
+                      "warehouse",
+                      "school",
+                      "medical_office",
+                      "multifamily_common_areas",
+                      "single_family_residence"
+                    ]
+                  }
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "panel_service",
+                      "device_service",
+                      "lighting_service"
+                    ]
+                  }
+                },
+                "panel_classes": {
+                  "type": "array",
+                  "maxItems": 2,
+                  "items": {
+                    "enum": [
+                      "panelboard",
+                      "subpanel"
+                    ]
+                  }
+                },
+                "device_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "switch",
+                      "receptacle",
+                      "ceiling_fan"
+                    ]
+                  }
+                },
+                "lighting_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "interior",
+                      "exterior",
+                      "sign"
+                    ]
+                  }
+                },
+                "crew_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "small_crew",
+                      "standard_crew",
+                      "large_crew",
+                      "install_crew"
+                    ]
+                  }
+                },
+                "territory_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "local",
+                      "metro",
+                      "regional",
+                      "multi_region"
+                    ]
+                  }
+                },
+                "site_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of sites stated."
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "panel",
+                          "device",
+                          "lighting"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "planned",
+                    "retired"
+                  ]
+                },
+                "in_service_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by kind with their classes and figures."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "site",
+                    "installation",
+                    "panel",
+                    "device",
+                    "lighting",
+                    "maintenance"
+                  ]
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily_common_areas",
+                    "single_family_residence"
+                  ]
+                },
+                "service_class": {
+                  "enum": [
+                    "panel_service",
+                    "device_service",
+                    "lighting_service"
+                  ]
+                },
+                "panel_class": {
+                  "enum": [
+                    "panelboard",
+                    "subpanel"
+                  ]
+                },
+                "device_class": {
+                  "enum": [
+                    "switch",
+                    "receptacle",
+                    "ceiling_fan"
+                  ]
+                },
+                "lighting_class": {
+                  "enum": [
+                    "interior",
+                    "exterior",
+                    "sign"
+                  ]
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "install_crew"
+                  ]
+                },
+                "territory_class": {
+                  "enum": [
+                    "local",
+                    "metro",
+                    "regional",
+                    "multi_region"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Electrical Records: submit an electrical operator record, the operator register of entries by kind and classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (branch, service center or satellite), the site classes (office, retail, restaurant, warehouse, school, medical office, multifamily common areas or single-family residence), service classes (panel service, device service or lighting service), panel classes (panelboard or subpanel), device classes (switch, receptacle or ceiling fan), lighting classes (interior, exterior or sign), crew classes (small crew, standard crew, large crew or install crew) and territory classes (local, metro, regional or multi region) the register lists there, the stated site count, the stated registered count for each kind (panel, device or lighting), the status (active, planned or retired) and the day in service; each entry in the other records that names a register entry, with its id, the register entry code, the record it comes from (visit, site, installation, panel, device, lighting or maintenance), the site code, the site, service, panel, device, lighting, crew and territory class it uses and the day recorded. The signed report gives the register and the entries behind it, each entry another record names against a register entry, each class a later entry uses against the classes the register lists at its entry, each class a live register entry lists against the classes the later entries carry, each stated site count against the distinct sites named at its entry, and each stated count by kind against the panel, device or lighting entries naming its entry, and counts them, and names divergent electrical operator records: a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a class a live register entry lists that no later entry carries, and a stated site count or count by kind below what the records name at its entry; then an entry registered twice and an undated entry, with the fix for each and what would change the verdict. No later entries leave those points unverified. Register entries and the entries naming them match by letters and digits, classes and statuses as written, figures as written numbers, dates by the day. A register of entries by kind and classes with stated figures, panels, devices and lighting in it as classes and stated registered counts alone: every entry carries opaque codes, classes, figures and days. Verdict electric_operator_record_divergent, electric_operator_record_partial, electric_operator_record_unverified or electric_operator_record_consistent. POST /api/electric-operator-record-check. Reads the electrical records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Electrical Records reads an electrical service operator’s own service paper: the electrical operator, visit, site, installation, panel, device, lighting and maintenance records, as entries by serviced site, site class, service class, work class, crew class, panel class, device class, lighting class, cadence class and territory class with visit codes, site codes, install codes, panel codes, device codes, lighting codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the one panel, device or lighting code it answers to and the service class of that kind, its work class and crew class, each serviced site with the service classes in force there and its stated registered panel, device and lighting counts, each install entered under the install code issued here naming one panel, device or lighting code and class at its site and the code of the same kind it replaces at the same site, each panel, device and lighting entry under the code its own register issues with its class and the install behind it where one is stated, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a panel, a device, a lighting entry, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, authorizations, building and electrical codes, inspections and authority determinations, compliance, certifications, credentials and training, voltage, amperage, rating, load, wire, conductor and size figures, breakers, fuses, circuits, wiring, conduit, transformers and switchgear, grounding, bonding, lockout, arc flash and energized work, tests, measurements and lab results, condition, finding, cause, fault, damage and loss paper, safety, incident, injury and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, room, location and layout records, emergency and dispatch paper, rosters, hours and schedules, panel schedules, utility, meter, service entrance, tariff, billing and usage paper, generator, standby, battery, solar, charging and energy paper, lamp and bulb stock, emergency and exit lighting, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, warranties, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the electrical service operator’s own service paper: the operator register’s entries by kind (branch, service center or satellite) with the site, service, panel, device, lighting, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, the one panel, device or lighting code the work answers to where the record states one, a service class of that kind, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered panel, device and lighting counts and a service span; installs by install code with a site code, the one kind named, the panel, device or lighting code and class of that kind, the code of the same kind it replaces at the same site, an install span and a removal span, the install code issued here; panels by panel code with a site code, a panel class (panelboard or subpanel, two exclusive register labels), the install code behind the panel where one is stated and a span, read against the visits that name them; devices by device code with a site code, a device class (switch, receptacle or ceiling fan), the install code behind the device where one is stated and a span; lighting entries by lighting code with a site code, a lighting class (interior, exterior or sign, three broad register labels), the install code behind the entry where one is stated and a span, read against the visits that name them and the stated lighting count at the site; and maintenance plans by plan code with a site code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install needs no install. The service classes are panel service, device service and lighting service, one per kind, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-electrical-records-contract. Human page: https://weverlabs.com/agent-electrical-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_electric-visit-record-check",
+      "title": "Electrical Visit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "panels": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "panel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "panel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Panels the panel record carries, each with its site."
+          },
+          "devices": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "device"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "device": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Devices the device record carries, each with its site."
+          },
+          "lighting": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lighting"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lighting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lighting entries the lighting record carries, each with its site."
+          },
+          "plans": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plan"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plan": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "service_class": {
+                  "enum": [
+                    "panel_service",
+                    "device_service",
+                    "lighting_service"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance plans by plan code, each with its site, service class and window."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "panel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The panel code."
+                },
+                "device": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The device code."
+                },
+                "lighting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The lighting code."
+                },
+                "service_class": {
+                  "enum": [
+                    "panel_service",
+                    "device_service",
+                    "lighting_service"
+                  ],
+                  "description": "The service class."
+                },
+                "work_class": {
+                  "enum": [
+                    "planned_maintenance",
+                    "repair_work",
+                    "installation_work",
+                    "removal_work"
+                  ],
+                  "description": "The work class."
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "install_crew"
+                  ],
+                  "description": "The crew class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Service visits by visit code, each with its site, the one panel, device or lighting code it answers to, classes and span."
+          }
+        }
+      },
+      "description": "Agent Electrical Records: submit an electrical visit record, the spine of the eight checks, where each service visit to a serviced site enters under the visit code issued here and names at most one panel, device or lighting code, read against the site record, the panel record, the device record, the lighting record and the maintenance record: the reading moment; each site the site record carries, with its id and the site code; each panel the panel record carries, with its id, the panel code and the site code; each device the device record carries, with its id, the device code and the site code; each lighting entry the lighting record carries, with its id, the lighting code and the site code; each maintenance plan the maintenance record carries, with its id, the plan code, the site code, the service class and the window by start and end day; each service visit with its id, the visit code, the site code, the one panel code, device code or lighting code the work answers to where the record states one, the service class (panel service, device service or lighting service), the work class (planned maintenance, repair work, installation work or removal work), the crew class (small crew, standard crew, large crew or install crew) and the span by start and end, as a day or a day and time in UTC. The signed report gives the visits and the records behind them, each visit site against the sites the site record carries, each visit panel, device or lighting code against the entries that kind’s own register carries at the visit site, each visit service class against the kind of code the visit names, panel service for a panel, device service for a device and lighting service for a lighting entry, each service class a planned-maintenance visit states against the plans for its site and service class whose window holds the visit start, and each span against itself, and counts them, and names divergent electrical visit records: a visit at a site the site record does not carry, a visit naming a panel, device or lighting code its register does not carry at its site, a visit whose service class is not the service class of the kind of code it names, a service class no maintenance plan covers for a planned-maintenance visit in its window, and a span that ends before it starts; then a visit code entered twice, a visit with no span and a visit naming codes of more than one kind, with the fix for each and what would change the verdict. No sites, panels, devices, lighting entries or plans leave those points unverified. Visits, sites, panels, devices, lighting entries and plans match by letters and digits, classes as written, spans as calendar days or days and times in UTC. An entry is a service visit: a visit code, a site code, at most one panel, device or lighting code, classes and a span. Verdict electric_visit_record_divergent, electric_visit_record_partial, electric_visit_record_unverified or electric_visit_record_consistent. POST /api/electric-visit-record-check. Reads the electrical records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Electrical Records reads an electrical service operator’s own service paper: the electrical operator, visit, site, installation, panel, device, lighting and maintenance records, as entries by serviced site, site class, service class, work class, crew class, panel class, device class, lighting class, cadence class and territory class with visit codes, site codes, install codes, panel codes, device codes, lighting codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the one panel, device or lighting code it answers to and the service class of that kind, its work class and crew class, each serviced site with the service classes in force there and its stated registered panel, device and lighting counts, each install entered under the install code issued here naming one panel, device or lighting code and class at its site and the code of the same kind it replaces at the same site, each panel, device and lighting entry under the code its own register issues with its class and the install behind it where one is stated, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a panel, a device, a lighting entry, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, authorizations, building and electrical codes, inspections and authority determinations, compliance, certifications, credentials and training, voltage, amperage, rating, load, wire, conductor and size figures, breakers, fuses, circuits, wiring, conduit, transformers and switchgear, grounding, bonding, lockout, arc flash and energized work, tests, measurements and lab results, condition, finding, cause, fault, damage and loss paper, safety, incident, injury and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, room, location and layout records, emergency and dispatch paper, rosters, hours and schedules, panel schedules, utility, meter, service entrance, tariff, billing and usage paper, generator, standby, battery, solar, charging and energy paper, lamp and bulb stock, emergency and exit lighting, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, warranties, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the electrical service operator’s own service paper: the operator register’s entries by kind (branch, service center or satellite) with the site, service, panel, device, lighting, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, the one panel, device or lighting code the work answers to where the record states one, a service class of that kind, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered panel, device and lighting counts and a service span; installs by install code with a site code, the one kind named, the panel, device or lighting code and class of that kind, the code of the same kind it replaces at the same site, an install span and a removal span, the install code issued here; panels by panel code with a site code, a panel class (panelboard or subpanel, two exclusive register labels), the install code behind the panel where one is stated and a span, read against the visits that name them; devices by device code with a site code, a device class (switch, receptacle or ceiling fan), the install code behind the device where one is stated and a span; lighting entries by lighting code with a site code, a lighting class (interior, exterior or sign, three broad register labels), the install code behind the entry where one is stated and a span, read against the visits that name them and the stated lighting count at the site; and maintenance plans by plan code with a site code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install needs no install. The service classes are panel service, device service and lighting service, one per kind, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-electrical-records-contract. Human page: https://weverlabs.com/agent-electrical-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_electric-site-record-check",
+      "title": "Electrical Site Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "site_classes": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily_common_areas",
+                    "single_family_residence"
+                  ]
+                },
+                "description": "Site classes the operator register lists."
+              },
+              "service_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "panel_service",
+                    "device_service",
+                    "lighting_service"
+                  ]
+                },
+                "description": "Service classes the operator register lists."
+              }
+            }
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily_common_areas",
+                    "single_family_residence"
+                  ],
+                  "description": "The site class."
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "panel_service",
+                      "device_service",
+                      "lighting_service"
+                    ]
+                  },
+                  "description": "Service classes in force at the site."
+                },
+                "panel_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of panels the operator registers at the site."
+                },
+                "device_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of devices the operator registers at the site."
+                },
+                "lighting_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of lighting entries the operator registers at the site."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Serviced sites by site code, each with its site class, service classes, stated registered panel, device and lighting counts and service span."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "installation",
+                    "maintenance"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit, installation and maintenance records naming sites."
+          },
+          "panels": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "panel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "panel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Panels the panel record carries, each with its site."
+          },
+          "devices": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "device"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "device": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Devices the device record carries, each with its site."
+          },
+          "lighting": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lighting"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lighting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lighting entries the lighting record carries, each with its site."
+          }
+        }
+      },
+      "description": "Agent Electrical Records: submit an electrical site record, the serviced sites as the operator’s own record of site codes and classes, read against the entries that name them, the operator register and the panel, device and lighting records: the reading moment; the site classes (office, retail, restaurant, warehouse, school, medical office, multifamily common areas or single-family residence) and service classes (panel service, device service or lighting service) the register lists; each site entry with its id, the site code, the site class, the service classes in force there, the stated panel count, device count and lighting count, each the operator’s registered total of that kind at the site, and the service span by start and end day; each visit, install or plan entry that names a site, with its id, the site code, the record it comes from (visit, installation or maintenance) and the day; each panel the panel record carries, with its id, the panel code and the site code; each device the device record carries, with its id, the device code and the site code; each lighting entry the lighting record carries, with its id, the lighting code and the site code. The signed report gives the sites and the records behind them, each site a visit, install or plan names against the sites the record carries, each site and service class against the register, each stated panel, device and lighting count against the entries that kind’s register carries at the site, and each span against itself, and counts them, and names divergent electrical site records: a site another record names that the site record does not carry, a site or service class the register does not list, a stated panel, device or lighting count the entries of that kind at the site do not answer to, and a span that ends before it starts; then a site code entered twice and a site with no service start, with the fix for each and what would change the verdict. No naming entries, register classes, panels, devices or lighting entries leave those points unverified. Sites and the entries naming them match by letters and digits, classes as written, figures as written numbers, days and spans as calendar days. An entry is a serviced site: an opaque site code, classes, stated registered counts by kind and a span. Verdict electric_site_record_divergent, electric_site_record_partial, electric_site_record_unverified or electric_site_record_consistent. POST /api/electric-site-record-check. Reads the electrical records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Electrical Records reads an electrical service operator’s own service paper: the electrical operator, visit, site, installation, panel, device, lighting and maintenance records, as entries by serviced site, site class, service class, work class, crew class, panel class, device class, lighting class, cadence class and territory class with visit codes, site codes, install codes, panel codes, device codes, lighting codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the one panel, device or lighting code it answers to and the service class of that kind, its work class and crew class, each serviced site with the service classes in force there and its stated registered panel, device and lighting counts, each install entered under the install code issued here naming one panel, device or lighting code and class at its site and the code of the same kind it replaces at the same site, each panel, device and lighting entry under the code its own register issues with its class and the install behind it where one is stated, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a panel, a device, a lighting entry, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, authorizations, building and electrical codes, inspections and authority determinations, compliance, certifications, credentials and training, voltage, amperage, rating, load, wire, conductor and size figures, breakers, fuses, circuits, wiring, conduit, transformers and switchgear, grounding, bonding, lockout, arc flash and energized work, tests, measurements and lab results, condition, finding, cause, fault, damage and loss paper, safety, incident, injury and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, room, location and layout records, emergency and dispatch paper, rosters, hours and schedules, panel schedules, utility, meter, service entrance, tariff, billing and usage paper, generator, standby, battery, solar, charging and energy paper, lamp and bulb stock, emergency and exit lighting, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, warranties, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the electrical service operator’s own service paper: the operator register’s entries by kind (branch, service center or satellite) with the site, service, panel, device, lighting, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, the one panel, device or lighting code the work answers to where the record states one, a service class of that kind, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered panel, device and lighting counts and a service span; installs by install code with a site code, the one kind named, the panel, device or lighting code and class of that kind, the code of the same kind it replaces at the same site, an install span and a removal span, the install code issued here; panels by panel code with a site code, a panel class (panelboard or subpanel, two exclusive register labels), the install code behind the panel where one is stated and a span, read against the visits that name them; devices by device code with a site code, a device class (switch, receptacle or ceiling fan), the install code behind the device where one is stated and a span; lighting entries by lighting code with a site code, a lighting class (interior, exterior or sign, three broad register labels), the install code behind the entry where one is stated and a span, read against the visits that name them and the stated lighting count at the site; and maintenance plans by plan code with a site code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install needs no install. The service classes are panel service, device service and lighting service, one per kind, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-electrical-records-contract. Human page: https://weverlabs.com/agent-electrical-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_electric-installation-record-check",
+      "title": "Electrical Installation Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "panel_classes": {
+                "type": "array",
+                "maxItems": 2,
+                "items": {
+                  "enum": [
+                    "panelboard",
+                    "subpanel"
+                  ]
+                },
+                "description": "Panel classes the operator register lists."
+              },
+              "device_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "switch",
+                    "receptacle",
+                    "ceiling_fan"
+                  ]
+                },
+                "description": "Device classes the operator register lists."
+              },
+              "lighting_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "interior",
+                    "exterior",
+                    "sign"
+                  ]
+                },
+                "description": "Lighting classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "install"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The install code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "kind": {
+                  "enum": [
+                    "panel",
+                    "device",
+                    "lighting"
+                  ],
+                  "description": "The registered kind."
+                },
+                "code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The panel, device or lighting code."
+                },
+                "class": {
+                  "enum": [
+                    "panelboard",
+                    "subpanel",
+                    "switch",
+                    "receptacle",
+                    "ceiling_fan",
+                    "interior",
+                    "exterior",
+                    "sign"
+                  ],
+                  "description": "The class of that kind."
+                },
+                "replaced_code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The replaced code of that kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "removal_starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "removal_ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Installs by install code, each with its site, one kind, the code and class of that kind, the code of that kind it replaces at the same site and the install and removal spans."
+          },
+          "panels": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "panel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "panel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Panels the panel record carries, each with its site and the install code it names."
+          },
+          "devices": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "device"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "device": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Devices the device record carries, each with its site and the install code it names."
+          },
+          "lighting": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lighting"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lighting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lighting entries the lighting record carries, each with its site and the install code it names."
+          }
+        }
+      },
+      "description": "Agent Electrical Records: submit an electrical installation record, where each install enters under the install code issued here and names exactly one kind, one panel, device or lighting code of that kind, its class and its site, read against the site record, the operator register and the panel, device and lighting records: the reading moment; the panel classes (panelboard or subpanel), device classes (switch, receptacle or ceiling fan) and lighting classes (interior, exterior or sign) the register lists; each site the site record carries, with its id and the site code; each install with its id, the install code, the site code, the kind it names (panel, device or lighting), the code of that kind, the class, the code of the same kind it replaces at the same site, the install span by start and end day and the removal span of the entry it replaces by start and end day; each panel, device and lighting entry its own register carries, with its id, its code, the site code and the install code it names where it states one. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install names no install code and needs none. The signed report gives the installs and the records behind them, each install site against the sites the site record carries, each class against the register’s classes for the install’s kind, each install code a registered entry names against the installs issued here for its kind, code and site, each replaced code against the install’s kind and site, and each install and removal span against itself, and counts them, and names divergent electrical installation records: an install at a site the site record does not carry, a class the register does not list for the install’s kind or a class of another kind, a registered entry naming an install code no install issued for its kind, code and site, a replaced code carried under another kind or at another site, and an install or removal span that ends before it starts; then an install code entered twice and an install with no install span, with the fix for each and what would change the verdict. No sites, register classes or registered entries leave those points unverified. Installs, sites and registered entries match by letters and digits, kinds and classes as written, spans as calendar days. An entry is an install: an install code, a site code, one kind, the code and class of that kind, the code it replaces and spans. Verdict electric_installation_record_divergent, electric_installation_record_partial, electric_installation_record_unverified or electric_installation_record_consistent. POST /api/electric-installation-record-check. Reads the electrical records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Electrical Records reads an electrical service operator’s own service paper: the electrical operator, visit, site, installation, panel, device, lighting and maintenance records, as entries by serviced site, site class, service class, work class, crew class, panel class, device class, lighting class, cadence class and territory class with visit codes, site codes, install codes, panel codes, device codes, lighting codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the one panel, device or lighting code it answers to and the service class of that kind, its work class and crew class, each serviced site with the service classes in force there and its stated registered panel, device and lighting counts, each install entered under the install code issued here naming one panel, device or lighting code and class at its site and the code of the same kind it replaces at the same site, each panel, device and lighting entry under the code its own register issues with its class and the install behind it where one is stated, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a panel, a device, a lighting entry, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, authorizations, building and electrical codes, inspections and authority determinations, compliance, certifications, credentials and training, voltage, amperage, rating, load, wire, conductor and size figures, breakers, fuses, circuits, wiring, conduit, transformers and switchgear, grounding, bonding, lockout, arc flash and energized work, tests, measurements and lab results, condition, finding, cause, fault, damage and loss paper, safety, incident, injury and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, room, location and layout records, emergency and dispatch paper, rosters, hours and schedules, panel schedules, utility, meter, service entrance, tariff, billing and usage paper, generator, standby, battery, solar, charging and energy paper, lamp and bulb stock, emergency and exit lighting, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, warranties, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the electrical service operator’s own service paper: the operator register’s entries by kind (branch, service center or satellite) with the site, service, panel, device, lighting, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, the one panel, device or lighting code the work answers to where the record states one, a service class of that kind, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered panel, device and lighting counts and a service span; installs by install code with a site code, the one kind named, the panel, device or lighting code and class of that kind, the code of the same kind it replaces at the same site, an install span and a removal span, the install code issued here; panels by panel code with a site code, a panel class (panelboard or subpanel, two exclusive register labels), the install code behind the panel where one is stated and a span, read against the visits that name them; devices by device code with a site code, a device class (switch, receptacle or ceiling fan), the install code behind the device where one is stated and a span; lighting entries by lighting code with a site code, a lighting class (interior, exterior or sign, three broad register labels), the install code behind the entry where one is stated and a span, read against the visits that name them and the stated lighting count at the site; and maintenance plans by plan code with a site code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install needs no install. The service classes are panel service, device service and lighting service, one per kind, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-electrical-records-contract. Human page: https://weverlabs.com/agent-electrical-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_electric-panel-record-check",
+      "title": "Electrical Panel Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "panel_classes": {
+                "type": "array",
+                "maxItems": 2,
+                "items": {
+                  "enum": [
+                    "panelboard",
+                    "subpanel"
+                  ]
+                },
+                "description": "Panel classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "installs": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "install"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "kind": {
+                  "enum": [
+                    "panel",
+                    "device",
+                    "lighting"
+                  ]
+                },
+                "code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Installs the installation record issues, each with its site, the kind it names and the code of that kind."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "panel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a panel, each with its site and panel code."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "panel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "panel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The panel code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "panel_class": {
+                  "enum": [
+                    "panelboard",
+                    "subpanel"
+                  ],
+                  "description": "The panel class."
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The install code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Panels by panel code, each with its site, panel class, the install code it names where it states one and span."
+          }
+        }
+      },
+      "description": "Agent Electrical Records: submit an electrical panel record, the panel register by panel code, where each panel enters under the panel code issued here, read against the site record, the operator register, the installation record and the visit record: the reading moment; the panel classes (panelboard or subpanel) the register lists, two mutually exclusive register labels that state no relation to any other panel; each site the site record carries, with its id and the site code; each install the installation record issues, with its id, the install code, the site code, the kind it names and the code of that kind; each visit the visit record carries that names a panel, with its id, the visit code, the site code and the panel code; each panel with its id, the panel code, the site code, the panel class, the install code behind the panel where one is stated and the span by start and end day. The signed report gives the panels and the records behind them, each panel site against the sites the site record carries, each panel class against the register, each install code a panel names against the installs issued for that panel at its site, each panel a visit names against the panels the record carries at the visit site, and each span against itself, and counts them, and names divergent electrical panel records: a panel at a site the site record does not carry, a panel class the register does not list, a panel naming an install code no install issued for that panel at its site, a visit naming a panel the panel record does not carry at its site, and a span that ends before it starts; then a panel code entered twice and a panel with no span start, with the fix for each and what would change the verdict. No sites, register classes, installs or visits leave those points unverified. Panels, sites, installs and visits match by letters and digits, kinds and classes as written, spans as calendar days. An entry is a registered panel: an opaque panel code, a site code, a panel class, the install code where stated and a span, with the visits that answer to it. Verdict electric_panel_record_divergent, electric_panel_record_partial, electric_panel_record_unverified or electric_panel_record_consistent. POST /api/electric-panel-record-check. Reads the electrical records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Electrical Records reads an electrical service operator’s own service paper: the electrical operator, visit, site, installation, panel, device, lighting and maintenance records, as entries by serviced site, site class, service class, work class, crew class, panel class, device class, lighting class, cadence class and territory class with visit codes, site codes, install codes, panel codes, device codes, lighting codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the one panel, device or lighting code it answers to and the service class of that kind, its work class and crew class, each serviced site with the service classes in force there and its stated registered panel, device and lighting counts, each install entered under the install code issued here naming one panel, device or lighting code and class at its site and the code of the same kind it replaces at the same site, each panel, device and lighting entry under the code its own register issues with its class and the install behind it where one is stated, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a panel, a device, a lighting entry, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, authorizations, building and electrical codes, inspections and authority determinations, compliance, certifications, credentials and training, voltage, amperage, rating, load, wire, conductor and size figures, breakers, fuses, circuits, wiring, conduit, transformers and switchgear, grounding, bonding, lockout, arc flash and energized work, tests, measurements and lab results, condition, finding, cause, fault, damage and loss paper, safety, incident, injury and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, room, location and layout records, emergency and dispatch paper, rosters, hours and schedules, panel schedules, utility, meter, service entrance, tariff, billing and usage paper, generator, standby, battery, solar, charging and energy paper, lamp and bulb stock, emergency and exit lighting, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, warranties, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the electrical service operator’s own service paper: the operator register’s entries by kind (branch, service center or satellite) with the site, service, panel, device, lighting, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, the one panel, device or lighting code the work answers to where the record states one, a service class of that kind, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered panel, device and lighting counts and a service span; installs by install code with a site code, the one kind named, the panel, device or lighting code and class of that kind, the code of the same kind it replaces at the same site, an install span and a removal span, the install code issued here; panels by panel code with a site code, a panel class (panelboard or subpanel, two exclusive register labels), the install code behind the panel where one is stated and a span, read against the visits that name them; devices by device code with a site code, a device class (switch, receptacle or ceiling fan), the install code behind the device where one is stated and a span; lighting entries by lighting code with a site code, a lighting class (interior, exterior or sign, three broad register labels), the install code behind the entry where one is stated and a span, read against the visits that name them and the stated lighting count at the site; and maintenance plans by plan code with a site code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install needs no install. The service classes are panel service, device service and lighting service, one per kind, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-electrical-records-contract. Human page: https://weverlabs.com/agent-electrical-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_electric-device-record-check",
+      "title": "Electrical Device Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "device_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "switch",
+                    "receptacle",
+                    "ceiling_fan"
+                  ]
+                },
+                "description": "Device classes the operator register lists."
+              }
+            }
+          },
+          "installs": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "install"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "kind": {
+                  "enum": [
+                    "panel",
+                    "device",
+                    "lighting"
+                  ]
+                },
+                "code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Installs the installation record issues, each with its site, the kind it names and the code of that kind."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "device"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "device": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The device code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "device_class": {
+                  "enum": [
+                    "switch",
+                    "receptacle",
+                    "ceiling_fan"
+                  ],
+                  "description": "The device class."
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The install code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Devices by device code, each with its site, device class, the install code it names where it states one and span."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "device"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "device": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "installation"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit and installation records naming devices."
+          }
+        }
+      },
+      "description": "Agent Electrical Records: submit an electrical device record, the device register by device code, where each device enters under the device code issued here, read against the entries that name devices, the operator register and the installation record: the reading moment; the device classes (switch, receptacle or ceiling fan) the register lists, three generic register labels; each install the installation record issues, with its id, the install code, the site code, the kind it names and the code of that kind; each device entry with its id, the device code, the site code, the device class, the install code behind the device where one is stated and the span by start and end day; each visit or install entry that names a device, with its id, the device code, the record it comes from (visit or installation) and the day. The signed report gives the devices and the records behind them, each device another entry names against the devices the record carries, each device class against the register, each install code a device names against the installs issued for that device at its site, and each span against itself, and counts them, and names divergent electrical device records: a device another record names that the device record does not carry, a device class the register does not list, a device naming an install code no install issued for that device at its site, and a span that ends before it starts; then a device code entered twice and a device with no span start, with the fix for each and what would change the verdict. No naming entries, register classes or installs leave those points unverified. Devices, entries naming devices and installs match by letters and digits, kinds and classes as written, days and spans as calendar days. An entry is a registered device: an opaque device code, a site code, a device class, the install code where stated and a span; the register holds the devices the operator registers. Verdict electric_device_record_divergent, electric_device_record_partial, electric_device_record_unverified or electric_device_record_consistent. POST /api/electric-device-record-check. Reads the electrical records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Electrical Records reads an electrical service operator’s own service paper: the electrical operator, visit, site, installation, panel, device, lighting and maintenance records, as entries by serviced site, site class, service class, work class, crew class, panel class, device class, lighting class, cadence class and territory class with visit codes, site codes, install codes, panel codes, device codes, lighting codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the one panel, device or lighting code it answers to and the service class of that kind, its work class and crew class, each serviced site with the service classes in force there and its stated registered panel, device and lighting counts, each install entered under the install code issued here naming one panel, device or lighting code and class at its site and the code of the same kind it replaces at the same site, each panel, device and lighting entry under the code its own register issues with its class and the install behind it where one is stated, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a panel, a device, a lighting entry, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, authorizations, building and electrical codes, inspections and authority determinations, compliance, certifications, credentials and training, voltage, amperage, rating, load, wire, conductor and size figures, breakers, fuses, circuits, wiring, conduit, transformers and switchgear, grounding, bonding, lockout, arc flash and energized work, tests, measurements and lab results, condition, finding, cause, fault, damage and loss paper, safety, incident, injury and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, room, location and layout records, emergency and dispatch paper, rosters, hours and schedules, panel schedules, utility, meter, service entrance, tariff, billing and usage paper, generator, standby, battery, solar, charging and energy paper, lamp and bulb stock, emergency and exit lighting, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, warranties, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the electrical service operator’s own service paper: the operator register’s entries by kind (branch, service center or satellite) with the site, service, panel, device, lighting, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, the one panel, device or lighting code the work answers to where the record states one, a service class of that kind, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered panel, device and lighting counts and a service span; installs by install code with a site code, the one kind named, the panel, device or lighting code and class of that kind, the code of the same kind it replaces at the same site, an install span and a removal span, the install code issued here; panels by panel code with a site code, a panel class (panelboard or subpanel, two exclusive register labels), the install code behind the panel where one is stated and a span, read against the visits that name them; devices by device code with a site code, a device class (switch, receptacle or ceiling fan), the install code behind the device where one is stated and a span; lighting entries by lighting code with a site code, a lighting class (interior, exterior or sign, three broad register labels), the install code behind the entry where one is stated and a span, read against the visits that name them and the stated lighting count at the site; and maintenance plans by plan code with a site code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install needs no install. The service classes are panel service, device service and lighting service, one per kind, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-electrical-records-contract. Human page: https://weverlabs.com/agent-electrical-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_electric-lighting-record-check",
+      "title": "Electrical Lighting Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "lighting_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "interior",
+                    "exterior",
+                    "sign"
+                  ]
+                },
+                "description": "Lighting classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "lighting_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Sites the site record carries, each with the registered lighting count it states."
+          },
+          "installs": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "install"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "kind": {
+                  "enum": [
+                    "panel",
+                    "device",
+                    "lighting"
+                  ]
+                },
+                "code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Installs the installation record issues, each with its site, the kind it names and the code of that kind."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "lighting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a lighting entry, each with its site and lighting code."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lighting"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "lighting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The lighting code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "lighting_class": {
+                  "enum": [
+                    "interior",
+                    "exterior",
+                    "sign"
+                  ],
+                  "description": "The lighting class."
+                },
+                "install": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The install code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Lighting entries by lighting code, each with its site, lighting class, the install code it names where it states one and span."
+          }
+        }
+      },
+      "description": "Agent Electrical Records: submit an electrical lighting record, the lighting register by lighting code, where each lighting entry enters under the lighting code issued here, read against the site record, the operator register, the installation record and the visit record: the reading moment; the lighting classes (interior, exterior or sign) the register lists, three broad register labels that name no place; each site the site record carries, with its id, the site code and the stated registered lighting count; each install the installation record issues, with its id, the install code, the site code, the kind it names and the code of that kind; each visit the visit record carries that names a lighting entry, with its id, the visit code, the site code and the lighting code; each lighting entry with its id, the lighting code, the site code, the lighting class, the install code behind the entry where one is stated and the span by start and end day. The signed report gives the lighting entries and the records behind them, each entry site against the sites the site record carries, each lighting class against the register, each install code an entry names against the installs issued for that entry at its site, each lighting entry a visit names against the entries the record carries at the visit site, each stated lighting count against the entries the record carries at the site, and each span against itself, and counts them, and names divergent electrical lighting records: a lighting entry at a site the site record does not carry, a lighting class the register does not list, an entry naming an install code no install issued for that entry at its site, a visit naming a lighting entry the lighting record does not carry at its site, a stated lighting count the entries at the site do not answer to, and a span that ends before it starts; then a lighting code entered twice and an entry with no span start, with the fix for each and what would change the verdict. No sites, register classes, installs or visits leave those points unverified. Lighting entries, sites, installs and visits match by letters and digits, kinds and classes as written, figures as written numbers, spans as calendar days. An entry is an operator-registered lighting entry: an opaque lighting code, a site code, a lighting class, the install code where stated and a span, with the visits that answer to it. Verdict electric_lighting_record_divergent, electric_lighting_record_partial, electric_lighting_record_unverified or electric_lighting_record_consistent. POST /api/electric-lighting-record-check. Reads the electrical records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Electrical Records reads an electrical service operator’s own service paper: the electrical operator, visit, site, installation, panel, device, lighting and maintenance records, as entries by serviced site, site class, service class, work class, crew class, panel class, device class, lighting class, cadence class and territory class with visit codes, site codes, install codes, panel codes, device codes, lighting codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the one panel, device or lighting code it answers to and the service class of that kind, its work class and crew class, each serviced site with the service classes in force there and its stated registered panel, device and lighting counts, each install entered under the install code issued here naming one panel, device or lighting code and class at its site and the code of the same kind it replaces at the same site, each panel, device and lighting entry under the code its own register issues with its class and the install behind it where one is stated, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a panel, a device, a lighting entry, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, authorizations, building and electrical codes, inspections and authority determinations, compliance, certifications, credentials and training, voltage, amperage, rating, load, wire, conductor and size figures, breakers, fuses, circuits, wiring, conduit, transformers and switchgear, grounding, bonding, lockout, arc flash and energized work, tests, measurements and lab results, condition, finding, cause, fault, damage and loss paper, safety, incident, injury and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, room, location and layout records, emergency and dispatch paper, rosters, hours and schedules, panel schedules, utility, meter, service entrance, tariff, billing and usage paper, generator, standby, battery, solar, charging and energy paper, lamp and bulb stock, emergency and exit lighting, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, warranties, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the electrical service operator’s own service paper: the operator register’s entries by kind (branch, service center or satellite) with the site, service, panel, device, lighting, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, the one panel, device or lighting code the work answers to where the record states one, a service class of that kind, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered panel, device and lighting counts and a service span; installs by install code with a site code, the one kind named, the panel, device or lighting code and class of that kind, the code of the same kind it replaces at the same site, an install span and a removal span, the install code issued here; panels by panel code with a site code, a panel class (panelboard or subpanel, two exclusive register labels), the install code behind the panel where one is stated and a span, read against the visits that name them; devices by device code with a site code, a device class (switch, receptacle or ceiling fan), the install code behind the device where one is stated and a span; lighting entries by lighting code with a site code, a lighting class (interior, exterior or sign, three broad register labels), the install code behind the entry where one is stated and a span, read against the visits that name them and the stated lighting count at the site; and maintenance plans by plan code with a site code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install needs no install. The service classes are panel service, device service and lighting service, one per kind, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-electrical-records-contract. Human page: https://weverlabs.com/agent-electrical-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_electric-maintenance-record-check",
+      "title": "Electrical Maintenance Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "service_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "panel_service",
+                    "device_service",
+                    "lighting_service"
+                  ]
+                },
+                "description": "Service classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "service_class": {
+                  "enum": [
+                    "panel_service",
+                    "device_service",
+                    "lighting_service"
+                  ]
+                },
+                "work_class": {
+                  "enum": [
+                    "planned_maintenance",
+                    "repair_work",
+                    "installation_work",
+                    "removal_work"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Visits the visit record carries, each with its site, service class, work class and day."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plan"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "plan": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The plan code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "service_class": {
+                  "enum": [
+                    "panel_service",
+                    "device_service",
+                    "lighting_service"
+                  ],
+                  "description": "The service class."
+                },
+                "cadence_class": {
+                  "enum": [
+                    "monthly",
+                    "quarterly",
+                    "semiannual",
+                    "annual"
+                  ],
+                  "description": "The cadence class."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "ended"
+                  ],
+                  "description": "The plan status."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance plans by plan code, each with its site, service class, cadence class, status and window."
+          }
+        }
+      },
+      "description": "Agent Electrical Records: submit an electrical maintenance record, the standing maintenance plans by site and service class with cadence windows, read against the site record, the operator register and the visit record: the reading moment; the service classes (panel service, device service or lighting service) the register lists; each site the site record carries, with its id and the site code; each visit the visit record carries, with its id, the visit code, the site code, the service class, the work class (planned maintenance, repair work, installation work or removal work) and the day; each plan with its id, the plan code, the site code, the service class, the cadence class (monthly, quarterly, semiannual or annual), the status (active or ended) and the window by start and end day. The signed report gives the plans and the records behind them, each plan site against the sites the site record carries and each plan service class against the register, each window against itself, each active plan against the other active plans for the same site and service class, and each active plan window, up to its end or the reading moment, against the planned-maintenance visits at its site stating its service class that keep it within its cadence, and counts them, and names divergent electrical maintenance records: a plan at a site the site record does not carry or of a service class the register does not list, a window that ends before it starts, two active plans for one site and service class with overlapping windows, and an active plan with a stretch longer than its cadence and no planned-maintenance visit in it; then a plan code entered twice and a plan with no window, with the fix for each and what would change the verdict. No sites, register classes or visits leave those points unverified. Plans, sites and visits match by letters and digits, classes and statuses as written, windows and days as calendar days; a cadence is the operator’s own stated cadence and allows at most 31, 92, 183 or 366 days between visits, and the reading is arithmetic about the records. An entry is a standing maintenance plan at a site: a plan code, a site code, a service class, a cadence class, a status and a window. Verdict electric_maintenance_record_divergent, electric_maintenance_record_partial, electric_maintenance_record_unverified or electric_maintenance_record_consistent. POST /api/electric-maintenance-record-check. Reads the electrical records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Electrical Records reads an electrical service operator’s own service paper: the electrical operator, visit, site, installation, panel, device, lighting and maintenance records, as entries by serviced site, site class, service class, work class, crew class, panel class, device class, lighting class, cadence class and territory class with visit codes, site codes, install codes, panel codes, device codes, lighting codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the one panel, device or lighting code it answers to and the service class of that kind, its work class and crew class, each serviced site with the service classes in force there and its stated registered panel, device and lighting counts, each install entered under the install code issued here naming one panel, device or lighting code and class at its site and the code of the same kind it replaces at the same site, each panel, device and lighting entry under the code its own register issues with its class and the install behind it where one is stated, and each maintenance plan as a cadence window by site and service class. Each entry is a site, a class, a visit, an install, a panel, a device, a lighting entry, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s serial or model identity. Licenses, permits, filings, authorizations, building and electrical codes, inspections and authority determinations, compliance, certifications, credentials and training, voltage, amperage, rating, load, wire, conductor and size figures, breakers, fuses, circuits, wiring, conduit, transformers and switchgear, grounding, bonding, lockout, arc flash and energized work, tests, measurements and lab results, condition, finding, cause, fault, damage and loss paper, safety, incident, injury and hazard paper, methods, tools and instructions, customer, client, occupant, address, access, room, location and layout records, emergency and dispatch paper, rosters, hours and schedules, panel schedules, utility, meter, service entrance, tariff, billing and usage paper, generator, standby, battery, solar, charging and energy paper, lamp and bulb stock, emergency and exit lighting, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, warranties, claims, insurance policies and settlements, projects, contract clauses and signatures, prices, rates, fees, bids, quotes, invoices and payments, and records naming a worker are no input to these checks. The ground is the electrical service operator’s own service paper: the operator register’s entries by kind (branch, service center or satellite) with the site, service, panel, device, lighting, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, the one panel, device or lighting code the work answers to where the record states one, a service class of that kind, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered panel, device and lighting counts and a service span; installs by install code with a site code, the one kind named, the panel, device or lighting code and class of that kind, the code of the same kind it replaces at the same site, an install span and a removal span, the install code issued here; panels by panel code with a site code, a panel class (panelboard or subpanel, two exclusive register labels), the install code behind the panel where one is stated and a span, read against the visits that name them; devices by device code with a site code, a device class (switch, receptacle or ceiling fan), the install code behind the device where one is stated and a span; lighting entries by lighting code with a site code, a lighting class (interior, exterior or sign, three broad register labels), the install code behind the entry where one is stated and a span, read against the visits that name them and the stated lighting count at the site; and maintenance plans by plan code with a site code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits at the site. Each panel, device and lighting code is issued by its own register, so an entry that stood before any install needs no install. The service classes are panel service, device service and lighting service, one per kind, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-electrical-records-contract. Human page: https://weverlabs.com/agent-electrical-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,

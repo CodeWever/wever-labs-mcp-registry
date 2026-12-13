@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.CodeWever/wever-labs-products",
-  "description": "977 main tools, 960 production tools, 218 free tools. Hosted Harness Runtime for buyer-signed goals.",
+  "description": "985 main tools, 968 production tools, 220 free tools. Hosted Harness Runtime for buyer-signed goals.",
   "title": "Wever Labs Agent Products",
   "repository": {
     "url": "https://github.com/CodeWever/wever-labs-mcp-registry",
     "source": "github"
   },
-  "version": "0.8.2-registry.93",
+  "version": "0.8.2-registry.94",
   "websiteUrl": "https://weverlabs.com",
   "icons": [
     {
