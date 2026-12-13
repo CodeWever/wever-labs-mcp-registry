@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.95",
+  "version": "0.8.2-registry.96",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 992 main tools, including 975 production tools. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 222 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1000 main tools, including 983 production tools. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 224 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -183841,6 +183841,1978 @@
         }
       },
       "description": "Agent Roofing Records: submit a roofing maintenance record, the standing maintenance plans by section and service class with cadence windows, read against the site record, the section record, the operator register and the visit record: the reading moment; the service classes (covering service) the register lists; each site the site record carries, with its id and the site code; each section the section record carries, with its id, the section code and its one site code; each visit the visit record carries, with its id, the visit code, the section code, the service class, the work class (planned maintenance, repair work, installation work or removal work) and the day; each plan with its id, the plan code, the site code, the section code, the service class, the cadence class (monthly, quarterly, semiannual or annual), the status (active or ended) and the window by start and end day. The signed report gives the plans and the records behind them, each plan site against the sites the site record carries, each plan section against the sections the section record carries at the plan site, each service class against the register, each window against itself, each active plan against the other active plans for the same section and service class, and each active plan window against the planned-maintenance visits for its section that keep it within its cadence, and counts them, and names divergent roofing maintenance records: a plan at a site, under a section or of a service class the records do not carry, a plan naming a section the section record carries at another site, a window that ends before it starts, two active plans for one section and service class with overlapping windows, and an active plan window with a stretch longer than its cadence and no planned-maintenance visit for its section in it; then a plan code entered twice and a plan with no window, with the fix for each and what would change the verdict. No sites, sections, register lists or visits leave those points unverified. Plans, sites, sections and visits match by letters and digits, classes and statuses as written, windows and days as calendar days; a cadence is the operator’s own stated cadence and each stretch is arithmetic about the records. A plan names no plan class and no task: every entry carries opaque codes, classes, a status and a window. Verdict roofing_maintenance_record_divergent, roofing_maintenance_record_partial, roofing_maintenance_record_unverified or roofing_maintenance_record_consistent. POST /api/roofing-maintenance-record-check. Reads the roofing records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Roofing Records reads a roofing service operator’s own service paper: the roofing operator, visit, site, installation, section, covering and maintenance records, as entries by serviced site, site class, service class, work class, crew class, covering class, cadence class and territory class with visit codes, site codes, section codes, covering codes, install codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its section and the covering of that section it answers to, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered section and covering counts, each section as a persistent coded division of one site with the covering it states, each install entered under the install code issued here naming one covering under its section and the covering it replaces under the same section, each covering under the covering code its own register issues with its one section, its class and the install behind it where one is stated, one covering on a section at a time, and each maintenance plan as a cadence window by section and service class. Each entry is a site, a section, a covering, a class, a visit, an install, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, harness, scaffold, ladder and anchor paper and work at height, structural, deck, truss, rafter, load, slope, pitch, area, square, measurement, layer, tear-off, underlayment and fastening figures, tests and lab results, condition, finding, cause, leak, damage, moisture, mold, age, lifespan, performance and rating paper, manufacturers, brands, products and colors, weather, storm, hail, wind and fire paper, methods, tools and instructions, flashing, penetration, skylight, chimney, attic, ventilation, soffit, fascia, ridge, valley, curb, edge, coating, gutter, drainage and downspout records, solar and energy paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and height records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the roofing service operator’s own service paper, read as a hierarchy of codes: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, covering, crew and territory classes each lists, a stated site count and stated registered counts by kind; service visits by visit code with a site code, a section code, the covering of that section the work answers to where the record states one, a service class, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered section and covering counts and a service span; sections by section code, each a persistent coded division of exactly one site with no class, the covering it states and a span, read against the coverings under it and the entries that name it; installs by install code with a site code, a section code, the covering code, the covering class, the covering it replaces under the same section, an install span and a removal span, the install code issued here; coverings by covering code under exactly one section, with a covering class (shingle, membrane, metal or tile, four register labels), the install code behind the covering where one is stated and a span, one covering on a section at a time and replaced while the section persists; and maintenance plans by plan code with a site code, a section code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the section. A section is never installed, and a covering that stood before any install needs no install. The one service class is covering service, and the territory classes (local, metro, regional or multi-region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-roofing-records-contract. Human page: https://weverlabs.com/agent-roofing-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_painting-operator-record-check",
+      "title": "Painting Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "branch",
+                    "service_center",
+                    "satellite"
+                  ],
+                  "description": "The entry class."
+                },
+                "site_classes": {
+                  "type": "array",
+                  "maxItems": 8,
+                  "items": {
+                    "enum": [
+                      "office",
+                      "retail",
+                      "restaurant",
+                      "warehouse",
+                      "school",
+                      "medical_office",
+                      "multifamily",
+                      "single_family_residence"
+                    ]
+                  }
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 2,
+                  "items": {
+                    "enum": [
+                      "surface_service",
+                      "coating_service"
+                    ]
+                  }
+                },
+                "surface_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "wall",
+                      "ceiling",
+                      "trim",
+                      "door"
+                    ]
+                  }
+                },
+                "coating_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "flat",
+                      "satin",
+                      "gloss"
+                    ]
+                  }
+                },
+                "crew_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "small_crew",
+                      "standard_crew",
+                      "large_crew",
+                      "application_crew"
+                    ]
+                  }
+                },
+                "territory_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "local",
+                      "metro",
+                      "regional",
+                      "multi_region"
+                    ]
+                  }
+                },
+                "site_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of sites stated."
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "area",
+                          "surface",
+                          "coating"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "planned",
+                    "retired"
+                  ]
+                },
+                "in_service_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with their classes and figures."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "site",
+                    "application",
+                    "area",
+                    "surface",
+                    "coating",
+                    "maintenance"
+                  ]
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily",
+                    "single_family_residence"
+                  ]
+                },
+                "service_class": {
+                  "enum": [
+                    "surface_service",
+                    "coating_service"
+                  ]
+                },
+                "surface_class": {
+                  "enum": [
+                    "wall",
+                    "ceiling",
+                    "trim",
+                    "door"
+                  ]
+                },
+                "coating_class": {
+                  "enum": [
+                    "flat",
+                    "satin",
+                    "gloss"
+                  ]
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "application_crew"
+                  ]
+                },
+                "territory_class": {
+                  "enum": [
+                    "local",
+                    "metro",
+                    "regional",
+                    "multi_region"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Painting Records: submit a painting operator record, the operator register of entries by entry class and classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (branch, service center or satellite), the site classes (office, retail, restaurant, warehouse, school, medical office, multifamily or single-family residence), service classes (surface service or coating service), surface classes (wall, ceiling, trim or door), coating classes (flat, satin or gloss), crew classes (small crew, standard crew, large crew or application crew) and territory classes (local, metro, regional or multi region) the register lists there, the stated site count, the stated registered count for each kind (area, surface or coating), the status (active, planned or retired) and the day in service; each entry in the other records that names a register entry, with its id, the register entry code, the record it comes from (visit, site, application, area, surface, coating or maintenance), the site code, the site, service, surface, coating, crew and territory class it uses and the day recorded. The signed report gives the register and the entries behind it, each entry another record names against a register entry, each class a later entry uses against the classes the register lists at its entry, each class a live register entry lists against the classes the later entries carry, each stated site count against the distinct sites named at its entry, and each stated count by kind against the area, surface or coating entries naming its entry, and counts them, and names divergent painting operator records: a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a class a live register entry lists that no later entry carries, and a stated site count or count by kind below what the records name at its entry; then an entry registered twice and an undated entry, with the fix for each and what would change the verdict. No later entries leave those points unverified. Register entries and the entries naming them match by letters and digits, classes and statuses as written, figures as written numbers, dates by the day. A painting register of entries by entry class and classes with stated figures, areas, surfaces and coatings in it as stated registered counts alone: every entry carries opaque codes, classes, figures and days. Verdict painting_operator_record_divergent, painting_operator_record_partial, painting_operator_record_unverified or painting_operator_record_consistent. POST /api/painting-operator-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_painting-visit-record-check",
+      "title": "Painting Visit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "areas": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "area"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Areas the area record carries, each with its one site."
+          },
+          "surfaces": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "surface"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Surfaces the surface record carries, each with its one area."
+          },
+          "coatings": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "coating"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Coatings the coating record carries, each with its one surface."
+          },
+          "plans": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plan"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plan": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "service_class": {
+                  "enum": [
+                    "surface_service",
+                    "coating_service"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance plans by plan code, each with its area, service class and window."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The area code."
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The surface code."
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The coating code."
+                },
+                "service_class": {
+                  "enum": [
+                    "surface_service",
+                    "coating_service"
+                  ],
+                  "description": "The service class."
+                },
+                "work_class": {
+                  "enum": [
+                    "planned_maintenance",
+                    "repair_work",
+                    "application_work",
+                    "removal_work"
+                  ],
+                  "description": "The work class."
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "application_crew"
+                  ],
+                  "description": "The crew class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Service visits by visit code, each with its site, its area, at most one surface or coating in that area, classes and span."
+          }
+        }
+      },
+      "description": "Agent Painting Records: submit a painting visit record, the spine of the eight checks, where each service visit to a serviced site enters under the visit code issued here, names its area and at most one surface or coating standing in that area, read up the hierarchy against the site record, the area record, the surface record, the coating record and the maintenance record: the reading moment; each site the site record carries, with its id and the site code; each area the area record carries, with its id, the area code and its one site code; each surface the surface record carries, with its id, the surface code and its one area code; each coating the coating record carries, with its id, the coating code and its one surface code; each maintenance plan the maintenance record carries, with its id, the plan code, the area code, the service class and the window by start and end day; each service visit with its id, the visit code, the site code, the area code, the surface code or the coating code in that area the work answers to where the record states one, the service class (surface service or coating service), the work class (planned maintenance, repair work, application work or removal work), the crew class (small crew, standard crew, large crew or application crew) and the span by start and end, as a day or a day and time in UTC. The signed report gives the visits and the records behind them, each visit site against the sites the site record carries, each visit area against the areas the area record carries at the visit site, each visit surface against the surfaces the surface record carries in the visit area, each visit coating against the coatings the coating record carries on a surface in the visit area, each service class against the kind the visit names, each service class a planned-maintenance visit states against the plans for its area and service class whose window holds the visit start, and each span against itself, and counts them, and names divergent painting visit records: a visit at a site the site record does not carry, a visit naming an area the area record does not carry at its site, a visit naming a surface the surface record does not carry in its area, a visit naming a coating the coating record does not carry on a surface in its area, a service class that is not the service class of the kind named, a service class no maintenance plan covers for a planned-maintenance visit’s area in its window, and a span that ends before it starts; then a visit code entered twice, a visit with no span, a visit naming a surface or coating with no area and a visit naming both a surface and a coating, with the fix for each and what would change the verdict. No sites, areas, surfaces, coatings or plans leave those points unverified. Visits, sites, areas, surfaces, coatings and plans match by letters and digits, classes as written, spans as calendar days or days and times in UTC. A painting visit entry is a service visit: a visit code, a site code, an area code, at most one surface or coating in that area, classes and a span. Verdict painting_visit_record_divergent, painting_visit_record_partial, painting_visit_record_unverified or painting_visit_record_consistent. POST /api/painting-visit-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_painting-site-record-check",
+      "title": "Painting Site Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "site_classes": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily",
+                    "single_family_residence"
+                  ]
+                },
+                "description": "Site classes the operator register lists."
+              },
+              "service_classes": {
+                "type": "array",
+                "maxItems": 2,
+                "items": {
+                  "enum": [
+                    "surface_service",
+                    "coating_service"
+                  ]
+                },
+                "description": "Service classes the operator register lists."
+              }
+            }
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily",
+                    "single_family_residence"
+                  ],
+                  "description": "The site class."
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 2,
+                  "items": {
+                    "enum": [
+                      "surface_service",
+                      "coating_service"
+                    ]
+                  },
+                  "description": "Service classes in force at the site."
+                },
+                "area_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of areas the operator registers at the site."
+                },
+                "surface_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of surfaces the operator registers in the site’s areas."
+                },
+                "coating_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of coatings the operator registers on the site’s surfaces."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Serviced sites by site code, each with its site class, service classes, stated registered area, surface and coating counts and service span."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "application",
+                    "maintenance"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit, application and maintenance records naming sites."
+          },
+          "areas": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "area"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Areas the area record carries, each with its one site."
+          },
+          "surfaces": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "surface"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Surfaces the surface record carries, each with its one area."
+          },
+          "coatings": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "coating"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Coatings the coating record carries, each with its one surface."
+          }
+        }
+      },
+      "description": "Agent Painting Records: submit a painting site record, the serviced sites as the operator’s own record of site codes and classes with registered totals, read against the entries that name them, the operator register and the area, surface and coating records: the reading moment; the site classes (office, retail, restaurant, warehouse, school, medical office, multifamily or single-family residence) and service classes (surface service or coating service) the register lists; each site entry with its id, the site code, the site class, the service classes in force there, the stated area count, surface count and coating count, each the operator’s registered total of that kind at the site, and the service span by start and end day; each visit, application or plan entry that names a site, with its id, the site code, the record it comes from (visit, application or maintenance) and the day; each area the area record carries, with its id, the area code and its one site code; each surface the surface record carries, with its id, the surface code and its one area code; each coating the coating record carries, with its id, the coating code and its one surface code. The signed report gives the sites and the records behind them, each site another entry names against the sites the record carries, each site and service class against the register, each stated area count against the areas the area record carries at the site, each stated surface count against the surfaces carried in those areas, each stated coating count against the coatings carried on those surfaces, and each service span against itself, and counts them, and names divergent painting site records: a site another entry names that the record does not carry, a site or service class the register does not list, a stated area, surface or coating count the registered codes at the site do not answer to, and a service span that ends before it starts; then a site code entered twice and a site with no service start, with the fix for each and what would change the verdict. No entries naming sites, register lists or areas leave those points unverified. Sites, areas, surfaces, coatings and the entries naming sites match by letters and digits, classes as written, figures as written numbers, spans as calendar days. A painting site is a code and classes with registered totals by kind: every entry carries opaque codes, classes, figures and days. Verdict painting_site_record_divergent, painting_site_record_partial, painting_site_record_unverified or painting_site_record_consistent. POST /api/painting-site-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_painting-application-record-check",
+      "title": "Painting Application Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "coating_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "flat",
+                    "satin",
+                    "gloss"
+                  ]
+                },
+                "description": "Coating classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "areas": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "area"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Areas the area record carries, each with its one site."
+          },
+          "surfaces": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "surface"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Surfaces the surface record carries, each with its one area."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "application"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "application": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The application code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The area code."
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The surface code."
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The coating code."
+                },
+                "coating_class": {
+                  "enum": [
+                    "flat",
+                    "satin",
+                    "gloss"
+                  ],
+                  "description": "The coating class."
+                },
+                "replaced_coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The replaced coating code on the same surface."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "removal_starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "removal_ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Applications by application code, each with its site, its area, its surface, the one coating code it enters, the coating class, the coating it replaces on the same surface and the application and removal spans."
+          },
+          "coatings": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "coating"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "application": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Coatings the coating record carries, each with its surface and the application code it names."
+          }
+        }
+      },
+      "description": "Agent Painting Records: submit a painting application record, where each application enters under the application code issued here and names exactly one coating, the surface it stands on, that surface’s area and that area’s site, read against the site record, the area record, the surface record, the operator register and the coating record: the reading moment; the coating classes (flat, satin or gloss) the register lists; each site the site record carries, with its id and the site code; each area the area record carries, with its id, the area code and its one site code; each surface the surface record carries, with its id, the surface code and its one area code; each application with its id, the application code, the site code, the area code, the surface code, the coating code, the coating class, the coating it replaces on the same surface, the application span by start and end day and the removal span of the coating it replaces by start and end day; each coating the coating record carries, with its id, the coating code, the surface code and the application code it names. The signed report gives the applications and the records behind them, each application site against the sites the site record carries, each application area against the areas the area record carries at the application site, each application surface against the surfaces the surface record carries in the application area, each coating class against the register, each application code a coating names against the applications issued for that coating and surface, each replaced coating against the application’s surface, and each application and removal span against itself, and counts them, and names divergent painting application records: an application at a site the site record does not carry, an application naming an area the area record does not carry at its site, an application naming a surface the surface record does not carry in its area, a coating class the register does not list, a coating naming an application code no application issued for it on its surface, a replaced coating that stood on another surface, and an application or removal span that ends before it starts; then an application code entered twice and an application with no application span, with the fix for each and what would change the verdict. No sites, areas, surfaces, register lists or coatings leave those points unverified. Applications, sites, areas, surfaces and coatings match by letters and digits, classes as written, spans as calendar days. Areas and surfaces are never applied: a painting application is the entry of one coating on a surface, and a coating that stood before any application needs none. Verdict painting_application_record_divergent, painting_application_record_partial, painting_application_record_unverified or painting_application_record_consistent. POST /api/painting-application-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_painting-area-record-check",
+      "title": "Painting Area Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "surfaces": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "surface"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Surfaces the surface record carries, each with its one area and span."
+          },
+          "coatings": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "coating"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Coatings the coating record carries, each with its one surface."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "area"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "application",
+                    "maintenance"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit, application and maintenance records naming areas, each with the site it states."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "area"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The area code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "surface_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of surfaces the operator registers in the area."
+                },
+                "coating_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of coatings the operator registers on the area’s surfaces."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Areas by area code, each with its one site, stated registered surface and coating counts and span."
+          }
+        }
+      },
+      "description": "Agent Painting Records: submit a painting area record, the area register by area code, where each area is a persistent coded division of exactly one site and the parent every surface answers to, read against the site record, the surface record, the coating record and the entries that name areas: the reading moment; each site the site record carries, with its id and the site code; each surface the surface record carries, with its id, the surface code, its one area code and the span by start and end day; each coating the coating record carries, with its id, the coating code and its one surface code; each visit, application or plan entry that names an area, with its id, the area code, the site code it states, the record it comes from (visit, application or maintenance) and the day; each area with its id, the area code, its one site code, the stated surface count and coating count, each the operator’s registered total in the area, and the span by start and end day. The signed report gives the areas and the records behind them, each area site against the sites the site record carries, each area a surface or other entry names against the areas the record carries, each site an entry states for an area against the area’s own site, each stated surface count against the surfaces carried in the area, each stated coating count against the coatings carried on those surfaces, a replaced coating included, and each span against itself, and counts them, and names divergent painting area records: an area at a site the site record does not carry, an area another entry names that the record does not carry, an entry stating an area at a site other than the area’s own, a stated surface or coating count the codes registered in the area do not answer to, and a span that ends before it starts; then an area code entered twice and an area with no start, with the fix for each and what would change the verdict. No sites or surfaces leave those points unverified. Areas, sites, surfaces, coatings and the entries naming areas match by letters and digits, figures as written numbers, spans as calendar days. A painting area is a code, one site and stated linkage only, with no class, and it persists while the coatings on its surfaces are replaced: every entry carries opaque codes, figures and days. Verdict painting_area_record_divergent, painting_area_record_partial, painting_area_record_unverified or painting_area_record_consistent. POST /api/painting-area-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_painting-surface-record-check",
+      "title": "Painting Surface Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "surface_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "wall",
+                    "ceiling",
+                    "trim",
+                    "door"
+                  ]
+                },
+                "description": "Surface classes the operator register lists."
+              }
+            }
+          },
+          "areas": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "area"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Areas the area record carries, each with its one site and span."
+          },
+          "coatings": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "coating"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Coatings the coating record carries, each with its one surface and span."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a surface, each with its area and surface code."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "surface"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The surface code."
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The area code."
+                },
+                "surface_class": {
+                  "enum": [
+                    "wall",
+                    "ceiling",
+                    "trim",
+                    "door"
+                  ],
+                  "description": "The surface class."
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The coating code."
+                },
+                "coating_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of coatings the operator registers on the surface."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Surfaces by surface code, each with its one area, surface class, the coating it states, the stated registered coating count and span."
+          }
+        }
+      },
+      "description": "Agent Painting Records: submit a painting surface record, the surface register by surface code, where each surface stands in exactly one area over its span and persists while the coating on it is replaced, read against the area record, the operator register, the coating record and the visit record: the reading moment; the surface classes (wall, ceiling, trim or door) the register lists, four register labels and the label only; each area the area record carries, with its id, the area code, its one site code and the span by start and end day; each coating the coating record carries, with its id, the coating code, its one surface code and the span by start and end day; each visit the visit record carries that names a surface, with its id, the visit code, the area code and the surface code; each surface with its id, the surface code, its one area code, the surface class, the coating it states, the stated coating count, the operator’s registered total on the surface, and the span by start and end day. The signed report gives the surfaces and the records behind them, each surface area against the areas the area record carries, each surface class against the register, each stated coating against the coatings carried on the surface and the latest of them, each stated coating count against the coatings carried on the surface, a replaced coating included, each visit surface against the surfaces the record carries in the visit area, and each span against its area’s span and itself, and counts them, and names divergent painting surface records: a surface in an area the area record does not carry, a surface class the register does not list, a stated coating the coating record does not carry on the surface or that a later coating on the surface replaced, a stated coating count the coatings on the surface do not answer to, a visit naming a surface the record does not carry in its area, a surface span outside its area’s span, and a span that ends before it starts; then a surface code entered twice and a surface with no start, with the fix for each and what would change the verdict. No areas, register lists or coatings leave those points unverified. Surfaces, areas, coatings and visits match by letters and digits, classes as written, figures as written numbers, spans as calendar days. A painting surface is a code in one area with one register label: every entry carries opaque codes, a class, a figure and days. Verdict painting_surface_record_divergent, painting_surface_record_partial, painting_surface_record_unverified or painting_surface_record_consistent. POST /api/painting-surface-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_painting-coating-record-check",
+      "title": "Painting Coating Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "coating_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "flat",
+                    "satin",
+                    "gloss"
+                  ]
+                },
+                "description": "Coating classes the operator register lists."
+              }
+            }
+          },
+          "surfaces": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "surface"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Surfaces the surface record carries, each with its one area and span."
+          },
+          "applications": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "application"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "application": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Applications the application record issues, each with its surface and the coating code it enters."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a coating, each with its area and coating code."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "coating"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "coating": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The coating code."
+                },
+                "surface": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The surface code."
+                },
+                "coating_class": {
+                  "enum": [
+                    "flat",
+                    "satin",
+                    "gloss"
+                  ],
+                  "description": "The coating class."
+                },
+                "application": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The application code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Coatings by coating code, each with its one surface, coating class, the application code it names where it states one and span."
+          }
+        }
+      },
+      "description": "Agent Painting Records: submit a painting coating record, the coating register by coating code, where each coating stands on exactly one surface over its span and is replaced while the surface and its area persist, read against the surface record, the operator register, the application record and the visit record: the reading moment; the coating classes (flat, satin or gloss) the register lists, three sheen labels and the label only; each surface the surface record carries, with its id, the surface code, its one area code and the span by start and end day; each application the application record issues, with its id, the application code, the surface code and the coating code; each visit the visit record carries that names a coating, with its id, the visit code, the area code and the coating code; each coating with its id, the coating code, its one surface code, the coating class, the application code behind the coating where one is stated and the span by start and end day. The signed report gives the coatings and the records behind them, each coating surface against the surfaces the surface record carries, each coating class against the register, each application code against the applications issued for that coating on its surface, each visit coating against the coatings the record carries on a surface in the visit area, each coating against the other coatings on its surface, and each span against its surface’s span and itself, and counts them, and names divergent painting coating records: a coating on a surface the surface record does not carry, a coating class the register does not list, a coating naming an application code no application issued for it on its surface, a visit naming a coating the record does not carry on a surface in its area, two coatings on one surface in overlapping spans, a coating span outside its surface’s span, and a span that ends before it starts; then a coating code entered twice and a coating with no start, with the fix for each and what would change the verdict. No surfaces or register lists leave those points unverified. Coatings, surfaces, applications and visits match by letters and digits, classes as written, spans as calendar days, an open coating span running to the reading moment. A painting coating is a code on one surface with one sheen label: every entry carries opaque codes, a class and days. Verdict painting_coating_record_divergent, painting_coating_record_partial, painting_coating_record_unverified or painting_coating_record_consistent. POST /api/painting-coating-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_painting-maintenance-record-check",
+      "title": "Painting Maintenance Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "service_classes": {
+                "type": "array",
+                "maxItems": 2,
+                "items": {
+                  "enum": [
+                    "surface_service",
+                    "coating_service"
+                  ]
+                },
+                "description": "Service classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "areas": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "area"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Areas the area record carries, each with its one site."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "service_class": {
+                  "enum": [
+                    "surface_service",
+                    "coating_service"
+                  ]
+                },
+                "work_class": {
+                  "enum": [
+                    "planned_maintenance",
+                    "repair_work",
+                    "application_work",
+                    "removal_work"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Visits the visit record carries, each with its area, service class, work class and day."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plan"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "plan": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The plan code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "area": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The area code."
+                },
+                "service_class": {
+                  "enum": [
+                    "surface_service",
+                    "coating_service"
+                  ],
+                  "description": "The service class."
+                },
+                "cadence_class": {
+                  "enum": [
+                    "monthly",
+                    "quarterly",
+                    "semiannual",
+                    "annual"
+                  ],
+                  "description": "The cadence class."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "ended"
+                  ],
+                  "description": "The plan status."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance plans by plan code, each with its site, area, service class, cadence class, status and window."
+          }
+        }
+      },
+      "description": "Agent Painting Records: submit a painting maintenance record, the standing maintenance plans by area and service class with cadence windows, read against the site record, the area record, the operator register and the visit record: the reading moment; the service classes (surface service or coating service) the register lists; each site the site record carries, with its id and the site code; each area the area record carries, with its id, the area code and its one site code; each visit the visit record carries, with its id, the visit code, the area code, the service class, the work class (planned maintenance, repair work, application work or removal work) and the day; each plan with its id, the plan code, the site code, the area code, the service class, the cadence class (monthly, quarterly, semiannual or annual), the status (active or ended) and the window by start and end day. The signed report gives the plans and the records behind them, each plan site against the sites the site record carries, each plan area against the areas the area record carries at the plan site, each service class against the register, each window against itself, each active plan against the other active plans for the same area and service class, and each active plan window against the planned-maintenance visits for its area that keep it within its cadence, and counts them, and names divergent painting maintenance records: a plan at a site, in an area or of a service class the records do not carry, a plan naming an area the area record carries at another site, a window that ends before it starts, two active plans for one area and service class with overlapping windows, and an active plan window with a stretch longer than its cadence and no planned-maintenance visit for its area in it; then a plan code entered twice and a plan with no window, with the fix for each and what would change the verdict. No sites, areas, register lists or visits leave those points unverified. Plans, sites, areas and visits match by letters and digits, classes and statuses as written, windows and days as calendar days; a cadence is the operator’s own stated cadence and each stretch is arithmetic about the records. A painting plan names no plan class and no task: every entry carries opaque codes, classes, a status and a window. Verdict painting_maintenance_record_divergent, painting_maintenance_record_partial, painting_maintenance_record_unverified or painting_maintenance_record_consistent. POST /api/painting-maintenance-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
