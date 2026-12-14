@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.98",
+  "version": "0.8.2-registry.99",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1008 main tools, including 991 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 226 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1016 main tools, including 999 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 228 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -187737,6 +187737,2015 @@
         }
       },
       "description": "Agent Carpentry Records: submit a carpentry deck record, the deck register by deck code, where each deck is a coded assembly at exactly one site under no frame, with no member in it and no class, read against the site record, the placement record and the visit record: the reading moment; each site the site record carries, with its id, the site code and the stated deck count, the operator’s registered total at the site; each placement the placement record issues that names a deck, with its id, the placement code, the deck code, the site code and the frame code where the placement states one; each visit the visit record carries that names a deck, with its id, the visit code, the deck code, the site code and the frame code where the visit states one; each deck with its id, the deck code, its one site code, the frame code where the register states one, the placement code behind the deck where one is stated and the date span by start and end day. The signed report gives the decks and the records behind them, each deck site against the sites the site record carries, each deck a placement or visit names against the decks the record carries at that site, each frame named on a deck entry, placement or visit as a kind and parent mismatch, each placement code against the placements issued for that deck, each site’s stated deck count against the decks carried at the site, and each date span against itself, and counts them, and names divergent carpentry deck records: a deck at a site the site record does not carry, a deck another entry names that the record does not carry at that site, a frame named on a deck entry, placement or visit, a deck naming a placement code no placement issued for it, a stated deck count the decks at a site do not answer to, and a date span that ends before it starts; then a deck code entered twice and a deck with no start, with the fix for each and what would change the verdict. No sites leave those points unverified. Decks, sites, placements and visits match by letters and digits, figures as written numbers, date spans as calendar days. A carpentry deck is a code at one site and stated linkage only: every entry carries opaque codes, figures and days. Verdict carpentry_deck_record_divergent, carpentry_deck_record_partial, carpentry_deck_record_unverified or carpentry_deck_record_consistent. POST /api/carpentry-deck-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cleaning-operator-record-check",
+      "title": "Cleaning Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "branch",
+                    "service_center",
+                    "satellite"
+                  ],
+                  "description": "The entry class."
+                },
+                "site_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "office",
+                      "retail",
+                      "warehouse",
+                      "school",
+                      "municipal"
+                    ]
+                  }
+                },
+                "zone_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "workspace",
+                      "restroom",
+                      "lobby",
+                      "corridor",
+                      "common",
+                      "service"
+                    ]
+                  }
+                },
+                "task_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "floor_care",
+                      "glass_care",
+                      "restroom_care",
+                      "dusting"
+                    ]
+                  }
+                },
+                "cadence_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "daily",
+                      "weekday",
+                      "weekly",
+                      "biweekly",
+                      "monthly",
+                      "quarterly"
+                    ]
+                  }
+                },
+                "consumable_classes": {
+                  "type": "array",
+                  "maxItems": 2,
+                  "items": {
+                    "enum": [
+                      "paper",
+                      "soap"
+                    ]
+                  }
+                },
+                "machine_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "vacuum",
+                      "scrubber",
+                      "extractor",
+                      "polisher"
+                    ]
+                  }
+                },
+                "crew_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "small_crew",
+                      "standard_crew",
+                      "large_crew",
+                      "day_crew",
+                      "night_crew"
+                    ]
+                  }
+                },
+                "territory_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "local",
+                      "metro",
+                      "regional",
+                      "multi_region"
+                    ]
+                  }
+                },
+                "site_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of sites stated."
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "zone",
+                          "cadence",
+                          "periodic",
+                          "dispenser",
+                          "machine"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "planned",
+                    "retired"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with their classes, figures and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "site",
+                    "zone",
+                    "cadence",
+                    "periodic",
+                    "dispenser",
+                    "machine"
+                  ]
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "warehouse",
+                    "school",
+                    "municipal"
+                  ]
+                },
+                "zone_class": {
+                  "enum": [
+                    "workspace",
+                    "restroom",
+                    "lobby",
+                    "corridor",
+                    "common",
+                    "service"
+                  ]
+                },
+                "task_class": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ]
+                },
+                "cadence_class": {
+                  "enum": [
+                    "daily",
+                    "weekday",
+                    "weekly",
+                    "biweekly",
+                    "monthly",
+                    "quarterly"
+                  ]
+                },
+                "consumable_class": {
+                  "enum": [
+                    "paper",
+                    "soap"
+                  ]
+                },
+                "machine_class": {
+                  "enum": [
+                    "vacuum",
+                    "scrubber",
+                    "extractor",
+                    "polisher"
+                  ]
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "day_crew",
+                    "night_crew"
+                  ]
+                },
+                "territory_class": {
+                  "enum": [
+                    "local",
+                    "metro",
+                    "regional",
+                    "multi_region"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Cleaning Records: submit a cleaning operator record, the operator register of entries by entry class and classes every other check reads its classes against: the reading moment; each register entry with its id, the register entry code, the entry class (branch, service center or satellite), the site classes (office, retail, warehouse, school or municipal), zone classes (workspace, restroom, lobby, corridor, common or service), task classes (floor care, glass care, restroom care or dusting), cadence classes (daily, weekday, weekly, biweekly, monthly or quarterly), consumable classes (paper or soap), machine classes (vacuum, scrubber, extractor or polisher), crew classes (small crew, standard crew, large crew, day crew or night crew) and territory classes (local, metro, regional or multi region) the register lists there, the stated site count, the stated registered count for each kind (zone, cadence entry, periodic code, dispenser or machine), the status (active, planned or retired) and the date span by start and end day; each entry in the other records that names a register entry, with its id, the register entry code, the record it comes from (visit, site, zone, cadence, periodic, dispenser or machine), the site code, the site, zone, task, cadence, consumable, machine, crew and territory class it uses and the day recorded. The signed report gives the register and the entries behind it, each entry another record names against a register entry, each class a later entry uses against the classes the register lists at its entry, each class a live register entry lists against the classes the later entries carry, each stated site count against the distinct sites named at its entry, each stated count by kind against the entries from that kind’s record naming its entry, and each register date span against itself, and counts them, and names divergent cleaning operator records: a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a class a live register entry lists that no later entry carries, a stated site count or count by kind below what the records name at its entry, and a register date span that ends before it starts; then an entry registered twice and an undated entry, with the fix for each and what would change the verdict. No later entries leave those points unverified. Register entries and the entries naming them match by letters and digits, classes and statuses as written, figures as written numbers, dates by the day. A cleaning register of entries by entry class and classes with stated figures, with no site or zone identity in it: zones, cadence entries, periodic codes, dispensers and machines appear in it as stated registered counts alone, and every entry carries opaque codes, classes, figures and days. Verdict cleaning_operator_record_divergent, cleaning_operator_record_partial, cleaning_operator_record_unverified or cleaning_operator_record_consistent. POST /api/cleaning-operator-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cleaning-visit-record-check",
+      "title": "Cleaning Visit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "task_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ]
+                },
+                "description": "Task classes the register lists."
+              },
+              "crew_classes": {
+                "type": "array",
+                "maxItems": 5,
+                "items": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "day_crew",
+                    "night_crew"
+                  ]
+                },
+                "description": "Crew classes the register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Zones, each with its one site."
+          },
+          "cadences": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cadence"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "cadence": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "task_class": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ]
+                }
+              }
+            },
+            "description": "Cadence entries, each with its zone and task class."
+          },
+          "periodics": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "periodic"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "periodic": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "task_class": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ]
+                },
+                "zones": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Periodic codes, each with its site, task class and zone set."
+          },
+          "machines": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "deployment": {
+                  "enum": [
+                    "stationed",
+                    "mobile_pool"
+                  ]
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Machines, each with its deployment class and station site."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "pairs": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "zone",
+                      "task_class"
+                    ],
+                    "properties": {
+                      "zone": {
+                        "type": "string",
+                        "maxLength": 40,
+                        "pattern": "\\S"
+                      },
+                      "task_class": {
+                        "enum": [
+                          "floor_care",
+                          "glass_care",
+                          "restroom_care",
+                          "dusting"
+                        ]
+                      }
+                    }
+                  },
+                  "description": "Zone and task pairs, each one zone code with one task class."
+                },
+                "periodic": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The periodic code, where one is stated."
+                },
+                "machines": {
+                  "type": "array",
+                  "maxItems": 50,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The machine codes."
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "day_crew",
+                    "night_crew"
+                  ],
+                  "description": "The crew class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Service visits by visit code, each with its site, zone and task pairs, periodic code where stated, machine codes, crew class and date span."
+          }
+        }
+      },
+      "description": "Agent Cleaning Records: submit a cleaning visit record, the spine of the eight checks, where each service visit to a serviced site enters under the visit code issued here and names a set of zone and task pairs, read against the site record, the zone record, the cadence matrix, the periodic record and the machine record: a routine visit names no periodic code and every pair already stands in the cadence matrix, a periodic-linked visit names one periodic code and only zones in its stated zone set with its task class, no pair repeats inside a visit, every zone belongs to the visit’s site, and a stationed machine named stands at that site. The reading moment; the task classes (floor care, glass care, restroom care or dusting) and crew classes (small crew, standard crew, large crew, day crew or night crew) the operator register lists; each site the site record carries, with its id and the site code; each zone the zone record carries, with its id, the zone code and its one site code; each cadence entry the cadence record carries, with its id, the cadence entry code, its one zone code and its task class; each periodic code the periodic record carries, with its id, the periodic code, its one site code, its task class and its stated zone set; each machine the machine record carries, with its id, the machine code, its deployment class (stationed or mobile pool) and, for a stationed machine, its one site code; each service visit with its id, the visit code, the site code, the zone and task pairs it names, each one zone code with one task class, the periodic code where the visit answers to one, the machine codes it names, the crew class and the date span by start and end, as a day or a day and time in UTC. The signed report gives the visits and the records behind them, each visit site against the sites the site record carries, each pair zone against the zones the zone record carries and against the visit’s site, each routine pair against the cadence matrix, each pair against the other pairs of its visit, each periodic code against the periodic record at the visit’s site with its stated zone set and task class, each machine against the machine record and its station, each task and crew class against the register, and each date span against itself, and counts them, and names divergent cleaning visit records: a visit at a site the site record does not carry, a pair naming a zone the zone record does not carry or carries at another site, a routine pair the cadence matrix does not hold, a pair named twice on one visit, a periodic code the periodic record does not carry at the visit’s site, a periodic-linked pair outside the code’s zone set or with another task class, a machine the machine record does not carry or a stationed machine standing at another site, a class the register does not list, and a date span that ends before it starts; then a visit code entered twice, a visit with no date span and a visit naming no pair, with the fix for each and what would change the verdict. A zone and task pair with no visit is never a point. No sites, zones, cadence entries, periodic codes or machines leave those points unverified. Visits, sites, zones, cadence entries, periodic codes and machines match by letters and digits, classes as written, date spans as calendar days or days and times in UTC. A cleaning visit names one site, a set of zone and task pairs, a periodic code where stated, machine codes and a crew class: every entry carries opaque codes, classes and a date span. Verdict cleaning_visit_record_divergent, cleaning_visit_record_partial, cleaning_visit_record_unverified or cleaning_visit_record_consistent. POST /api/cleaning-visit-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cleaning-site-record-check",
+      "title": "Cleaning Site Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "site_classes": {
+                "type": "array",
+                "maxItems": 5,
+                "items": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "warehouse",
+                    "school",
+                    "municipal"
+                  ]
+                },
+                "description": "Site classes the operator register lists."
+              },
+              "task_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ]
+                },
+                "description": "Task classes the operator register lists."
+              },
+              "cadence_classes": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "enum": [
+                    "daily",
+                    "weekday",
+                    "weekly",
+                    "biweekly",
+                    "monthly",
+                    "quarterly"
+                  ]
+                },
+                "description": "Cadence classes the operator register lists."
+              }
+            }
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "warehouse",
+                    "school",
+                    "municipal"
+                  ],
+                  "description": "The site class."
+                },
+                "task_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "floor_care",
+                      "glass_care",
+                      "restroom_care",
+                      "dusting"
+                    ]
+                  },
+                  "description": "Task classes in force at the site."
+                },
+                "cadence_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "daily",
+                      "weekday",
+                      "weekly",
+                      "biweekly",
+                      "monthly",
+                      "quarterly"
+                    ]
+                  },
+                  "description": "Cadence classes in force at the site."
+                },
+                "zone_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of zones registered at the site."
+                },
+                "cadence_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of cadence entries registered on the site’s zones."
+                },
+                "dispenser_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of dispensers registered in the site’s zones."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Serviced sites by site code, each with its site class, classes in force, stated registered totals and date span."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "periodic",
+                    "machine"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit, periodic and machine records naming sites."
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Zones, each with its one site."
+          },
+          "cadences": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cadence"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "cadence": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "task_class": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ]
+                },
+                "cadence_class": {
+                  "enum": [
+                    "daily",
+                    "weekday",
+                    "weekly",
+                    "biweekly",
+                    "monthly",
+                    "quarterly"
+                  ]
+                }
+              }
+            },
+            "description": "Cadence entries the cadence record carries, each with its one zone, task class and cadence class."
+          },
+          "dispensers": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "dispenser"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "dispenser": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Dispensers the dispenser record carries, each with its one zone."
+          }
+        }
+      },
+      "description": "Agent Cleaning Records: submit a cleaning site record, the serviced sites as the operator’s own record of site codes and commercial classes with registered totals, read against the entries that name them, the operator register and the zone, cadence and dispenser records: the reading moment; the site classes (office, retail, warehouse, school or municipal), task classes (floor care, glass care, restroom care or dusting) and cadence classes (daily, weekday, weekly, biweekly, monthly or quarterly) the register lists; each site entry with its id, the site code, the site class, the task and cadence classes in force there, the stated zone total, cadence entry total and dispenser total, each the operator’s registered total of that kind at the site, and the date span by start and end day; each visit, periodic or machine entry that names a site, with its id, the site code, the record it comes from and the day; each zone the zone record carries, with its id, the zone code and its one site code; each cadence entry the cadence record carries, with its id, the cadence entry code, its one zone code, its task class and its cadence class; each dispenser the dispenser record carries, with its id, the dispenser code and its one zone code. The signed report gives the sites and the records behind them, each site another entry or a zone names against the sites the record carries, each site, task and cadence class against the register, each cadence entry’s task and cadence class against the classes in force at its zone’s site, each stated zone total against the zones carried at the site, each stated cadence entry and dispenser total against the entries carried on the zones at the site, and each date span against itself, and counts them, and names divergent cleaning site records: a site another entry names that the record does not carry, a site, task or cadence class the register does not list, a cadence entry using a class not in force at its zone’s site, a stated zone, cadence entry or dispenser total the registered codes at the site do not answer to, and a date span that ends before it starts; then a site code entered twice and a site with no start, with the fix for each and what would change the verdict. No entries naming sites, register lists, zones, cadence entries or dispensers leave those points unverified. Sites, zones, cadence entries, dispensers and the entries naming sites match by letters and digits, classes as written, figures as written numbers, date spans as calendar days. A cleaning site is a code and a commercial class with registered totals by kind and never a description of the premises: every entry carries opaque codes, classes, figures and days. Verdict cleaning_site_record_divergent, cleaning_site_record_partial, cleaning_site_record_unverified or cleaning_site_record_consistent. POST /api/cleaning-site-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cleaning-zone-record-check",
+      "title": "Cleaning Zone Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "zone_classes": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "enum": [
+                    "workspace",
+                    "restroom",
+                    "lobby",
+                    "corridor",
+                    "common",
+                    "service"
+                  ]
+                },
+                "description": "Zone classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "cadences": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cadence"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "cadence": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Cadence entries the cadence record carries, each with its one zone."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zones": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Visits the visit record carries, each with its one site and the zones its pairs name."
+          },
+          "periodics": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "periodic"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "periodic": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zones": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Periodic codes the periodic record carries, each with its one site and its stated zone set."
+          },
+          "dispensers": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "dispenser"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "dispenser": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Dispensers the dispenser record carries, each with its one zone."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The zone code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "zone_class": {
+                  "enum": [
+                    "workspace",
+                    "restroom",
+                    "lobby",
+                    "corridor",
+                    "common",
+                    "service"
+                  ],
+                  "description": "The zone class."
+                },
+                "cadence_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of cadence entries registered on the zone."
+                },
+                "dispenser_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of dispensers registered in the zone."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Zones by zone code, each at its one site with its zone class, the stated registered cadence entry and dispenser counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Cleaning Records: submit a cleaning zone record, the zone register by zone code and one half of the co-spine matrix, where each zone is a persistent coded division of exactly one site with a zone class that says what the register calls it, read against the site record and the cadence entries, visits, periodic codes and dispensers that name zones: the reading moment; the zone classes (workspace, restroom, lobby, corridor, common or service) the register lists; each site the site record carries, with its id and the site code; each cadence entry the cadence record carries, with its id, the cadence entry code and its one zone code; each visit the visit record carries, with its id, the visit code, its one site code and the zones its pairs name; each periodic code the periodic record carries, with its id, the periodic code, its one site code and its stated zone set; each dispenser the dispenser record carries, with its id, the dispenser code and its one zone code; each zone with its id, the zone code, its one site code, the zone class, the stated cadence entry count and dispenser count, the operator’s registered totals on the zone, and the date span by start and end day. The signed report gives the zones and the records behind them, each zone site against the sites the site record carries, each zone a cadence entry, visit, periodic code or dispenser names against the zones the record carries, each zone a visit or periodic code names at its site against the zone’s own site, each zone code against the sites it is entered under, each zone class against the register, each stated count against the entries naming the zone, and each date span against itself, and counts them, and names divergent cleaning zone records: a zone at a site the site record does not carry, a zone another entry names that the record does not carry, a zone named at a site other than its own, a zone code entered under two sites, a zone class the register does not list, a stated cadence entry or dispenser count the naming entries do not answer to, and a date span that ends before it starts; then a zone code entered twice at its site and a zone with no start, with the fix for each and what would change the verdict. No sites or naming entries leave those points unverified. Zones, sites and the entries naming zones match by letters and digits, classes as written, figures as written numbers, date spans as calendar days. A cleaning zone is a code at one site with a zone class and stated linkage only, carrying cadence entries and dispenser codes and no physical child: every entry carries opaque codes, a class, figures and days. Verdict cleaning_zone_record_divergent, cleaning_zone_record_partial, cleaning_zone_record_unverified or cleaning_zone_record_consistent. POST /api/cleaning-zone-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cleaning-cadence-record-check",
+      "title": "Cleaning Cadence Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "task_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ]
+                },
+                "description": "Task classes the operator register lists."
+              },
+              "cadence_classes": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "enum": [
+                    "daily",
+                    "weekday",
+                    "weekly",
+                    "biweekly",
+                    "monthly",
+                    "quarterly"
+                  ]
+                },
+                "description": "Cadence classes the operator register lists."
+              }
+            }
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone_class": {
+                  "enum": [
+                    "workspace",
+                    "restroom",
+                    "lobby",
+                    "corridor",
+                    "common",
+                    "service"
+                  ]
+                },
+                "cadence_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Zones the zone record carries, each with its one site, its zone class and the stated registered cadence entry count."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cadence"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "cadence": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The cadence entry code."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The zone code."
+                },
+                "task_class": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ],
+                  "description": "The task class."
+                },
+                "cadence_class": {
+                  "enum": [
+                    "daily",
+                    "weekday",
+                    "weekly",
+                    "biweekly",
+                    "monthly",
+                    "quarterly"
+                  ],
+                  "description": "The cadence class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Cadence matrix entries by cadence entry code, each exactly one zone, one task class and one cadence class over a date span."
+          }
+        }
+      },
+      "description": "Agent Cleaning Records: submit a cleaning cadence record, the signature of the eight checks and the other half of the co-spine, a many-to-many matrix where each cadence entry is exactly one zone, one task class and one cadence class over a date span: a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change is a closed span beside a new entry, and restroom care stands only on a restroom zone. The reading moment; the task classes (floor care, glass care, restroom care or dusting) and cadence classes (daily, weekday, weekly, biweekly, monthly or quarterly) the register lists; each zone the zone record carries, with its id, the zone code, its one site code, its zone class and the stated cadence entry count; each cadence entry with its id, the cadence entry code, its one zone code, the task class, the cadence class and the date span by start and end day. The signed report gives the matrix and the records behind it, each entry zone against the zones the zone record carries, each zone and task pair against the other entries for the same pair, each task and cadence class against the register, each task class against its zone class, each zone’s stated cadence entry count against the entries on the zone, and each date span against itself, and counts them, and names divergent cleaning cadence records: an entry on a zone the zone record does not carry, a second live entry for the same zone and task pair, a task or cadence class the register does not list, restroom care on a zone that is not a restroom zone, a stated cadence entry count the entries on the zone do not answer to, and a date span that ends before it starts; then a cadence entry code entered twice and an entry with no start, with the fix for each and what would change the verdict. The cadence class is the register’s own class: no point computes a next visit from it, and no entry is a point for having no visit. No zones or register lists leave those points unverified. Cadence entries and zones match by letters and digits, classes as written, figures as written numbers, date spans as calendar days. A cleaning cadence entry is one zone, one task class and one cadence class over a date span: every entry carries opaque codes, classes and days. Verdict cleaning_cadence_record_divergent, cleaning_cadence_record_partial, cleaning_cadence_record_unverified or cleaning_cadence_record_consistent. POST /api/cleaning-cadence-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cleaning-periodic-record-check",
+      "title": "Cleaning Periodic Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone_class": {
+                  "enum": [
+                    "workspace",
+                    "restroom",
+                    "lobby",
+                    "corridor",
+                    "common",
+                    "service"
+                  ]
+                }
+              }
+            },
+            "description": "Zones the zone record carries, each with its one site and its zone class."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "periodic": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "task_class": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ]
+                },
+                "zones": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a periodic code, each with the periodic code, its site, the task class and zones its pairs name and its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "periodic"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "periodic": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The periodic code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "task_class": {
+                  "enum": [
+                    "floor_care",
+                    "glass_care",
+                    "restroom_care",
+                    "dusting"
+                  ],
+                  "description": "The task class."
+                },
+                "zones": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The zone codes in the stated zone set."
+                },
+                "zone_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of zones the stated zone set holds."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Periodic codes by periodic code, each at its one site with one task class, a stated zone set, a stated zone count and a finite date span, and no cadence class."
+          }
+        }
+      },
+      "description": "Agent Cleaning Records: submit a cleaning periodic record, the periodic codes by periodic code, where each code stands at exactly one site with one task class, a stated zone set, a stated zone count and a finite date span, carries no cadence class, and persists across the several visits that answer to it inside its span, each naming a subset of the stated zone set with the code’s task class, read against the site record, the zone record and the visit record: the reading moment; each site the site record carries, with its id and the site code; each zone the zone record carries, with its id, the zone code, its one site code and its zone class; each visit the visit record carries that names a periodic code, with its id, the visit code, the periodic code, its site code, the task class and zones its pairs name and the date span by start and end, as a day or a day and time in UTC; each periodic code with its id, the periodic code, its one site code, the task class (floor care, glass care, restroom care or dusting), the zone codes in the stated zone set, the stated zone count and the date span by start and end day. The signed report gives the codes, the visits answering to each and the records behind them, each code site against the sites the site record carries, each zone in a stated set against the zone record and the code’s site, each visit naming a code against the codes the record carries at the visit’s site and against the stated set, each visit task class and each zone in a restroom care set against the code’s task class, each stated zone count against the set, each visit date span against the code’s span, and each date span against itself, and counts them, and names divergent cleaning periodic records: a code at a site the site record does not carry, a zone in a set the zone record does not carry or carries at another site, a visit naming a code the record does not carry at its site, a linked visit naming a zone outside the stated set or another task class, restroom care with a zone in the set that is not a restroom zone, a stated zone count the set does not answer to, a linked visit outside the code’s date span, and a date span that ends before it starts; then a periodic code entered twice and a code without a finite date span, with the fix for each and what would change the verdict. No sites, zones or linked visits leave those points unverified. Periodic codes, sites, zones and visits match by letters and digits, classes as written, figures as written numbers, date spans as calendar days or days and times in UTC. A cleaning periodic code is one site, one task class and a stated zone set over a finite span, read across the visits that answer to it: every entry carries opaque codes, a class, figures and days. Verdict cleaning_periodic_record_divergent, cleaning_periodic_record_partial, cleaning_periodic_record_unverified or cleaning_periodic_record_consistent. POST /api/cleaning-periodic-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cleaning-dispenser-record-check",
+      "title": "Cleaning Dispenser Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "consumable_classes": {
+                "type": "array",
+                "maxItems": 2,
+                "items": {
+                  "enum": [
+                    "paper",
+                    "soap"
+                  ]
+                },
+                "description": "Consumable classes the operator register lists."
+              }
+            }
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "dispenser_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Zones the zone record carries, each with its one site and the stated registered dispenser count."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "dispenser"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "dispenser": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The dispenser code."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The zone code."
+                },
+                "consumable_class": {
+                  "enum": [
+                    "paper",
+                    "soap"
+                  ],
+                  "description": "The consumable class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Dispensers by dispenser code, each in its one zone with one consumable class label and the date span."
+          }
+        }
+      },
+      "description": "Agent Cleaning Records: submit a cleaning dispenser record, the dispenser register by dispenser code, where each dispenser is a persistent coded consumable point standing in exactly one zone with one consumable class label, identity and linkage only, read against the zone record and the operator register: the reading moment; the consumable classes (paper or soap) the register lists, labels only; each zone the zone record carries, with its id, the zone code, its one site code and the stated dispenser count, the operator’s registered total in the zone; each dispenser with its id, the dispenser code, its one zone code, the consumable class and the date span by start and end day. The signed report gives the dispensers and the records behind them, each dispenser zone against the zones the zone record carries, each dispenser code against the zones it is entered in, each consumable class against the register, each zone’s stated dispenser count against the dispensers in it, and each date span against itself, and counts them, and names divergent cleaning dispenser records: a dispenser in a zone the zone record does not carry, a dispenser code entered in two zones, a consumable class the register does not list, a stated dispenser count the dispensers in the zone do not answer to, and a date span that ends before it starts; then a dispenser code entered twice in its zone and a dispenser with no start, with the fix for each and what would change the verdict. No zones or register lists leave those points unverified. Dispensers and zones match by letters and digits, classes as written, figures as written numbers, date spans as calendar days. A cleaning dispenser is a code in one zone with one label and stated linkage only, and no figure on hand: every entry carries opaque codes, a class and days. Verdict cleaning_dispenser_record_divergent, cleaning_dispenser_record_partial, cleaning_dispenser_record_unverified or cleaning_dispenser_record_consistent. POST /api/cleaning-dispenser-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cleaning-machine-record-check",
+      "title": "Cleaning Machine Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "machine_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "vacuum",
+                    "scrubber",
+                    "extractor",
+                    "polisher"
+                  ]
+                },
+                "description": "Machine classes the operator register lists."
+              }
+            }
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machine_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Sites the site record carries, each with the stated registered count of machines stationed there."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machines": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name machines, each with its site, the machine codes and its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The machine code."
+                },
+                "machine_class": {
+                  "enum": [
+                    "vacuum",
+                    "scrubber",
+                    "extractor",
+                    "polisher"
+                  ],
+                  "description": "The machine class."
+                },
+                "deployment": {
+                  "enum": [
+                    "stationed",
+                    "mobile_pool"
+                  ],
+                  "description": "The deployment class."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one site a stationed machine stands at."
+                },
+                "deployments": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "site"
+                    ],
+                    "properties": {
+                      "site": {
+                        "type": "string",
+                        "maxLength": 40,
+                        "pattern": "\\S",
+                        "description": "The site code."
+                      },
+                      "starts_at": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 10,
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                      },
+                      "ends_at": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 10,
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                      }
+                    }
+                  },
+                  "description": "The deployment spans of a mobile pool machine, each one registered site over a date span."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Machines by machine code, each with one machine class, its deployment class, the one site of a stationed machine or the deployment spans of a mobile pool machine, and the date span."
+          }
+        }
+      },
+      "description": "Agent Cleaning Records: submit a cleaning machine record, the operator’s machines by machine code, where each machine carries one machine class and is either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans, read against the site record, the visit record and the operator register: a stationed machine never appears at another site, one mobile pool machine never stands at two sites over deployment spans that meet, and deployments name registered sites only. The reading moment; the machine classes (vacuum, scrubber, extractor or polisher) the register lists; each site the site record carries, with its id, the site code and the stated count of machines stationed there; each visit the visit record carries that names machines, with its id, the visit code, its site code, the machine codes and the date span by start and end, as a day or a day and time in UTC; each machine with its id, the machine code, the machine class, the deployment class (stationed or mobile pool), the station site code of a stationed machine, the deployment spans of a mobile pool machine, each one site code over a start and end day, and the date span by start and end day. The signed report gives the machines and the records behind them, each station and deployment site against the sites the site record carries, each deployment class against the site or spans the machine states, each machine a visit names against the machine record, each named stationed machine against its station and each named mobile pool machine against its deployments over the visit, each mobile pool machine’s deployment spans against one another, each machine class against the register, each site’s stated count against the machines stationed there, and each date span against itself, and counts them, and names divergent cleaning machine records: a machine stationed or deployed at a site the site record does not carry, a stationed machine with no station site or with deployment spans, a mobile pool machine with a station site, a visit naming a machine the record does not carry, a stationed machine on a visit at another site, a mobile pool machine on a visit at a site it is not deployed to, one mobile pool machine at two sites over spans that meet, a machine class the register does not list, a stated count of stationed machines the record does not answer to, and a date span that ends before it starts; then a machine code entered twice and a machine with no start, with the fix for each and what would change the verdict. No sites or visits leave those points unverified. Machines, sites and visits match by letters and digits, classes as written, figures as written numbers, date spans as calendar days or days and times in UTC. A cleaning machine is a code with one class, stationed at one site or deployed from the mobile pool: every entry carries opaque codes, classes and days. Verdict cleaning_machine_record_divergent, cleaning_machine_record_partial, cleaning_machine_record_unverified or cleaning_machine_record_consistent. POST /api/cleaning-machine-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
