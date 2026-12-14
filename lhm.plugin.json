@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.99",
+  "version": "0.8.2-registry.100",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1016 main tools, including 999 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 228 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1024 main tools, including 1007 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 230 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -189746,6 +189746,1836 @@
         }
       },
       "description": "Agent Cleaning Records: submit a cleaning machine record, the operator’s machines by machine code, where each machine carries one machine class and is either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans, read against the site record, the visit record and the operator register: a stationed machine never appears at another site, one mobile pool machine never stands at two sites over deployment spans that meet, and deployments name registered sites only. The reading moment; the machine classes (vacuum, scrubber, extractor or polisher) the register lists; each site the site record carries, with its id, the site code and the stated count of machines stationed there; each visit the visit record carries that names machines, with its id, the visit code, its site code, the machine codes and the date span by start and end, as a day or a day and time in UTC; each machine with its id, the machine code, the machine class, the deployment class (stationed or mobile pool), the station site code of a stationed machine, the deployment spans of a mobile pool machine, each one site code over a start and end day, and the date span by start and end day. The signed report gives the machines and the records behind them, each station and deployment site against the sites the site record carries, each deployment class against the site or spans the machine states, each machine a visit names against the machine record, each named stationed machine against its station and each named mobile pool machine against its deployments over the visit, each mobile pool machine’s deployment spans against one another, each machine class against the register, each site’s stated count against the machines stationed there, and each date span against itself, and counts them, and names divergent cleaning machine records: a machine stationed or deployed at a site the site record does not carry, a stationed machine with no station site or with deployment spans, a mobile pool machine with a station site, a visit naming a machine the record does not carry, a stationed machine on a visit at another site, a mobile pool machine on a visit at a site it is not deployed to, one mobile pool machine at two sites over spans that meet, a machine class the register does not list, a stated count of stationed machines the record does not answer to, and a date span that ends before it starts; then a machine code entered twice and a machine with no start, with the fix for each and what would change the verdict. No sites or visits leave those points unverified. Machines, sites and visits match by letters and digits, classes as written, figures as written numbers, date spans as calendar days or days and times in UTC. A cleaning machine is a code with one class, stationed at one site or deployed from the mobile pool: every entry carries opaque codes, classes and days. Verdict cleaning_machine_record_divergent, cleaning_machine_record_partial, cleaning_machine_record_unverified or cleaning_machine_record_consistent. POST /api/cleaning-machine-record-check. Reads the cleaning records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cleaning Records reads a cleaning operator’s own service paper for commercial sites: the cleaning operator, visit, site, zone, cadence, periodic, dispenser and machine records, as entries by serviced site, site class, zone class, task class, cadence class, consumable class, machine class, crew class and territory class with visit codes, site codes, zone codes, cadence entry codes, periodic codes, dispenser codes, machine codes, stated figures, date spans and days only: what the operator registered by kind, each serviced site with the task and cadence classes in force there and its stated registered zone, cadence entry and dispenser totals, each zone as a persistent coded division of exactly one site with its zone class, each cadence entry as one cell of the cleaning cadence matrix, exactly one zone, one task class and one cadence class over a date span, with one live entry for each zone and task pair, each service visit entered under the visit code issued here with its one site and the set of zone and task pairs it names, each routine pair already in the matrix and each pair of a periodic-linked visit inside the periodic code’s stated zone set with its task class, each periodic code at one site with one task class and a stated zone set that several visits answer to, each naming a subset, each dispenser as a coded consumable point in exactly one zone, and each machine either stationed at exactly one site or held in the mobile pool and deployed to registered sites over date spans that never meet at two sites. Each entry is a site, a zone, a cadence entry, a periodic code, a dispenser, a machine, a class, a visit, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a product identity. Licenses, bonds, insurance policies, permits, certifications, credentials, compliance and authority determinations, inspections, audits, quality scores, ratings, complaints, photos, signatures, conditions, findings, clean or dirty verdicts and due, missed or overdue determinations, chemicals, safety data sheets, products, concentrations, dilution, dwell time, disinfection, sanitizers, sterilization, biohazard, medical, mold, pest and pathogen paper, methods, instructions and how-to advice, supplies, stock, quantities on hand, refills, restocking, inventory, orders, suppliers and shipments, programs, scopes of work, contracts, agreements, coverage, franchise paper, prices, rates, fees, bids, quotes, invoices and payments, waste, trash, recycling, disposal, manifest and hauler paper, laundry, linen and uniform paper, machine upkeep, repair, serial, brand and model paper, vehicles, routes, dispatch, GPS and time clocks, keys, access codes, alarms and entry paper, addresses, layouts, rooms, levels, stories, square footage and measurements, customer, client, occupant, tenant and resident records, rosters, hours, shifts, payroll, training, background checks and records naming a worker, incidents, injuries and hazards, warranties, guarantees and claims, lodging, food, kitchen, hospital, clinical and home paper, and narratives are no input to these checks. The ground is the cleaning operator’s own service paper for commercial sites, read as coded zones answered against a matrix, not artifacts serviced one at a time. The operator register’s entries by entry class (branch, service center or satellite) with the site, zone, task, cadence, consumable, machine, crew and territory classes each lists, a stated site count, stated registered counts by kind (zone, cadence entry, periodic code, dispenser or machine) and a date span; serviced sites by site code with a commercial site class (office, retail, warehouse, school or municipal), the task and cadence classes in force there, stated registered zone, cadence entry and dispenser totals and a date span; zones by zone code, each at exactly one site with a zone class (workspace, restroom, lobby, corridor, common or service), stated cadence entry and dispenser counts and a date span; cadence entries by cadence entry code, each exactly one zone, one task class (floor care, glass care, restroom care or dusting, four labels and the label only) and one cadence class (daily, weekday, weekly, biweekly, monthly or quarterly) over a date span, where a zone carries several task classes at different cadences, a task class recurs across zones, one entry stays live for each zone and task pair, a cadence change closes one span beside a new entry, and restroom care stands only on a restroom zone; service visits by visit code with one site, a set of zone and task pairs, the periodic code where one is stated, the machine codes it names, a crew class and a date span, the visit code issued here, where a routine visit names no periodic code and every pair already stands in the matrix at that site, a periodic-linked visit names one periodic code and only zones in its stated set with its task class, no pair repeats, every zone belongs to the visit’s site and a stationed machine named stands at that site; periodic codes by periodic code, each at one site with one task class, a stated zone set, a stated zone count, a finite date span and no cadence class, answered by several visits inside its span, each naming a subset of the set; dispensers by dispenser code, each in exactly one zone with one consumable class label (paper or soap), identity and linkage only; and machines by machine code with one machine class (vacuum, scrubber, extractor or polisher), either stationed at exactly one site or held in the mobile pool with deployment spans to registered sites. The checks state where the records agree and where they disagree by code; the cadence class is the register’s own class, and no check reads a visit’s absence as a verdict. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone, and crew classes (small crew, standard crew, large crew, day crew or night crew) are classes only. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cleaning-records-contract. Human page: https://weverlabs.com/agent-cleaning-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_glassworks-operator-record-check",
+      "title": "Glassworks Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "plant",
+                    "works",
+                    "satellite_works"
+                  ],
+                  "description": "The entry class."
+                },
+                "furnace_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "container",
+                      "flat",
+                      "fiber",
+                      "specialty"
+                    ]
+                  }
+                },
+                "batch_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "standard_charge",
+                      "return_blended",
+                      "color_transition",
+                      "trial_charge"
+                    ]
+                  }
+                },
+                "product_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "container",
+                      "flat",
+                      "fiber",
+                      "pressed",
+                      "tube",
+                      "specialty"
+                    ]
+                  }
+                },
+                "line_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "press",
+                      "blow",
+                      "draw",
+                      "float",
+                      "fiber_forming"
+                    ]
+                  }
+                },
+                "annealing_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "lehr_pass",
+                      "oven_pass",
+                      "re_anneal"
+                    ]
+                  }
+                },
+                "cullet_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "internal_return",
+                      "line_return",
+                      "color_sorted"
+                    ]
+                  }
+                },
+                "package_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "case",
+                      "carton",
+                      "crate",
+                      "bundle"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "furnace",
+                          "campaign",
+                          "melt",
+                          "forming",
+                          "lot",
+                          "annealing",
+                          "cullet",
+                          "packaging"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "planned",
+                    "retired"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with their classes, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "furnace",
+                    "campaign",
+                    "melt",
+                    "forming",
+                    "lot",
+                    "annealing",
+                    "cullet",
+                    "packaging"
+                  ]
+                },
+                "furnace_class": {
+                  "enum": [
+                    "container",
+                    "flat",
+                    "fiber",
+                    "specialty"
+                  ]
+                },
+                "batch_class": {
+                  "enum": [
+                    "standard_charge",
+                    "return_blended",
+                    "color_transition",
+                    "trial_charge"
+                  ]
+                },
+                "product_class": {
+                  "enum": [
+                    "container",
+                    "flat",
+                    "fiber",
+                    "pressed",
+                    "tube",
+                    "specialty"
+                  ]
+                },
+                "line_class": {
+                  "enum": [
+                    "press",
+                    "blow",
+                    "draw",
+                    "float",
+                    "fiber_forming"
+                  ]
+                },
+                "annealing_class": {
+                  "enum": [
+                    "lehr_pass",
+                    "oven_pass",
+                    "re_anneal"
+                  ]
+                },
+                "cullet_class": {
+                  "enum": [
+                    "internal_return",
+                    "line_return",
+                    "color_sorted"
+                  ]
+                },
+                "package_class": {
+                  "enum": [
+                    "case",
+                    "carton",
+                    "crate",
+                    "bundle"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Glassworks Records: submit a glassworks operator record, the operator register of entries by entry class and classes every other check reads its classes against: the reading moment; each register entry with its id, the register entry code, the entry class (plant, works or satellite works), the furnace classes (container, flat, fiber or specialty), batch class labels (standard charge, return blended, color transition or trial charge), product classes (container, flat, fiber, pressed, tube or specialty), forming line classes (press, blow, draw, float or fiber forming), annealing classes (lehr pass, oven pass or re-anneal), cullet class labels (internal return, line return or color sorted) and package classes (case, carton, crate or bundle) the register lists there, the stated registered count for each kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging), the status (active, planned or retired) and the date span by start and end day; each entry in the other records that names a register entry, with its id, the register entry code, the record it comes from, the furnace, batch, product, forming line, annealing, cullet and package class it uses and the day recorded. The signed report gives the register and the entries behind it, each entry another record names against a register entry, each class a later entry uses against the classes the register lists at its entry, each class a live register entry lists against the classes the later entries carry, each stated count by kind against the entries from that kind’s record naming its entry, and each register date span against itself, and counts them, and names divergent glassworks operator records: a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a class a live register entry lists that no later entry carries, a stated count by kind below the entries naming its entry, and a register date span that ends before it starts; then an entry registered twice and an undated entry, with the fix for each and what would change the verdict. No later entries leave those points unverified. Register entries and the entries naming them match by letters and digits, classes and statuses as written, counts as written numbers, dates by the day. A glassworks register of entries by entry class and classes with stated counts, with no furnace, campaign, line or lot identity in it: those appear in it as stated registered counts alone, and every entry carries opaque codes, classes, counts and days. Verdict glassworks_operator_record_divergent, glassworks_operator_record_partial, glassworks_operator_record_unverified or glassworks_operator_record_consistent. POST /api/glassworks-operator-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_glassworks-furnace-record-check",
+      "title": "Glassworks Furnace Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "furnace_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "container",
+                    "flat",
+                    "fiber",
+                    "specialty"
+                  ]
+                },
+                "description": "Furnace classes listed."
+              },
+              "batch_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "standard_charge",
+                    "return_blended",
+                    "color_transition",
+                    "trial_charge"
+                  ]
+                },
+                "description": "Batch class labels listed."
+              },
+              "product_classes": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "enum": [
+                    "container",
+                    "flat",
+                    "fiber",
+                    "pressed",
+                    "tube",
+                    "specialty"
+                  ]
+                },
+                "description": "Product classes listed."
+              },
+              "line_classes": {
+                "type": "array",
+                "maxItems": 5,
+                "items": {
+                  "enum": [
+                    "press",
+                    "blow",
+                    "draw",
+                    "float",
+                    "fiber_forming"
+                  ]
+                },
+                "description": "Forming line classes listed."
+              }
+            }
+          },
+          "lines": {
+            "type": "array",
+            "maxItems": 5000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "line"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The forming line code."
+                },
+                "line_class": {
+                  "enum": [
+                    "press",
+                    "blow",
+                    "draw",
+                    "float",
+                    "fiber_forming"
+                  ],
+                  "description": "The forming line class."
+                }
+              }
+            },
+            "description": "Forming lines by line code with their line class."
+          },
+          "melts": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "melt"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "melt": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Melt segments the melt record carries, each with its one campaign."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 5000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "furnace"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "furnace": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The furnace code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "furnace_class": {
+                  "enum": [
+                    "container",
+                    "flat",
+                    "fiber",
+                    "specialty"
+                  ],
+                  "description": "The furnace class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Furnaces by furnace code, each a campaign shell with its register entry, furnace class and date span."
+          },
+          "campaigns": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "campaign"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The campaign code."
+                },
+                "furnace": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The furnace code."
+                },
+                "batch_class": {
+                  "enum": [
+                    "standard_charge",
+                    "return_blended",
+                    "color_transition",
+                    "trial_charge"
+                  ],
+                  "description": "The batch class label."
+                },
+                "product_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "container",
+                      "flat",
+                      "fiber",
+                      "pressed",
+                      "tube",
+                      "specialty"
+                    ]
+                  },
+                  "description": "The stated product classes."
+                },
+                "lines": {
+                  "type": "array",
+                  "maxItems": 50,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The forming line codes."
+                },
+                "melt_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of melt segments stated."
+                },
+                "line_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of lines stated."
+                },
+                "cullet_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of cullet returns stated."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Campaigns by campaign code, each on one furnace with one batch class label, product classes, line assignments, stated counts and a date span."
+          }
+        }
+      },
+      "description": "Agent Glassworks Records: submit a glassworks furnace record, campaign identity only, where each furnace is a campaign shell carrying dated campaign entries and each campaign stands on exactly one furnace with one batch class label, a stated product class set, its forming line assignments, stated melt, line and cullet counts and a date span, read against the forming line codes, the melt record and the operator register: one furnace carries one campaign at a time, one forming line stands on one furnace at a time, and a campaign’s product classes pair with its furnace class under the congruence table (container with container or pressed, flat with flat, fiber with fiber, specialty with pressed, tube or specialty). The reading moment; the furnace classes (container, flat, fiber or specialty), batch class labels (standard charge, return blended, color transition or trial charge), product classes (container, flat, fiber, pressed, tube or specialty) and forming line classes (press, blow, draw, float or fiber forming) the register lists; each forming line with its id, the line code and the forming line class; each melt segment the melt record carries, with its id, the melt code and its one campaign code; each furnace with its id, the furnace code, its register entry, the furnace class and the date span by start and end day; each campaign with its id, the campaign code, its one furnace code, the batch class label, the stated product class set, the forming line codes assigned, the stated melt, line and cullet counts and the date span by start and end day. The signed report gives the furnaces and campaigns and the records behind them, each campaign furnace against the furnaces the record carries, each assigned line against the line codes, the campaigns on each furnace against one another, each line’s assignments on two furnaces against one another, each class against the register, each product class against the congruence table, each campaign’s lines and product classes against repeats, each stated melt count against the melt segments in the campaign and each stated line count against the lines assigned, and each date span against itself, and counts them, and names divergent glassworks furnace records: a campaign on a furnace the record does not carry, a forming line the line codes do not carry, two campaigns on one furnace over spans that meet, one forming line on two furnaces over spans that meet, a class the register does not list, a product class the congruence table does not pair with the furnace class, a line or product class named twice on one campaign, a stated melt or line count the record does not answer to, and a date span that ends before it starts; then a furnace, line or campaign code entered twice and a campaign with no start, with the fix for each and what would change the verdict. No furnaces, campaigns, line codes or melt segments leave those points unverified. Furnaces, campaigns, lines and melt segments match by letters and digits, classes as written, counts as written numbers, date spans as calendar days. A glassworks furnace is a code with one class carrying campaigns and line assignments, never an asset entry: every entry carries opaque codes, classes, counts and days. Verdict glassworks_furnace_record_divergent, glassworks_furnace_record_partial, glassworks_furnace_record_unverified or glassworks_furnace_record_consistent. POST /api/glassworks-furnace-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_glassworks-melt-record-check",
+      "title": "Glassworks Melt Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "campaigns": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "campaign"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "furnace": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Campaigns the furnace record carries, each with its one furnace and its date span."
+          },
+          "runs": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "run"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "melt": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Forming runs the forming record carries, each with its one melt segment."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lots the lot record carries, each with its one forming run."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "melt"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "melt": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The melt code."
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one campaign the melt segment stands in."
+                },
+                "furnace": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The furnace the melt segment states."
+                },
+                "run_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of forming runs stated for the melt segment."
+                },
+                "lot_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of lots stated for the melt segment."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Melt segments by melt code, each a stated period segment inside one campaign on one furnace, with stated forming run and lot counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Glassworks Records: submit a glassworks melt record, the melt codes by melt code, where each melt code is an operator-declared stated period segment inside exactly one campaign on one furnace, with stated forming run and lot counts and a date span, read against the furnace record, the forming record and the lot record; the forming runs and lots answer to the segment through the campaign graph, and the record claims nothing about what the furnace issued. The reading moment; each campaign the furnace record carries, with its id, the campaign code, its one furnace code and its date span by start and end day; each forming run the forming record carries, with its id, the run code and its one melt code; each lot the lot record carries, with its id, the lot code and its one run code; each melt segment with its id, the melt code, its one campaign code, the furnace code it states, the stated forming run and lot counts and the date span by start and end, as a day or a day and time in UTC. The signed report gives the segments and the records behind them, each segment campaign against the campaigns the furnace record carries, each stated furnace against the campaign’s furnace, each segment span against its campaign span, each stated forming run count against the runs naming the segment and each stated lot count against the lots under those runs, and each date span against itself, and counts them, and names divergent glassworks melt records: a segment in a campaign the furnace record does not carry, a stated furnace other than the campaign’s, a segment span outside its campaign span, a stated forming run or lot count the forming and lot records do not answer to, and a date span that ends before it starts; then a melt code entered twice and a segment with no start, with the fix for each and what would change the verdict. No campaigns or forming runs leave those points unverified. Melt segments, campaigns, runs and lots match by letters and digits, counts as written numbers, date spans as calendar days or days and times in UTC. A glassworks melt code is a stated period segment of one campaign: every entry carries opaque codes, counts and days. Verdict glassworks_melt_record_divergent, glassworks_melt_record_partial, glassworks_melt_record_unverified or glassworks_melt_record_consistent. POST /api/glassworks-melt-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_glassworks-forming-record-check",
+      "title": "Glassworks Forming Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "campaigns": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "campaign"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "product_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "container",
+                      "flat",
+                      "fiber",
+                      "pressed",
+                      "tube",
+                      "specialty"
+                    ]
+                  }
+                },
+                "lines": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Campaigns the furnace record carries, each with its stated product class set and its assigned forming lines."
+          },
+          "melts": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "melt"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "melt": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Melt segments the melt record carries, each with its one campaign and its date span."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lots the lot record carries, each with its one forming run."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "run"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The forming run code."
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one forming line the run stands on."
+                },
+                "melt": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one melt segment the run stands in."
+                },
+                "product_class": {
+                  "enum": [
+                    "container",
+                    "flat",
+                    "fiber",
+                    "pressed",
+                    "tube",
+                    "specialty"
+                  ],
+                  "description": "The product class."
+                },
+                "lot_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of lots stated for the run."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Forming runs by run code, each on one forming line inside one melt segment with one product class, a stated lot count and the date span."
+          }
+        }
+      },
+      "description": "Agent Glassworks Records: submit a glassworks forming record, the forming runs by run code, where each run code issued here stands on exactly one forming line inside exactly one melt segment, with one product class from its campaign’s stated set, a span inside the melt segment and a stated lot count, read against the furnace record, the melt record and the lot record: the line is one its melt segment’s campaign assigns, and the run issues the lots that answer to it. The reading moment; each campaign the furnace record carries, with its id, the campaign code, its stated product class set and its assigned forming line codes; each melt segment the melt record carries, with its id, the melt code, its one campaign code and its date span by start and end, as a day or a day and time in UTC; each lot the lot record carries, with its id, the lot code and its one run code; each forming run with its id, the run code, its one forming line code, its one melt code, the product class (container, flat, fiber, pressed, tube or specialty), the stated lot count and the date span by start and end, as a day or a day and time in UTC. The signed report gives the runs and the records behind them, each run’s melt segment against the melt record, each run line against the lines the campaigns assign and against the melt segment’s own campaign, each run span against its melt segment span, each product class against the campaign’s stated set, each stated lot count against the lots naming the run, and each date span against itself, and counts them, and names divergent glassworks forming records: a run in a melt segment the melt record does not carry, a run on a forming line no campaign assigns or one its melt segment’s campaign does not assign, a run span outside its melt segment span, a product class its campaign does not list, a stated lot count the lot record does not answer to, and a date span that ends before it starts; then a run code entered twice and a run with no start, with the fix for each and what would change the verdict. No melt segments or campaigns leave those points unverified. Runs, segments, campaigns, lines and lots match by letters and digits, classes as written, counts as written numbers, date spans as calendar days or days and times in UTC. A glassworks forming run is a code on one line in one melt segment with one product class: every entry carries opaque codes, a class, counts and days. Verdict glassworks_forming_record_divergent, glassworks_forming_record_partial, glassworks_forming_record_unverified or glassworks_forming_record_consistent. POST /api/glassworks-forming-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_glassworks-annealing-record-check",
+      "title": "Glassworks Annealing Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "annealing_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "lehr_pass",
+                    "oven_pass",
+                    "re_anneal"
+                  ]
+                },
+                "description": "Annealing classes the operator register lists."
+              }
+            }
+          },
+          "runs": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "run"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Forming runs the forming record carries, each with its one forming line and its start."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lots the lot record carries, each with its one forming run."
+          },
+          "packagings": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "packaging"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "packaging": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Packaging entries the packaging record carries, each with its one lot."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "annealing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "annealing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The annealing entry code."
+                },
+                "line": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one forming line the annealing entry answers to."
+                },
+                "lots": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The lot codes in the annealing entry."
+                },
+                "annealing_class": {
+                  "enum": [
+                    "lehr_pass",
+                    "oven_pass",
+                    "re_anneal"
+                  ],
+                  "description": "The annealing class."
+                },
+                "lot_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of lots stated for the annealing entry."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Annealing entries by annealing code, each a set of lots from one forming line with one annealing class, a stated lot count and the date span."
+          }
+        }
+      },
+      "description": "Agent Glassworks Records: submit a glassworks annealing record, the annealing entries by annealing code, where each entry answers to exactly one forming line and names a set of lots from that line, with one annealing class, a stated lot count and a span starting no earlier than the earliest named lot’s forming run, read against the forming record, the lot record, the packaging record and the operator register: no lot repeats inside an entry, and a lot named in a second entry stands there only under the re-anneal class. The reading moment; the annealing classes (lehr pass, oven pass or re-anneal) the register lists; each forming run the forming record carries, with its id, the run code, its one forming line code and its start, as a day or a day and time in UTC; each lot the lot record carries, with its id, the lot code and its one run code; each packaging entry the packaging record carries, with its id, the packaging code and its one lot code; each annealing entry with its id, the annealing code, its one forming line code, the lot codes it names, the annealing class, the stated lot count and the date span by start and end, as a day or a day and time in UTC. The signed report gives the entries and the records behind them, each entry line against the lines the forming runs carry, each named lot against the lot record and the entry’s own line, each lot against the other lots of its entry and the other entries naming it, each entry span against its lots’ forming runs, each class against the register, each stated lot count against the set, each lot the packaging record names against the entries naming it, and each date span against itself, and counts them, and names divergent glassworks annealing records: an entry on a line no forming run carries or naming a lot the lot record does not carry, a lot from another line, a lot named twice in one entry, a lot in a second entry outside the re-anneal class, an entry starting before its earliest lot’s forming run, a class the register does not list, a stated lot count the set does not answer to, a lot the packaging record names that no annealing entry names, as the stated disagreement between the two records, and a date span that ends before it starts; then an annealing code entered twice and an entry with no start, with the fix for each and what would change the verdict. No forming runs or lots leave those points unverified. Entries, lines, runs, lots and packaging entries match by letters and digits, classes as written, counts as written numbers, date spans as calendar days or days and times in UTC. A glassworks annealing entry is a lot set on one line with one class: every entry carries opaque codes, a class, counts and days. Verdict glassworks_annealing_record_divergent, glassworks_annealing_record_partial, glassworks_annealing_record_unverified or glassworks_annealing_record_consistent. POST /api/glassworks-annealing-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_glassworks-cullet-record-check",
+      "title": "Glassworks Cullet Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "cullet_classes": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "enum": [
+                    "internal_return",
+                    "line_return",
+                    "color_sorted"
+                  ]
+                },
+                "description": "Cullet classes the operator register lists."
+              }
+            }
+          },
+          "campaigns": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "campaign"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "batch_class": {
+                  "enum": [
+                    "standard_charge",
+                    "return_blended",
+                    "color_transition",
+                    "trial_charge"
+                  ]
+                },
+                "cullet_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Campaigns the furnace record carries, each with its register entry, its batch class label and its stated cullet count."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "cullet_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Lots the lot record carries, each with the campaign its forming run stands in, its stated cullet count and its forming run start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cullet"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "cullet": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The cullet entry code."
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one source lot."
+                },
+                "campaign": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one destination campaign."
+                },
+                "cullet_class": {
+                  "enum": [
+                    "internal_return",
+                    "line_return",
+                    "color_sorted"
+                  ],
+                  "description": "The cullet class label."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Cullet entries by cullet code, each an internal return from one source lot to one destination campaign with one cullet class label and the date span."
+          }
+        }
+      },
+      "description": "Agent Glassworks Records: submit a glassworks cullet record, the cullet entries by cullet code, where each entry is an internal return by code from exactly one source lot to exactly one destination campaign under the same register entry, with one cullet class label and a span starting no earlier than the source lot’s forming run, read against the lot record, the furnace record and the operator register: the destination campaign’s furnace and batch class label may differ from the source lot’s campaign, and the report states each return across batch class labels without marking it. The reading moment; the cullet class labels (internal return, line return or color sorted) the register lists; each campaign the furnace record carries, with its id, the campaign code, its register entry, its batch class label and its stated cullet count; each lot the lot record carries, with its id, the lot code, the campaign its forming run stands in, its stated cullet count and its forming run start, as a day or a day and time in UTC; each cullet entry with its id, the cullet code, its one source lot code, its one destination campaign code, the cullet class label and the date span by start and end, as a day or a day and time in UTC. The signed report gives the returns and the records behind them, each source lot and destination campaign against the lot and furnace records, each entry span against the source lot’s forming run, each source and destination against their register entries, each class against the register, each stated cullet count on a lot or campaign against the entries naming it, and each date span against itself, and counts them, and names divergent glassworks cullet records: an entry naming a source lot the lot record does not carry or a destination campaign the furnace record does not carry, an entry starting before its source lot’s forming run, a source and destination under two register entries, a cullet class the register does not list, a stated cullet count the entries do not answer to, and a date span that ends before it starts; then a cullet code entered twice and an entry with no start, with the fix for each and what would change the verdict. No lots or campaigns leave those points unverified. Cullet entries, lots, campaigns and register entries match by letters and digits, classes as written, counts as written numbers, date spans as calendar days or days and times in UTC. A glassworks cullet entry is an internal return from one lot to one campaign: every entry carries opaque codes, a class and days. Verdict glassworks_cullet_record_divergent, glassworks_cullet_record_partial, glassworks_cullet_record_unverified or glassworks_cullet_record_consistent. POST /api/glassworks-cullet-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_glassworks-lot-record-check",
+      "title": "Glassworks Lot Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "runs": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "run"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "product_class": {
+                  "enum": [
+                    "container",
+                    "flat",
+                    "fiber",
+                    "pressed",
+                    "tube",
+                    "specialty"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Forming runs the forming record carries, each with its product class and its date span."
+          },
+          "annealings": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "annealing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "annealing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "lots": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Annealing entries the annealing record carries, each with its lot set."
+          },
+          "cullets": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cullet"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "cullet": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Cullet entries the cullet record carries, each with its one source lot."
+          },
+          "packagings": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "packaging"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "packaging": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "package_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Packaging entries the packaging record carries, each with its one lot and its stated package count."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The lot code."
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one forming run the lot answers to."
+                },
+                "product_class": {
+                  "enum": [
+                    "container",
+                    "flat",
+                    "fiber",
+                    "pressed",
+                    "tube",
+                    "specialty"
+                  ],
+                  "description": "The product class."
+                },
+                "annealing_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of annealing entries stated for the lot."
+                },
+                "cullet_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of cullet entries stated for the lot."
+                },
+                "package_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of packages stated for the lot."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Lots by lot code, each issued under one forming run with one product class, stated annealing and cullet counts, a stated package total and the date span."
+          }
+        }
+      },
+      "description": "Agent Glassworks Records: submit a glassworks lot record, the lots by lot code, where each lot code issued here answers to exactly one forming run, with that run’s product class, a span inside the run, stated annealing and cullet counts and a stated package total, read against the forming record and the annealing, cullet and packaging records: a lot states where it was issued in the graph and which register entries answer to it. The reading moment; each forming run the forming record carries, with its id, the run code, its product class and its date span by start and end, as a day or a day and time in UTC; each annealing entry the annealing record carries, with its id, the annealing code and its lot codes; each cullet entry the cullet record carries, with its id, the cullet code and its one source lot code; each packaging entry the packaging record carries, with its id, the packaging code, its one lot code and its stated package count; each lot with its id, the lot code, its one run code, the product class (container, flat, fiber, pressed, tube or specialty), the stated annealing and cullet counts, the stated package total and the date span by start and end, as a day or a day and time in UTC. The signed report gives the lots and the records behind them, each lot run against the forming record, each product class against the run’s, each lot span against the run span, each stated annealing and cullet count against the entries naming the lot and each stated package total against the packaging entries’ stated counts, and each date span against itself, and counts them, and names divergent glassworks lot records: a lot under a forming run the forming record does not carry, a product class other than its run’s, a lot span outside its run span, a stated annealing or cullet count or package total the records do not answer to, and a date span that ends before it starts; then a lot code entered twice and a lot with no start, with the fix for each and what would change the verdict. No forming runs or answering entries leave those points unverified. Lots, runs and the annealing, cullet and packaging entries match by letters and digits, classes as written, counts as written numbers, date spans as calendar days or days and times in UTC. A glassworks lot is a code under one forming run with one product class and stated linkage counts: every entry carries opaque codes, a class, counts and days. Verdict glassworks_lot_record_divergent, glassworks_lot_record_partial, glassworks_lot_record_unverified or glassworks_lot_record_consistent. POST /api/glassworks-lot-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_glassworks-packaging-record-check",
+      "title": "Glassworks Packaging Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "package_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "case",
+                    "carton",
+                    "crate",
+                    "bundle"
+                  ]
+                },
+                "description": "Package classes the operator register lists."
+              }
+            }
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "package_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Lots the lot record carries, each with its stated package total and its forming run start."
+          },
+          "annealings": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "annealing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "annealing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "lots": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Annealing entries the annealing record carries, each with its lot set."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "packaging"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "packaging": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The packaging entry code."
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one lot the packaging entry answers to."
+                },
+                "package_class": {
+                  "enum": [
+                    "case",
+                    "carton",
+                    "crate",
+                    "bundle"
+                  ],
+                  "description": "The package class."
+                },
+                "package_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of packages stated for the packaging entry."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Packaging entries by packaging code, each answering to one lot with one package class, a stated package count and the date span."
+          }
+        }
+      },
+      "description": "Agent Glassworks Records: submit a glassworks packaging record, the packaging entries by packaging code, where each entry answers to exactly one lot with one package class, a stated package count and a span starting no earlier than the lot’s forming run, and the stated package counts across a lot’s entries recompute to the lot’s stated package total, read against the lot record, the annealing record and the operator register. The reading moment; the package classes (case, carton, crate or bundle) the register lists; each lot the lot record carries, with its id, the lot code, its stated package total and its forming run start, as a day or a day and time in UTC; each annealing entry the annealing record carries, with its id, the annealing code and its lot codes; each packaging entry with its id, the packaging code, its one lot code, the package class, the stated package count and the date span by start and end, as a day or a day and time in UTC. The signed report gives the entries and the records behind them, each entry lot against the lot record, each class against the register, each lot’s stated package total against its entries’ counts, each entry span against the lot’s forming run, each packaged lot against the annealing entries naming it, and each date span against itself, and counts them, and names divergent glassworks packaging records: an entry naming a lot the lot record does not carry, a package class the register does not list, a lot whose entries’ stated package counts do not recompute to its stated package total, an entry starting before its lot’s forming run, a lot no annealing entry names, as the stated disagreement between the two records, and a date span that ends before it starts; then a packaging code entered twice and an entry with no start, with the fix for each and what would change the verdict. No lots leave those points unverified. Packaging entries, lots and annealing entries match by letters and digits, classes as written, counts as written numbers, date spans as calendar days or days and times in UTC. A glassworks packaging entry is one lot’s package class and stated count: every entry carries opaque codes, a class, counts and days. Verdict glassworks_packaging_record_divergent, glassworks_packaging_record_partial, glassworks_packaging_record_unverified or glassworks_packaging_record_consistent. POST /api/glassworks-packaging-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
