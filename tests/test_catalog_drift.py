@@ -154,6 +154,16 @@ def replace_at(value, path, replacement):
     value[path[-1]] = replacement
 
 
+class CompactDescriptionTests(unittest.TestCase):
+    def test_three_independent_counts(self):
+        text = '21 main, 17 priced, 6 free. Agent directory and seller ladder.'
+        drift.check_compact_description(text, 21, 17, 6, drift.Checks(), 'server')
+        for changed in ('20 main, 17 priced, 6 free. ', '21 main, 18 priced, 6 free. ',
+                        '21 main, 17 priced, 7 free. ', '21 main, 17 priced. ', text + ' 9 free'):
+            with self.subTest(changed=changed), self.assertRaises(drift.DriftError):
+                drift.check_compact_description(changed, 21, 17, 6, drift.Checks(), 'server')
+
+
 class CatalogAuditTests(unittest.TestCase):
     def test_three_free_mandate_controls_have_exact_category_and_counts(self):
         registry, site, tools, free_tools = fixture(83, priced=67, free=16,

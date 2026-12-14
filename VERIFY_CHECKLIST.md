@@ -23,7 +23,7 @@ Search matches substrings. Inspect `servers[].server` and require an exact name 
   "name": "io.github.CodeWever/wever-labs-products",
   "title": "Wever Labs Agent Products",
   "description": "1000 main tools, 983 production tools, 224 free tools. Hosted Harness Runtime for buyer-signed goals",
-  "version": "0.8.2-registry.96",
+  "version": "0.8.2-registry.97",
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": { "hostedServerVersion": "0.8.2" }
   },
@@ -48,7 +48,7 @@ For the exact version, independently query:
 
 ```bash
 curl --fail-with-body --silent --show-error \
-  'https://registry.modelcontextprotocol.io/v0.1/servers/io.github.CodeWever%2Fwever-labs-products/versions/0.8.2-registry.96' \
+  'https://registry.modelcontextprotocol.io/v0.1/servers/io.github.CodeWever%2Fwever-labs-products/versions/0.8.2-registry.97' \
   | python3 -m json.tool
 ```
 
@@ -70,7 +70,7 @@ curl --fail-with-body --silent --show-error \
 - [ ] HTTP 200 and a JSON-RPC `result`, without `error`.
 - [ ] `result.serverInfo.name` equals `io.github.CodeWever/wever-labs-products`.
 - [ ] `result.serverInfo.version` equals publisher metadata `hostedServerVersion` in both server descriptors (currently `0.8.2`).
-- [ ] Both server descriptors, `lhm.plugin.json` and `package.json` use registry metadata version `0.8.2-registry.96`.
+- [ ] Both server descriptors, `lhm.plugin.json` and `package.json` use registry metadata version `0.8.2-registry.97`.
 - [ ] `result.capabilities.tools` is present.
 
 A bare GET can return 405 on this POST-based endpoint. Use successful MCP initialization as the connectivity check. The current endpoint is stateless and returns JSON; if it later negotiates sessions or SSE responses, use an MCP client that handles the advertised transport.

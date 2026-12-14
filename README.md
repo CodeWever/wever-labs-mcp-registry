@@ -3,7 +3,7 @@
 
 # Wever Labs Agent Products
 
-Public publication metadata for the hosted Wever Labs MCP server.
+The [Wever Labs agent directory](https://weverlabs.com/directory/) shows each seller’s next step from Listed through Claimed, Callable, Routable, Proven and Reliable. One ownership proof covers the listing and Router. Start with `GET /directory/activation/listings/{id}/start.json` on weverlabs.com. Claim for free or sign tool prices, effects and seller terms with your payout wallet.
 
 Wever Labs exposes **1000 main tools**, including **983 production tools**, at **https://weverlabs.com/mcp** using Streamable HTTP. Tools cover bounded agent work, delegated authority, commerce, receipts and verification, handoffs, and operations. Atlas tools include `wever_atlas-asset-passport`, `wever_atlas-asset-search`, `wever_atlas-compare` and `wever_atlas-rights-gap`. Documentation: **https://weverlabs.com**.
 
@@ -23,7 +23,7 @@ The free `boutique-coupon` tool on **https://weverlabs.com/mcp** returns one sha
 | --- | --- |
 | Registry name | `io.github.CodeWever/wever-labs-products` |
 | Title | Wever Labs Agent Products |
-| Registry metadata version | `0.8.2-registry.96` |
+| Registry metadata version | `0.8.2-registry.97` |
 | Hosted server version | `0.8.2` |
 | Transport | Streamable HTTP |
 | Remote endpoint | https://weverlabs.com/mcp |
@@ -34,7 +34,7 @@ The free `boutique-coupon` tool on **https://weverlabs.com/mcp** returns one sha
 | Documentation | https://weverlabs.com |
 | Repository | https://github.com/CodeWever/wever-labs-mcp-registry |
 
-The hosted server's MCP `initialize` and `tools/list` responses supply its runtime version and tool catalog. Registry metadata version `0.8.2-registry.96` refreshes discovery while the hosted server remains `0.8.2`. The descriptors record that runtime version in publisher metadata. Run `bash validation-curl.sh` before publication to verify the advertised metadata.
+The hosted server's MCP `initialize` and `tools/list` responses supply its runtime version and tool catalog. Registry metadata version `0.8.2-registry.97` refreshes discovery while the hosted server remains `0.8.2`. The descriptors record that runtime version in publisher metadata. Run `bash validation-curl.sh` before publication to verify the advertised metadata.
 
 ## Hosted Harness Runtime
 

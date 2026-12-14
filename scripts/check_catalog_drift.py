@@ -196,6 +196,13 @@ def check_registry(files, tools, free_count, checks, label='local', priced_count
     # DIRECTORY_STATUS and CURSOR_MARKETPLACE are explicitly dated observations.
 
 
+def check_compact_description(description, total, priced, free, checks, label):
+    for field, value in [('main', total), ('priced', priced), ('free', free)]:
+        checks.counts(description, rf'(\d+) {field}\b', value, 1, f'{label}:{field}')
+    require(description.startswith(f'{total} main, {priced} priced, {free} free. '),
+            f'{label}: expected compact three-count description')
+
+
 def check_current_registry(files, tools, free_count, priced_count, checks, label):
     total = len(tools)
     require(isinstance(priced_count, int) and 0 < priced_count <= total, 'Production count unavailable')
@@ -203,8 +210,11 @@ def check_current_registry(files, tools, free_count, priced_count, checks, label
         require(name in files, f'{label}/{name}: missing file')
     for name in ('server.json', 'server.dns-auth.example.json', 'lhm.plugin.json'):
         data = decode_json(files[name], f'{label}/{name}')
-        checks.counts(data['description'], r'(\d+) main tools', total, 1, f'{label}/{name}:main')
-        checks.counts(data['description'], r'(\d+) production tools', priced_count, 1, f'{label}/{name}:production')
+        if name != 'lhm.plugin.json' and ' priced, ' in data['description']:
+            check_compact_description(data['description'], total, priced_count, free_count, checks, f'{label}/{name}')
+        else:
+            checks.counts(data['description'], r'(\d+) main tools', total, 1, f'{label}/{name}:main')
+            checks.counts(data['description'], r'(\d+) production tools', priced_count, 1, f'{label}/{name}:production')
         if name == 'lhm.plugin.json':
             checks.equal(data['cloudEndpoint'], MAIN, f'{label}/{name}:cloudEndpoint')
             validate_tools(data['tools'], f'{label}/{name}:tools')
