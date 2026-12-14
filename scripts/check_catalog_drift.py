@@ -25,7 +25,8 @@ SITE_PATHS = ('/agents.json', '/llms.txt', '/.well-known/mcp.json',
 MAX_BYTES = 2 * 1024 * 1024
 OPENAPI_MAX_BYTES = 5 * 1024 * 1024
 MAX_PAGES = 20
-MAX_TOOLS = 1000
+MAX_TOOLS = 1008
+MAX_NON_MAIN_TOOLS = 1000
 
 
 class DriftError(Exception):
@@ -83,9 +84,10 @@ def request_json(url, payload):
     return decode_json(fetch_text(url, payload), url)
 
 
-def validate_tools(tools, label):
-    require(isinstance(tools, list) and 0 < len(tools) <= MAX_TOOLS,
-            f'{label}: expected 1..{MAX_TOOLS} tool definitions')
+def validate_tools(tools, label, *, endpoint):
+    limit = MAX_TOOLS if endpoint == MAIN else MAX_NON_MAIN_TOOLS
+    require(isinstance(tools, list) and 0 < len(tools) <= limit,
+            f'{label}: expected 1..{limit} tool definitions')
     names = []
     for index, tool in enumerate(tools):
         require(isinstance(tool, dict), f'{label}[{index}]: invalid tool')
@@ -112,7 +114,7 @@ def collect_tools(endpoint, request=request_json):
         require(isinstance(result, dict) and isinstance(result.get('tools'), list),
                 f'{endpoint}: missing tools list on page {page}')
         tools.extend(result['tools'])
-        validate_tools(tools, endpoint)
+        validate_tools(tools, endpoint, endpoint=endpoint)
         if 'nextCursor' not in result:
             return tools
         cursor = result['nextCursor']
@@ -174,7 +176,7 @@ def check_registry(files, tools, free_count, checks, label='local', priced_count
         checks.counts(data['description'], r'(\d+) production tools', total, 1, f'{label}/{name}:description')
         if name == 'lhm.plugin.json':
             checks.equal(data['cloudEndpoint'], MAIN, f'{label}/{name}:cloudEndpoint')
-            validate_tools(data['tools'], f'{label}/{name}:tools')
+            validate_tools(data['tools'], f'{label}/{name}:tools', endpoint=MAIN)
             checks.equal(data['tools'], tools, f'{label}/{name}:tools')
             checks.counts(data['description'], r'provides (\d+) tools', free_count, 1, f'{label}/{name}:free')
     readme = files['README.md']
@@ -217,7 +219,7 @@ def check_current_registry(files, tools, free_count, priced_count, checks, label
             checks.counts(data['description'], r'(\d+) production tools', priced_count, 1, f'{label}/{name}:production')
         if name == 'lhm.plugin.json':
             checks.equal(data['cloudEndpoint'], MAIN, f'{label}/{name}:cloudEndpoint')
-            validate_tools(data['tools'], f'{label}/{name}:tools')
+            validate_tools(data['tools'], f'{label}/{name}:tools', endpoint=MAIN)
             checks.equal(data['tools'], tools, f'{label}/{name}:tools')
             checks.counts(data['description'], r'provides (\d+) tools', free_count, 1, f'{label}/{name}:free')
     text = files['README.md']
@@ -363,8 +365,8 @@ def check_site(site, tools, checks):
 
 def audit(local, site, tools, free_tools, published=None):
     try:
-        validate_tools(tools, 'live /mcp')
-        validate_tools(free_tools, 'live /mcp-free')
+        validate_tools(tools, 'live /mcp', endpoint=MAIN)
+        validate_tools(free_tools, 'live /mcp-free', endpoint=FREE)
         checks = Checks()
         priced = site['/agents.json']['current_paid_production_tools']['tool_count']
         check_registry(local, tools, len(free_tools), checks, priced_count=priced)

@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.97",
+  "version": "0.8.2-registry.98",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1000 main tools, including 983 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 224 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1008 main tools, including 991 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 226 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -185813,6 +185813,1930 @@
         }
       },
       "description": "Agent Painting Records: submit a painting maintenance record, the standing maintenance plans by area and service class with cadence windows, read against the site record, the area record, the operator register and the visit record: the reading moment; the service classes (surface service or coating service) the register lists; each site the site record carries, with its id and the site code; each area the area record carries, with its id, the area code and its one site code; each visit the visit record carries, with its id, the visit code, the area code, the service class, the work class (planned maintenance, repair work, application work or removal work) and the day; each plan with its id, the plan code, the site code, the area code, the service class, the cadence class (monthly, quarterly, semiannual or annual), the status (active or ended) and the window by start and end day. The signed report gives the plans and the records behind them, each plan site against the sites the site record carries, each plan area against the areas the area record carries at the plan site, each service class against the register, each window against itself, each active plan against the other active plans for the same area and service class, and each active plan window against the planned-maintenance visits for its area that keep it within its cadence, and counts them, and names divergent painting maintenance records: a plan at a site, in an area or of a service class the records do not carry, a plan naming an area the area record carries at another site, a window that ends before it starts, two active plans for one area and service class with overlapping windows, and an active plan window with a stretch longer than its cadence and no planned-maintenance visit for its area in it; then a plan code entered twice and a plan with no window, with the fix for each and what would change the verdict. No sites, areas, register lists or visits leave those points unverified. Plans, sites, areas and visits match by letters and digits, classes and statuses as written, windows and days as calendar days; a cadence is the operator’s own stated cadence and each stretch is arithmetic about the records. A painting plan names no plan class and no task: every entry carries opaque codes, classes, a status and a window. Verdict painting_maintenance_record_divergent, painting_maintenance_record_partial, painting_maintenance_record_unverified or painting_maintenance_record_consistent. POST /api/painting-maintenance-record-check. Reads the painting records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Painting Records reads a painting service operator’s own service paper: the painting operator, visit, site, application, area, surface, coating and maintenance records, as entries by serviced site, site class, service class, work class, crew class, surface class, coating class, cadence class and territory class with visit codes, site codes, area codes, surface codes, coating codes, application codes, plan codes, stated figures, spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, its area and at most one surface or coating standing in that area, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered area, surface and coating counts, each area as a persistent coded division of one site with its stated registered surface and coating counts, each surface in exactly one area with its surface class and the coating it states, each coating on exactly one surface under the coating code its own register issues with its coating class and the application behind it where one is stated, one coating on a surface at a time, each application entered under the application code issued here naming one coating on its surface and the coating it replaces on the same surface, and each maintenance plan as a cadence window by area and service class. Each entry is a site, an area, a surface, a coating, a class, a visit, an application, a plan, a span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, safety, fall protection, ladder, scaffold and lift paper and work at height, lead, asbestos, VOC, health, exposure and ventilation paper, colors, brands, manufacturers, products, primers, stains, varnishes, wallpaper and finish formulations, substrate, drywall, plaster, wood, masonry and texture paper, thickness, layer, coverage, measurement and dimension figures, tests and lab results, preparation, sanding, masking, spraying, brushing and rolling paper, methods, tools, instructions and repair advice, condition, finding, cause, peeling, cracking, blistering, moisture, mold, damage, age, lifespan, performance and rating paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, room, layout, story and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the painting service operator’s own service paper, read as a hierarchy of codes from site to area to surface to coating: the operator register’s entries by entry class (branch, service center or satellite) with the site, service, surface, coating, crew and territory classes each lists, a stated site count and stated registered counts by kind (area, surface or coating); service visits by visit code with a site code, an area code, at most one surface or coating standing in that area where the record states one, a service class that matches the kind named, a work class, a crew class and a span, the visit code issued here; serviced sites by site code with a site class, the service classes in force there, stated registered area, surface and coating counts and a service span; areas by area code, each a persistent coded division of exactly one site with no class, stated registered surface and coating counts and a span, read against the surfaces in it, the coatings on those surfaces and the entries that name it; surfaces by surface code in exactly one area, with a surface class (wall, ceiling, trim or door, four register labels), the coating it states, a stated registered coating count and a span, each persisting while the coating on it is replaced; coatings by coating code on exactly one surface, with a coating class (flat, satin or gloss, three sheen labels), the application code behind the coating where one is stated and a span, one coating on a surface at a time and replaced while the surface and the area persist; applications by application code with a site code, an area code, a surface code, the one coating code entered, the coating class, the coating it replaces on the same surface, an application span and a removal span, the application code issued here; and maintenance plans by plan code with a site code, an area code, a service class, a cadence class, a status and a window, read against the planned-maintenance visits for the area. Areas and surfaces are never applied, and a coating that stood before any application needs no application. The two service classes are surface service and coating service: a surface service visit names no coating and a coating service visit names no surface. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-painting-records-contract. Human page: https://weverlabs.com/agent-painting-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_carpentry-operator-record-check",
+      "title": "Carpentry Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "branch",
+                    "service_center",
+                    "satellite"
+                  ],
+                  "description": "The entry class."
+                },
+                "site_classes": {
+                  "type": "array",
+                  "maxItems": 8,
+                  "items": {
+                    "enum": [
+                      "office",
+                      "retail",
+                      "restaurant",
+                      "warehouse",
+                      "school",
+                      "medical_office",
+                      "multifamily",
+                      "single_family_residence"
+                    ]
+                  }
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "frame_service",
+                      "member_service",
+                      "stair_service",
+                      "deck_service"
+                    ]
+                  }
+                },
+                "member_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "stud",
+                      "joist",
+                      "beam",
+                      "post"
+                    ]
+                  }
+                },
+                "crew_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "small_crew",
+                      "standard_crew",
+                      "large_crew",
+                      "placement_crew"
+                    ]
+                  }
+                },
+                "territory_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "local",
+                      "metro",
+                      "regional",
+                      "multi_region"
+                    ]
+                  }
+                },
+                "site_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of sites stated."
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "frame",
+                          "member",
+                          "stair",
+                          "deck"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "planned",
+                    "retired"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with their classes, figures and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "site",
+                    "placement",
+                    "frame",
+                    "member",
+                    "stair",
+                    "deck"
+                  ]
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily",
+                    "single_family_residence"
+                  ]
+                },
+                "service_class": {
+                  "enum": [
+                    "frame_service",
+                    "member_service",
+                    "stair_service",
+                    "deck_service"
+                  ]
+                },
+                "member_class": {
+                  "enum": [
+                    "stud",
+                    "joist",
+                    "beam",
+                    "post"
+                  ]
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "placement_crew"
+                  ]
+                },
+                "territory_class": {
+                  "enum": [
+                    "local",
+                    "metro",
+                    "regional",
+                    "multi_region"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Carpentry Records: submit a carpentry operator record, the operator register of entries by entry class and classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (branch, service center or satellite), the site classes (office, retail, restaurant, warehouse, school, medical office, multifamily or single-family residence), service classes (frame service, member service, stair service or deck service), member classes (stud, joist, beam or post), crew classes (small crew, standard crew, large crew or placement crew) and territory classes (local, metro, regional or multi region) the register lists there, the stated site count, the stated registered count for each kind (frame, member, stair or deck), the status (active, planned or retired) and the date span by start and end day; each entry in the other records that names a register entry, with its id, the register entry code, the record it comes from (visit, site, placement, frame, member, stair or deck), the site code, the site, service, member, crew and territory class it uses and the day recorded. The signed report gives the register and the entries behind it, each entry another record names against a register entry, each class a later entry uses against the classes the register lists at its entry, each class a live register entry lists against the classes the later entries carry, each stated site count against the distinct sites named at its entry, each stated count by kind against the frame, member, stair or deck entries naming its entry, and each register date span against itself, and counts them, and names divergent carpentry operator records: a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a class a live register entry lists that no later entry carries, a stated site count or count by kind below what the records name at its entry, and a register date span that ends before it starts; then an entry registered twice and an undated entry, with the fix for each and what would change the verdict. No later entries leave those points unverified. Register entries and the entries naming them match by letters and digits, classes and statuses as written, figures as written numbers, dates by the day. A carpentry register of entries by entry class and classes with stated figures, frames, members, stairs and decks in it as stated registered counts alone: every entry carries opaque codes, classes, figures and days. Verdict carpentry_operator_record_divergent, carpentry_operator_record_partial, carpentry_operator_record_unverified or carpentry_operator_record_consistent. POST /api/carpentry-operator-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_carpentry-visit-record-check",
+      "title": "Carpentry Visit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "frames": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "frame"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Frames the frame record carries, each with its one site."
+          },
+          "members": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "member"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Members the member record carries, each with its one frame."
+          },
+          "stairs": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "stair"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "stair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Stairs the stair record carries, each with its one site."
+          },
+          "decks": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "deck"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "deck": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Decks the deck record carries, each with its one site."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The frame code."
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The member code."
+                },
+                "stair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The stair code."
+                },
+                "deck": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The deck code."
+                },
+                "service_class": {
+                  "enum": [
+                    "frame_service",
+                    "member_service",
+                    "stair_service",
+                    "deck_service"
+                  ],
+                  "description": "The service class."
+                },
+                "work_class": {
+                  "enum": [
+                    "placement_work",
+                    "repair_work",
+                    "removal_work"
+                  ],
+                  "description": "The work class."
+                },
+                "crew_class": {
+                  "enum": [
+                    "small_crew",
+                    "standard_crew",
+                    "large_crew",
+                    "placement_crew"
+                  ],
+                  "description": "The crew class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Service visits by visit code, each with its site, the frame where one is stated, at most one member, stair or deck, classes and date span."
+          }
+        }
+      },
+      "description": "Agent Carpentry Records: submit a carpentry visit record, the spine of the eight checks, where each service visit to a serviced site enters under the visit code issued here, names the frame where it states one and at most one member, stair or deck, read over an identity graph of mixed depth against the site record, the frame record, the member record, the stair record and the deck record: a member visit names the frame the member stands in, a stair or deck visit names no frame, and a frame visit names a frame alone. The reading moment; each site the site record carries, with its id and the site code; each frame the frame record carries, with its id, the frame code and its one site code; each member the member record carries, with its id, the member code and its one frame code; each stair and each deck the stair and deck records carry, with its id, the code and its one site code; each service visit with its id, the visit code, the site code, the frame code where the visit states one, the member, stair or deck code the work answers to where the record states one, the service class (frame service, member service, stair service or deck service), the work class (placement work, repair work or removal work), the crew class (small crew, standard crew, large crew or placement crew) and the date span by start and end, as a day or a day and time in UTC. The signed report gives the visits and the records behind them, each visit site against the sites the site record carries, each visit frame against the frames the frame record carries at the visit site, each visit member against the members the member record carries in the visit frame, each visit stair or deck against its record at the visit site, each frame named beside a stair or a deck as a kind and parent mismatch, each service class against the kind the visit names, and each date span against itself, and counts them, and names divergent carpentry visit records: a visit at a site the site record does not carry, a visit naming a frame the frame record does not carry at its site, a visit naming a member the member record does not carry in its frame, a visit naming a stair or deck its record does not carry at its site, a frame named on a stair or deck visit, a service class that is not the service class of the kind named, and a date span that ends before it starts; then a visit code entered twice, a visit with no date span, a member visit naming no frame and a visit naming more than one member, stair or deck, with the fix for each and what would change the verdict. No sites, frames, members, stairs or decks leave those points unverified. Visits, sites, frames, members, stairs and decks match by letters and digits, classes as written, date spans as calendar days or days and times in UTC. A carpentry visit names a site, a frame where one is stated, at most one member, stair or deck, and classes: every entry carries opaque codes, classes and a date span. Verdict carpentry_visit_record_divergent, carpentry_visit_record_partial, carpentry_visit_record_unverified or carpentry_visit_record_consistent. POST /api/carpentry-visit-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_carpentry-site-record-check",
+      "title": "Carpentry Site Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "site_classes": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily",
+                    "single_family_residence"
+                  ]
+                },
+                "description": "Site classes the operator register lists."
+              },
+              "service_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "frame_service",
+                    "member_service",
+                    "stair_service",
+                    "deck_service"
+                  ]
+                },
+                "description": "Service classes the operator register lists."
+              }
+            }
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "site_class": {
+                  "enum": [
+                    "office",
+                    "retail",
+                    "restaurant",
+                    "warehouse",
+                    "school",
+                    "medical_office",
+                    "multifamily",
+                    "single_family_residence"
+                  ],
+                  "description": "The site class."
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "frame_service",
+                      "member_service",
+                      "stair_service",
+                      "deck_service"
+                    ]
+                  },
+                  "description": "Service classes in force at the site."
+                },
+                "frame_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of frames registered at the site."
+                },
+                "member_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of members registered in the site’s frames."
+                },
+                "stair_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of stairs registered at the site."
+                },
+                "deck_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of decks registered at the site."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Serviced sites by site code, each with its site class, service classes, stated registered frame, member, stair and deck counts and date span."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "placement"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit and placement records naming sites."
+          },
+          "frames": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "frame"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Frames the frame record carries, each with its one site."
+          },
+          "members": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "member"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Members the member record carries, each with its one frame."
+          },
+          "stairs": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "stair"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "stair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Stairs the stair record carries, each with its one site."
+          },
+          "decks": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "deck"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "deck": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Decks the deck record carries, each with its one site."
+          }
+        }
+      },
+      "description": "Agent Carpentry Records: submit a carpentry site record, the serviced sites as the operator’s own record of site codes and classes with registered totals, read against the entries that name them, the operator register and the frame, member, stair and deck records: the reading moment; the site classes (office, retail, restaurant, warehouse, school, medical office, multifamily or single-family residence) and service classes (frame service, member service, stair service or deck service) the register lists; each site entry with its id, the site code, the site class, the service classes in force there, the stated frame count, member count, stair count and deck count, each the operator’s registered total of that kind at the site, and the date span by start and end day; each visit or placement entry that names a site, with its id, the site code, the record it comes from (visit or placement) and the day; each frame the frame record carries, with its id, the frame code and its one site code; each member the member record carries, with its id, the member code and its one frame code; each stair and each deck the stair and deck records carry, with its id, the code and its one site code. The signed report gives the sites and the records behind them, each site another entry names against the sites the record carries, each site and service class against the register, each stated frame, stair and deck count against the codes carried at the site, each stated member count against the members carried in the frames at the site, and each date span against itself, and counts them, and names divergent carpentry site records: a site another entry names that the record does not carry, a site or service class the register does not list, a stated frame, member, stair or deck count the registered codes at the site do not answer to, and a date span that ends before it starts; then a site code entered twice and a site with no start, with the fix for each and what would change the verdict. No entries naming sites, register lists, frames, members, stairs or decks leave those points unverified. Sites, frames, members, stairs, decks and the entries naming sites match by letters and digits, classes as written, figures as written numbers, date spans as calendar days. A carpentry site is a code and classes with registered totals by kind: every entry carries opaque codes, classes, figures and days. Verdict carpentry_site_record_divergent, carpentry_site_record_partial, carpentry_site_record_unverified or carpentry_site_record_consistent. POST /api/carpentry-site-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_carpentry-placement-record-check",
+      "title": "Carpentry Placement Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "frames": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "frame"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Frames the frame record carries, each with its one site."
+          },
+          "members": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "member"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Members the member record carries, each with its one frame and the placement code it names."
+          },
+          "stairs": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "stair"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "stair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Stairs the stair record carries, each with its one site and the placement code it names."
+          },
+          "decks": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "deck"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "deck": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Decks the deck record carries, each with its one site and the placement code it names."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "placement"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The placement code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The frame code."
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The member code."
+                },
+                "stair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The stair code."
+                },
+                "deck": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The deck code."
+                },
+                "replaced": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The replaced code of the same kind, where one is stated."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "removal_starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "removal_ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Placements by placement code, each with its site, the frame for a member, exactly one member, stair or deck code it enters, the code of the same kind it replaces where one is stated, and the placement and removal date spans."
+          }
+        }
+      },
+      "description": "Agent Carpentry Records: submit a carpentry placement record, where each placement enters under the placement code issued here and names exactly one member, stair or deck code with its site, and for a member the frame it stands in, read against the site record, the frame record and the member, stair and deck records: the reading moment; each site the site record carries, with its id and the site code; each frame the frame record carries, with its id, the frame code and its one site code; each member the member record carries, with its id, the member code, its one frame code and the placement code it names; each stair and each deck the stair and deck records carry, with its id, the code, its one site code and the placement code it names; each placement with its id, the placement code, the site code, the frame code for a member, the one member, stair or deck code it enters, the code of the same kind it replaces where one is stated, the placement date span by start and end day and the removal date span of the replaced code by start and end day. Frames are never placed, and a member, stair or deck that stood before any placement needs none. The signed report gives the placements and the records behind them, each placement site against the sites the site record carries, each member placement frame against the frames the frame record carries at the placement site, each placement member against the members the member record carries in the placement frame, each placement stair or deck against its record at the placement site, each frame named beside a stair or a deck as a kind and parent mismatch, each placement code a member, stair or deck names against the placements issued for it, each replaced code against the kind entered and, for a member, the same frame, and each placement and removal date span against itself, and counts them, and names divergent carpentry placement records: a placement at a site the site record does not carry, a frame, member, stair or deck the records do not carry where the placement names it, a frame named on a stair or deck placement, a member, stair or deck naming a placement code no placement issued for it, a replaced code of another kind or from another frame, and a date span that ends before it starts; then a placement code entered twice, a placement with no placement date span, a member placement naming no frame and a placement naming no code or more than one, with the fix for each and what would change the verdict. No sites, frames, members, stairs or decks leave those points unverified. Placements, sites, frames, members, stairs and decks match by letters and digits, date spans as calendar days. A carpentry placement names a site, a frame for a member and one code: every entry carries opaque codes and days. Verdict carpentry_placement_record_divergent, carpentry_placement_record_partial, carpentry_placement_record_unverified or carpentry_placement_record_consistent. POST /api/carpentry-placement-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_carpentry-frame-record-check",
+      "title": "Carpentry Frame Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Sites the site record carries."
+          },
+          "members": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "member"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Members the member record carries, each with its one frame and date span."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "frame"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "placement"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the visit and placement records naming frames, each with the site it states."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "frame"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The frame code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "members": {
+                  "type": "array",
+                  "maxItems": 1000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The member codes the frame states it holds."
+                },
+                "member_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of members the operator registers in the frame."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Frames by frame code, each with its one site, the member codes it states, the stated registered member count and date span."
+          }
+        }
+      },
+      "description": "Agent Carpentry Records: submit a carpentry frame record, the frame register by frame code, where each frame is a persistent coded assembly at exactly one site and the parent every member answers to, persisting while the members in it are replaced, read against the site record, the member record and the entries that name frames: the reading moment; each site the site record carries, with its id and the site code; each member the member record carries, with its id, the member code, its one frame code and the date span by start and end day; each visit or placement entry that names a frame, with its id, the frame code, the site code it states, the record it comes from (visit or placement) and the day; each frame with its id, the frame code, its one site code, the member codes it states it holds, the stated member count, the operator’s registered total in the frame, and the date span by start and end day. The signed report gives the frames and the records behind them, each frame site against the sites the site record carries, each frame a member or other entry names against the frames the record carries, each site an entry states for a frame against the frame’s own site, each member a frame states against the member record and the frame, each stated member count against the members carried in the frame, a replaced member included, and each date span against itself, and counts them, and names divergent carpentry frame records: a frame at a site the site record does not carry, a frame another entry names that the record does not carry, an entry stating a frame at a site other than the frame’s own, a stated member the member record carries in another frame or not at all, a stated member count the members in the frame do not answer to, and a date span that ends before it starts; then a frame code entered twice and a frame with no start, with the fix for each and what would change the verdict. No sites or members leave those points unverified. Frames, sites, members and the entries naming frames match by letters and digits, figures as written numbers, date spans as calendar days. A carpentry frame is a code, one site and stated linkage only, with no class: every entry carries opaque codes, figures and days. Verdict carpentry_frame_record_divergent, carpentry_frame_record_partial, carpentry_frame_record_unverified or carpentry_frame_record_consistent. POST /api/carpentry-frame-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_carpentry-member-record-check",
+      "title": "Carpentry Member Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "member_classes": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "enum": [
+                    "stud",
+                    "joist",
+                    "beam",
+                    "post"
+                  ]
+                },
+                "description": "Member classes the operator register lists."
+              }
+            }
+          },
+          "frames": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "frame"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "member_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Frames the frame record carries, each with its one site, the stated registered member count and date span."
+          },
+          "placements": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "placement"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Placements the placement record issues that name a member, each with the member code and the frame code."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a member, each with the frame code and the member code."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "member"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "member": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The member code."
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The frame code."
+                },
+                "member_class": {
+                  "enum": [
+                    "stud",
+                    "joist",
+                    "beam",
+                    "post"
+                  ],
+                  "description": "The member class."
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The placement code that entered the member, where one is stated."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Members by member code, each with its one frame, member class, the placement code where one is stated and date span."
+          }
+        }
+      },
+      "description": "Agent Carpentry Records: submit a carpentry member record, the member register by member code, where each member stands in exactly one frame over its date span and is replaced while the frame persists, read against the frame record, the operator register, the placement record and the visit record: the reading moment; the member classes (stud, joist, beam or post) the register lists, four register labels and the label only; each frame the frame record carries, with its id, the frame code, its one site code, the stated member count and the date span by start and end day; each placement the placement record issues that names a member, with its id, the placement code, the member code and the frame code; each visit the visit record carries that names a member, with its id, the visit code, the frame code and the member code; each member with its id, the member code, its one frame code, the member class, the placement code behind the member where one is stated and the date span by start and end day. The signed report gives the members and the records behind them, each member frame against the frames the frame record carries, each member class against the register, each member code against the frames it is entered under, each placement code against the placements issued for that member in its frame, each visit member against the members the record carries in the visit frame, each frame’s stated member count against the members carried in it, and each date span against its frame’s date span and itself, and counts them, and names divergent carpentry member records: a member in a frame the frame record does not carry, a member class the register does not list, a member code entered under two frames, a member naming a placement code no placement issued for it in its frame, a visit naming a member the record does not carry in its frame, a stated member count the members in a frame do not answer to, a member date span outside its frame’s date span, and a date span that ends before it starts; then a member code entered twice and a member with no start, with the fix for each and what would change the verdict. No frames or register lists leave those points unverified. Members, frames, placements and visits match by letters and digits, classes as written, figures as written numbers, date spans as calendar days. A carpentry member is a code in one frame with one register label that says what kind of member the register calls it: every entry carries opaque codes, a class and days. Verdict carpentry_member_record_divergent, carpentry_member_record_partial, carpentry_member_record_unverified or carpentry_member_record_consistent. POST /api/carpentry-member-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_carpentry-stair-record-check",
+      "title": "Carpentry Stair Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "stair_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Sites the site record carries, each with the stated registered stair count."
+          },
+          "placements": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "placement"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "stair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Placements the placement record issues that name a stair, each with the stair code, the site code and the frame code where the placement states one."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "stair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a stair, each with the stair code, the site code and the frame code where the visit states one."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "stair"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "stair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The stair code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The frame code where the register states one; a stair stands under no frame."
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The placement code that entered the stair, where one is stated."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Stairs by stair code, each with its one site, the placement code where one is stated and the date span."
+          }
+        }
+      },
+      "description": "Agent Carpentry Records: submit a carpentry stair record, the stair register by stair code, where each stair is a coded assembly at exactly one site under no frame, with no member in it and no class, read against the site record, the placement record and the visit record: the reading moment; each site the site record carries, with its id, the site code and the stated stair count, the operator’s registered total at the site; each placement the placement record issues that names a stair, with its id, the placement code, the stair code, the site code and the frame code where the placement states one; each visit the visit record carries that names a stair, with its id, the visit code, the stair code, the site code and the frame code where the visit states one; each stair with its id, the stair code, its one site code, the frame code where the register states one, the placement code behind the stair where one is stated and the date span by start and end day. The signed report gives the stairs and the records behind them, each stair site against the sites the site record carries, each stair a placement or visit names against the stairs the record carries at that site, each frame named on a stair entry, placement or visit as a kind and parent mismatch, each placement code against the placements issued for that stair, each site’s stated stair count against the stairs carried at the site, and each date span against itself, and counts them, and names divergent carpentry stair records: a stair at a site the site record does not carry, a stair another entry names that the record does not carry at that site, a frame named on a stair entry, placement or visit, a stair naming a placement code no placement issued for it, a stated stair count the stairs at a site do not answer to, and a date span that ends before it starts; then a stair code entered twice and a stair with no start, with the fix for each and what would change the verdict. No sites leave those points unverified. Stairs, sites, placements and visits match by letters and digits, figures as written numbers, date spans as calendar days. A carpentry stair is a code at one site and stated linkage only: every entry carries opaque codes, figures and days. Verdict carpentry_stair_record_divergent, carpentry_stair_record_partial, carpentry_stair_record_unverified or carpentry_stair_record_consistent. POST /api/carpentry-stair-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_carpentry-deck-record-check",
+      "title": "Carpentry Deck Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "deck_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Sites the site record carries, each with the stated registered deck count."
+          },
+          "placements": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "placement"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "deck": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Placements the placement record issues that name a deck, each with the deck code, the site code and the frame code where the placement states one."
+          },
+          "visits": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "deck": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Visits the visit record carries that name a deck, each with the deck code, the site code and the frame code where the visit states one."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "deck"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "deck": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The deck code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "frame": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The frame code where the register states one; a deck stands under no frame."
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The placement code that entered the deck, where one is stated."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Decks by deck code, each with its one site, the placement code where one is stated and the date span."
+          }
+        }
+      },
+      "description": "Agent Carpentry Records: submit a carpentry deck record, the deck register by deck code, where each deck is a coded assembly at exactly one site under no frame, with no member in it and no class, read against the site record, the placement record and the visit record: the reading moment; each site the site record carries, with its id, the site code and the stated deck count, the operator’s registered total at the site; each placement the placement record issues that names a deck, with its id, the placement code, the deck code, the site code and the frame code where the placement states one; each visit the visit record carries that names a deck, with its id, the visit code, the deck code, the site code and the frame code where the visit states one; each deck with its id, the deck code, its one site code, the frame code where the register states one, the placement code behind the deck where one is stated and the date span by start and end day. The signed report gives the decks and the records behind them, each deck site against the sites the site record carries, each deck a placement or visit names against the decks the record carries at that site, each frame named on a deck entry, placement or visit as a kind and parent mismatch, each placement code against the placements issued for that deck, each site’s stated deck count against the decks carried at the site, and each date span against itself, and counts them, and names divergent carpentry deck records: a deck at a site the site record does not carry, a deck another entry names that the record does not carry at that site, a frame named on a deck entry, placement or visit, a deck naming a placement code no placement issued for it, a stated deck count the decks at a site do not answer to, and a date span that ends before it starts; then a deck code entered twice and a deck with no start, with the fix for each and what would change the verdict. No sites leave those points unverified. Decks, sites, placements and visits match by letters and digits, figures as written numbers, date spans as calendar days. A carpentry deck is a code at one site and stated linkage only: every entry carries opaque codes, figures and days. Verdict carpentry_deck_record_divergent, carpentry_deck_record_partial, carpentry_deck_record_unverified or carpentry_deck_record_consistent. POST /api/carpentry-deck-record-check. Reads the carpentry records the operator supplies in the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, supplier or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Carpentry Records reads a carpentry service operator’s own service paper: the carpentry operator, visit, site, placement, frame, member, stair and deck records, as entries by serviced site, site class, service class, work class, crew class, member class and territory class with visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, stated figures, date spans and days only: what the operator registered by kind, each service visit entered under the visit code issued here with its site, the frame where it states one and at most one member, stair or deck, its service class, work class and crew class, each serviced site with the service classes in force there and its stated registered frame, member, stair and deck counts, each frame as a persistent coded assembly at one site with the member codes it states and its stated registered member count, each member in exactly one frame over its date span with its member class, replaced while the frame persists, each stair and each deck at exactly one site under no frame and with no member in it, and each placement entered under the placement code issued here naming exactly one member, stair or deck with its site, the frame for a member, and the code of the same kind it replaces, in the same frame for a member. Each entry is a site, a frame, a member, a stair, a deck, a class, a visit, a placement, a date span or a stated figure, and no entry holds a person’s name, a named party, an address or a manufacturer’s product identity. Licenses, permits, filings, authorizations, building codes, inspections and authority determinations, compliance, certifications, credentials and training, structural, load, bearing, engineering, calculation, drawing, plan set and specification paper, safety, railing, guard, handrail, ladder, scaffold, height and fall protection paper, lumber, species, grade, treatment, preservative, moisture, board, plywood and composite paper, dimensions, measurement, length, width, spacing, thickness and area figures, fasteners, nails, screws, connectors, joinery, cut lists, methods, tools, instructions and repair advice, condition, finding, cause, rot, termite, mold, damage, age, lifespan, performance and rating paper, trim, door, casing, molding, cabinet, countertop, floor, flooring, wall, ceiling, coating, stain and finish paper, warranties, guarantees, claims, insurance policies, settlements and loss paper, customer, client, occupant, homeowner, address, access, entry, layout, room, story, level and private premises records, emergency and dispatch paper, rosters, hours and schedules, materials, parts stock, inventory, manifests, waste and disposal paper, shipment, carrier, delivery, route and vehicle paper, leases and valuations, incident, injury and hazard paper, projects, subcontracts, contract clauses and signatures, prices, rates, fees, bids, quotes, estimates, invoices and payments, and records naming a worker are no input to these checks. The ground is the carpentry service operator’s own service paper, read as an identity graph of mixed depth: one parented kind beside two unparented kinds at each site. The operator register’s entries by entry class (branch, service center or satellite) with the site, service, member, crew and territory classes each lists, a stated site count, stated registered counts by kind (frame, member, stair or deck) and a date span; service visits by visit code with a site code, the frame code where the visit states one, at most one member, stair or deck code, a service class that matches the kind named, a work class, a crew class and a date span, the visit code issued here, where a member visit names the frame the member stands in and a stair or deck visit names no frame at all; serviced sites by site code with a site class, the service classes in force there, stated registered frame, member, stair and deck counts and a date span; frames by frame code, each a persistent coded assembly at exactly one site with no class, the member codes it states, a stated registered member count and a date span, read against the members in it and the entries that name it; members by member code in exactly one frame, with a member class (stud, joist, beam or post, four register labels and the label only), the placement code behind the member where one is stated and a date span inside its frame’s date span, each replaced while the frame persists; stairs and decks by their codes at exactly one site, under no frame, with no member in them and no class, each with the placement code behind it where one is stated and a date span; and placements by placement code with a site code, the frame code for a member, exactly one member, stair or deck code entered, the code of the same kind it replaces, in the same frame for a member, a placement date span and a removal date span, the placement code issued here. Frames are never placed, and a member, stair or deck that stood before any placement is a register entry with a date span and needs no placement. The four service classes are frame service, member service, stair service and deck service: a frame service visit names a frame alone, and each other service class names its own kind. A date span is a span of days in the records. The territory classes (local, metro, regional or multi region) state reach by class alone. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-carpentry-records-contract. Human page: https://weverlabs.com/agent-carpentry-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
