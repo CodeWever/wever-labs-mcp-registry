@@ -1,0 +1,13 @@
+---
+name: agent-carpentry-records
+description: "Reconcile a carpentry operator record, the operator's own register of entries by entry class and classes, with the entries that name it."
+---
+
+# Carpentry operator record check
+
+Agent Carpentry Records reads a carpentry operator's own service paper from the visit code in, the carpentry operator, visit, site, placement, frame, member, stair and deck records, read as an identity graph of mixed depth where each frame is a persistent coded assembly at one site, each member stands in exactly one frame and is replaced while the frame persists, and each stair and each deck stands at one site under no frame. Every carpentry record carries visit codes, site codes, frame codes, member codes, stair codes, deck codes, placement codes, classes, stated figures, date spans and days: HVAC service paper is the work of Agent HVAC Records, plumbing service paper is the work of Agent Plumbing Records, electrical service paper is the work of Agent Electrical Records, roofing service paper is the work of Agent Roofing Records, and painting service paper is the work of Agent Painting Records. Reconcile a carpentry operator record with the entries that name it.
+
+1. Collect the carpentry register entries with their entry codes, entry classes, the site, service, member, crew and territory classes each lists, stated site counts, stated registered counts by kind, statuses and date spans, then the entries in the other carpentry records that name register entries with the record they come from, the classes they use and their dates. Use excerpts relevant to the requested review, keep source IDs and dates, and keep every row to opaque codes, classes, figures and days.
+2. Look up `wever_carpentry-operator-record-check` on `https://weverlabs.com/mcp` with `tools/list`. Prepare the arguments using its published `inputSchema`. Leave missing evidence explicit and remove secrets and unrelated private data from the arguments.
+3. Call the check only when the operator has approved execution and the declared terms of use. Otherwise return the prepared arguments for review. A challenge or an error from the endpoint leaves the check pending.
+4. List a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a class a live register entry lists that no later entry carries, a stated site count or count by kind below what the records name at its entry and a register date span that ends before it starts. Include the tool, record identifiers and evidence gaps in the handoff.
