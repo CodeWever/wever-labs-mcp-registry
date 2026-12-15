@@ -1,0 +1,13 @@
+---
+name: agent-land-surveying-records
+description: "Reconcile a surveying operator record, the operator's own register of entries by entry class with the classes each lists, with the entries that name it."
+---
+
+# Surveying operator record check
+
+Agent Land Surveying Records reads a surveying operator's own register paper as one hub and cross graph, the surveying operator, project, parcel, monument, traverse, plat and instrument records, where each project entry is the hub that issues its parcels, each monument entry is anchored inside one parcel under the same project with a reset standing as a new entry linked by code, each traverse crosses a set of parcels as a sequence of monument codes on one coded instrument and is dated inside one of its calibration spans, and each plat entry merges parcel, monument and traverse sets with every named monument and crossed parcel inside its parcel set. Every surveying record carries register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, classes, stated counts, date spans and days: real estate paper is the work of Agent Real Estate, forestry paper is the work of Agent Forestry Records, and pipeline paper is the work of Agent Pipeline Records. Reconcile a surveying operator record with the entries that name it.
+
+1. Collect the surveying register entries with their entry codes, entry classes, the project, parcel, monument form, disposition, traverse, plat and instrument classes each lists, stated registered counts by kind and date spans, then the entries in the other surveying records that name register entries with the record they come from, the classes they use and their dates. Use excerpts relevant to the requested review, keep source IDs and dates, and keep every row to opaque codes, classes, counts and days.
+2. Look up `wever_surveying-operator-record-check` on `https://weverlabs.com/mcp` with `tools/list`. Prepare the arguments using its published `inputSchema`. Leave missing evidence explicit and remove secrets and unrelated private data from the arguments.
+3. Call the check only when the operator has approved execution and the declared terms of use. Otherwise return the prepared arguments for review. A challenge or an error from the endpoint leaves the check pending.
+4. List a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a stated count by kind below the entries naming its entry and a register date span that ends before it starts. Include the tool, record identifiers and evidence gaps in the handoff.
