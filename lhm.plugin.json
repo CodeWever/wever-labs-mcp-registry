@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.101",
+  "version": "0.8.2-registry.102",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1032 main tools, including 1015 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 232 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1039 main tools, including 1022 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 234 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -193507,6 +193507,1441 @@
         }
       },
       "description": "Agent Distillery Records: submit a distillery byproduct record, the byproduct entries by byproduct code, where each byproduct entry links exactly one mash entry or one still run, as the schema fixes it, under one operator entry with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, and the byproduct counts each mash entry and still run states recompute from the entries linking it, read against the operator register, the mash record and the still run record. The reading moment; each register entry with its id, the register entry code and its listed byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery); each mash entry with its id, the mash code, its stated byproduct count and its start, as a day or a day and time in UTC; each still run with its id, the run code, its stated byproduct count and its start; each byproduct entry with its id, the byproduct code, its operator entry, the kind of record it links (mash or run) and that record's code, its byproduct class, its outlet class and its date span by start and end. Reports links to records the mash and still run records do not carry, classes the register does not list, byproduct entries starting before their linked record starts, stated byproduct counts the linking entries do not recompute to, date spans that end before they start, byproduct codes entered twice and byproduct entries with no start. Verdict distillery_byproduct_record_divergent, distillery_byproduct_record_partial, distillery_byproduct_record_unverified or distillery_byproduct_record_consistent. POST /api/distillery-byproduct-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_surveying-operator-record-check",
+      "title": "Surveying Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "main_office",
+                    "branch_office",
+                    "field_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "project_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "single_parcel",
+                      "multi_parcel",
+                      "corridor"
+                    ]
+                  }
+                },
+                "parcel_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "lot",
+                      "tract",
+                      "strip",
+                      "remainder",
+                      "common_parcel"
+                    ]
+                  }
+                },
+                "monument_forms": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "iron_rod",
+                      "iron_pipe",
+                      "stone",
+                      "disk",
+                      "nail"
+                    ]
+                  }
+                },
+                "dispositions": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "set",
+                      "found",
+                      "reset",
+                      "referenced"
+                    ]
+                  }
+                },
+                "traverse_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "closed_loop",
+                      "open",
+                      "spur"
+                    ]
+                  }
+                },
+                "plat_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "subdivision",
+                      "parcel",
+                      "corridor"
+                    ]
+                  }
+                },
+                "instrument_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "total_station",
+                      "gnss_receiver",
+                      "level",
+                      "theodolite"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "project",
+                          "parcel",
+                          "monument",
+                          "traverse",
+                          "plat",
+                          "instrument"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "project",
+                    "parcel",
+                    "monument",
+                    "traverse",
+                    "plat",
+                    "instrument"
+                  ]
+                },
+                "project_class": {
+                  "enum": [
+                    "single_parcel",
+                    "multi_parcel",
+                    "corridor"
+                  ]
+                },
+                "parcel_class": {
+                  "enum": [
+                    "lot",
+                    "tract",
+                    "strip",
+                    "remainder",
+                    "common_parcel"
+                  ]
+                },
+                "monument_form": {
+                  "enum": [
+                    "iron_rod",
+                    "iron_pipe",
+                    "stone",
+                    "disk",
+                    "nail"
+                  ]
+                },
+                "disposition": {
+                  "enum": [
+                    "set",
+                    "found",
+                    "reset",
+                    "referenced"
+                  ]
+                },
+                "traverse_class": {
+                  "enum": [
+                    "closed_loop",
+                    "open",
+                    "spur"
+                  ]
+                },
+                "plat_class": {
+                  "enum": [
+                    "subdivision",
+                    "parcel",
+                    "corridor"
+                  ]
+                },
+                "instrument_class": {
+                  "enum": [
+                    "total_station",
+                    "gnss_receiver",
+                    "level",
+                    "theodolite"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other surveying records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Land Surveying Records: submit a surveying operator record, the operator register of entries by entry class with the classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (main office, branch office or field office), the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) it lists, the stated registered count for each kind (project, parcel, monument, traverse, plat or instrument) and the date span by start and end day; each entry in the other surveying records that names a register entry, with its id, the register entry code, the record it comes from, the classes it uses and its day. Reports register entries another record names that the register does not carry, classes a later entry uses that the register does not list at its entry, stated counts by kind below the entries naming the entry, register date spans that end before they start, register entries entered twice and entries naming a register entry with no day. Verdict surveying_operator_record_divergent, surveying_operator_record_partial, surveying_operator_record_unverified or surveying_operator_record_consistent. POST /api/surveying-operator-record-check. Reads the surveying records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Land Surveying Records reads a surveying operator’s own register paper: the surveying operator, project, parcel, monument, traverse, plat and instrument records, as entries by entry class, project class, parcel class, monument form, monument disposition, traverse class, plat class and instrument class with register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, stated counts, date spans and days only: what the operator registered by kind, each project entry the hub under one operator entry issuing its parcels, each parcel entry an opaque code under one project, each monument entry anchored inside one parcel under the same project, a reset standing as a new monument entry linked by code to the monument it resets, each traverse under one project on one coded instrument crossing a set of parcels as a sequence of monument codes, a closed loop starting and ending on one monument and every other traverse ending elsewhere, dated inside a calibration span of its instrument, each plat entry merging parcel, monument and traverse sets with every named monument and every crossed parcel inside the plat’s parcel set, and each instrument entry carrying its calibration spans, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a project entry, a parcel entry, a monument entry, a traverse, a plat entry, an instrument entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. Licensed surveyor identity, license numbers, stamps, seals, signatures and certifications, sealed, filed, recorded and approved status, coordinates, geolocation, datums, elevations, parcel numbers, addresses and legal descriptions, boundary, easement, title, ownership, encroachment, setback, zoning, flood and ALTA determinations, accuracy, closure, angles, distances, bearings, dimensions, acreage and every measurement figure, observations and field notes, clients, owners, customers, contracts, fees, invoices, prices, payments and money, safety and condition verdicts, GIS, mapping, drone, LiDAR, photogrammetry and topographic paper, instrument brands, models and serials, maintenance and asset paper, surveyors, crews, shifts, workers, employees, rosters and hours, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the surveying operator’s own register paper, read as one hub and cross graph and not as one entry after another down a single line. The operator register’s entries by entry class (main office, branch office or field office) with the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) each lists, stated registered counts by kind (project, parcel, monument, traverse, plat or instrument) and a date span; project entries by project code, the hub, each under exactly one operator entry with one project class and stated parcel, monument, traverse and plat counts that recompute from the entries naming the project; parcel entries by opaque parcel code, each issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts; monument entries by monument code, each anchored inside exactly one parcel under that parcel’s own project, with one form and one disposition, a reset standing as a new monument entry linked by code to the monument it resets inside the same parcel, and a span starting no earlier than its parcel starts; traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, and a span inside one calibration span of its instrument; plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, every named monument standing in a parcel of the plat’s parcel set and every named traverse crossing parcels of that set only, with a span starting no earlier than the latest named traverse ends; and instrument entries by opaque instrument code, each with one instrument class and its calibration spans, separate from one another, every traverse naming the instrument dated inside one of them. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-land-surveying-records-contract. Human page: https://weverlabs.com/agent-land-surveying-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_surveying-project-record-check",
+      "title": "Surveying Project Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "single_parcel",
+                      "multi_parcel",
+                      "corridor"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed project classes."
+          },
+          "parcels": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "parcel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Parcel entries the parcel record carries, each with its one project."
+          },
+          "monuments": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "monument"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "monument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Monument entries the monument record carries, each with its one project."
+          },
+          "traverses": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "traverse"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "traverse": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Traverses the traverse record carries, each with its one project."
+          },
+          "plats": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plat"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plat": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Plat entries the plat record carries, each with its one project."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "project"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The project code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the project stands under."
+                },
+                "project_class": {
+                  "enum": [
+                    "single_parcel",
+                    "multi_parcel",
+                    "corridor"
+                  ],
+                  "description": "The project class."
+                },
+                "parcel_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of parcel entries stated for the project."
+                },
+                "monument_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of monument entries stated for the project."
+                },
+                "traverse_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of traverses stated for the project."
+                },
+                "plat_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of plat entries stated for the project."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Project entries by project code, each under one operator entry with one project class, stated parcel, monument, traverse and plat counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Land Surveying Records: submit a surveying project record, the hub, the project entries by project code, where each project entry stands under exactly one operator entry with one project class and states the parcel, monument, traverse and plat entries that name it, read against the operator register and the parcel, monument, traverse and plat records. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed project classes (single parcel, multi parcel or corridor); each parcel entry, monument entry, traverse and plat entry that names a project, with its id, its own code and its one project code; each project entry with its id, the project code, its one operator entry, its project class, its stated parcel, monument, traverse and plat counts and its date span by start and end, as a day or a day and time in UTC. Reports project entries under operator entries the register does not carry, project classes the register does not list there, stated counts the entries naming the project do not answer to, date spans that end before they start, project codes entered twice and project entries with no start. Verdict surveying_project_record_divergent, surveying_project_record_partial, surveying_project_record_unverified or surveying_project_record_consistent. POST /api/surveying-project-record-check. Reads the surveying records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Land Surveying Records reads a surveying operator’s own register paper: the surveying operator, project, parcel, monument, traverse, plat and instrument records, as entries by entry class, project class, parcel class, monument form, monument disposition, traverse class, plat class and instrument class with register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, stated counts, date spans and days only: what the operator registered by kind, each project entry the hub under one operator entry issuing its parcels, each parcel entry an opaque code under one project, each monument entry anchored inside one parcel under the same project, a reset standing as a new monument entry linked by code to the monument it resets, each traverse under one project on one coded instrument crossing a set of parcels as a sequence of monument codes, a closed loop starting and ending on one monument and every other traverse ending elsewhere, dated inside a calibration span of its instrument, each plat entry merging parcel, monument and traverse sets with every named monument and every crossed parcel inside the plat’s parcel set, and each instrument entry carrying its calibration spans, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a project entry, a parcel entry, a monument entry, a traverse, a plat entry, an instrument entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. Licensed surveyor identity, license numbers, stamps, seals, signatures and certifications, sealed, filed, recorded and approved status, coordinates, geolocation, datums, elevations, parcel numbers, addresses and legal descriptions, boundary, easement, title, ownership, encroachment, setback, zoning, flood and ALTA determinations, accuracy, closure, angles, distances, bearings, dimensions, acreage and every measurement figure, observations and field notes, clients, owners, customers, contracts, fees, invoices, prices, payments and money, safety and condition verdicts, GIS, mapping, drone, LiDAR, photogrammetry and topographic paper, instrument brands, models and serials, maintenance and asset paper, surveyors, crews, shifts, workers, employees, rosters and hours, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the surveying operator’s own register paper, read as one hub and cross graph and not as one entry after another down a single line. The operator register’s entries by entry class (main office, branch office or field office) with the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) each lists, stated registered counts by kind (project, parcel, monument, traverse, plat or instrument) and a date span; project entries by project code, the hub, each under exactly one operator entry with one project class and stated parcel, monument, traverse and plat counts that recompute from the entries naming the project; parcel entries by opaque parcel code, each issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts; monument entries by monument code, each anchored inside exactly one parcel under that parcel’s own project, with one form and one disposition, a reset standing as a new monument entry linked by code to the monument it resets inside the same parcel, and a span starting no earlier than its parcel starts; traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, and a span inside one calibration span of its instrument; plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, every named monument standing in a parcel of the plat’s parcel set and every named traverse crossing parcels of that set only, with a span starting no earlier than the latest named traverse ends; and instrument entries by opaque instrument code, each with one instrument class and its calibration spans, separate from one another, every traverse naming the instrument dated inside one of them. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-land-surveying-records-contract. Human page: https://weverlabs.com/agent-land-surveying-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_surveying-parcel-record-check",
+      "title": "Surveying Parcel Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "projects": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "project"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project_class": {
+                  "enum": [
+                    "single_parcel",
+                    "multi_parcel",
+                    "corridor"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Project entries the project record carries, each with its project class and start."
+          },
+          "monuments": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "monument"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "monument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Monument entries the monument record carries, each with its one parcel."
+          },
+          "traverses": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "traverse"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "traverse": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "parcels": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Traverses the traverse record carries, each with the set of parcels it crosses."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "parcel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The parcel code."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one project that issues the parcel."
+                },
+                "parcel_class": {
+                  "enum": [
+                    "lot",
+                    "tract",
+                    "strip",
+                    "remainder",
+                    "common_parcel"
+                  ],
+                  "description": "The parcel class."
+                },
+                "monument_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of monument entries stated inside the parcel."
+                },
+                "crossing_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of traverses stated as crossing the parcel."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Parcel entries by opaque parcel code, each issued by one project with one parcel class, stated monument and crossing counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Land Surveying Records: submit a surveying parcel record, the parcel entries by opaque parcel code, where each parcel entry is issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts, read against the project, monument and traverse records; the parcel code is a register identity and names no place. The reading moment; each project entry the project record carries, with its id, the project code, its project class (single parcel, multi parcel or corridor) and its start, as a day or a day and time in UTC; each monument entry with its id, the monument code and its one parcel code; each traverse with its id, the traverse code and the parcel codes it crosses; each parcel entry with its id, the parcel code, its one project code, its parcel class (lot, tract, strip, remainder or common parcel), its stated monument and crossing counts and its date span by start and end. Reports parcel entries under projects the project record does not carry, single parcel projects issuing more than one parcel, parcel entries starting before their project starts, stated monument or crossing counts the records do not answer to, date spans that end before they start, parcel codes entered twice and parcel entries with no start. Verdict surveying_parcel_record_divergent, surveying_parcel_record_partial, surveying_parcel_record_unverified or surveying_parcel_record_consistent. POST /api/surveying-parcel-record-check. Reads the surveying records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Land Surveying Records reads a surveying operator’s own register paper: the surveying operator, project, parcel, monument, traverse, plat and instrument records, as entries by entry class, project class, parcel class, monument form, monument disposition, traverse class, plat class and instrument class with register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, stated counts, date spans and days only: what the operator registered by kind, each project entry the hub under one operator entry issuing its parcels, each parcel entry an opaque code under one project, each monument entry anchored inside one parcel under the same project, a reset standing as a new monument entry linked by code to the monument it resets, each traverse under one project on one coded instrument crossing a set of parcels as a sequence of monument codes, a closed loop starting and ending on one monument and every other traverse ending elsewhere, dated inside a calibration span of its instrument, each plat entry merging parcel, monument and traverse sets with every named monument and every crossed parcel inside the plat’s parcel set, and each instrument entry carrying its calibration spans, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a project entry, a parcel entry, a monument entry, a traverse, a plat entry, an instrument entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. Licensed surveyor identity, license numbers, stamps, seals, signatures and certifications, sealed, filed, recorded and approved status, coordinates, geolocation, datums, elevations, parcel numbers, addresses and legal descriptions, boundary, easement, title, ownership, encroachment, setback, zoning, flood and ALTA determinations, accuracy, closure, angles, distances, bearings, dimensions, acreage and every measurement figure, observations and field notes, clients, owners, customers, contracts, fees, invoices, prices, payments and money, safety and condition verdicts, GIS, mapping, drone, LiDAR, photogrammetry and topographic paper, instrument brands, models and serials, maintenance and asset paper, surveyors, crews, shifts, workers, employees, rosters and hours, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the surveying operator’s own register paper, read as one hub and cross graph and not as one entry after another down a single line. The operator register’s entries by entry class (main office, branch office or field office) with the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) each lists, stated registered counts by kind (project, parcel, monument, traverse, plat or instrument) and a date span; project entries by project code, the hub, each under exactly one operator entry with one project class and stated parcel, monument, traverse and plat counts that recompute from the entries naming the project; parcel entries by opaque parcel code, each issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts; monument entries by monument code, each anchored inside exactly one parcel under that parcel’s own project, with one form and one disposition, a reset standing as a new monument entry linked by code to the monument it resets inside the same parcel, and a span starting no earlier than its parcel starts; traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, and a span inside one calibration span of its instrument; plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, every named monument standing in a parcel of the plat’s parcel set and every named traverse crossing parcels of that set only, with a span starting no earlier than the latest named traverse ends; and instrument entries by opaque instrument code, each with one instrument class and its calibration spans, separate from one another, every traverse naming the instrument dated inside one of them. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-land-surveying-records-contract. Human page: https://weverlabs.com/agent-land-surveying-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_surveying-monument-record-check",
+      "title": "Surveying Monument Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "parcels": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "parcel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Parcel entries the parcel record carries, each with its one project and start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "monument"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "monument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The monument code."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one project the monument stands under."
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one parcel the monument anchors inside."
+                },
+                "form": {
+                  "enum": [
+                    "iron_rod",
+                    "iron_pipe",
+                    "stone",
+                    "disk",
+                    "nail"
+                  ],
+                  "description": "The monument form."
+                },
+                "disposition": {
+                  "enum": [
+                    "set",
+                    "found",
+                    "reset",
+                    "referenced"
+                  ],
+                  "description": "The monument disposition."
+                },
+                "resets": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one monument code a reset entry resets."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Monument entries by monument code, each anchored inside one parcel under one project with one form and one disposition, a reset standing as a new entry linked by code to the monument it resets, and the date span."
+          }
+        }
+      },
+      "description": "Agent Land Surveying Records: submit a surveying monument record, the monument entries by monument code, where each monument entry is anchored inside exactly one parcel under that parcel's own project, with one form and one disposition and a span starting no earlier than its parcel starts, and a reset stands as a new monument entry linked by code to the monument it resets inside the same parcel, read against the parcel record. The reading moment; each parcel entry the parcel record carries, with its id, the parcel code, its one project code and its start, as a day or a day and time in UTC; each monument entry with its id, the monument code, its one project code, its one parcel code, its form (iron rod, iron pipe, stone, disk or nail), its disposition (set, found, reset or referenced), the one monument code a reset entry resets and its date span by start and end. Reports monument entries inside parcels the parcel record does not carry, monuments under another project than their parcel, reset entries linked to no other carried monument and reset codes on another disposition, resets in another parcel than the monument they reset, monuments starting before their parcel or the monument they reset, date spans that end before they start, monument codes entered twice and monument entries with no start. Verdict surveying_monument_record_divergent, surveying_monument_record_partial, surveying_monument_record_unverified or surveying_monument_record_consistent. POST /api/surveying-monument-record-check. Reads the surveying records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Land Surveying Records reads a surveying operator’s own register paper: the surveying operator, project, parcel, monument, traverse, plat and instrument records, as entries by entry class, project class, parcel class, monument form, monument disposition, traverse class, plat class and instrument class with register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, stated counts, date spans and days only: what the operator registered by kind, each project entry the hub under one operator entry issuing its parcels, each parcel entry an opaque code under one project, each monument entry anchored inside one parcel under the same project, a reset standing as a new monument entry linked by code to the monument it resets, each traverse under one project on one coded instrument crossing a set of parcels as a sequence of monument codes, a closed loop starting and ending on one monument and every other traverse ending elsewhere, dated inside a calibration span of its instrument, each plat entry merging parcel, monument and traverse sets with every named monument and every crossed parcel inside the plat’s parcel set, and each instrument entry carrying its calibration spans, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a project entry, a parcel entry, a monument entry, a traverse, a plat entry, an instrument entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. Licensed surveyor identity, license numbers, stamps, seals, signatures and certifications, sealed, filed, recorded and approved status, coordinates, geolocation, datums, elevations, parcel numbers, addresses and legal descriptions, boundary, easement, title, ownership, encroachment, setback, zoning, flood and ALTA determinations, accuracy, closure, angles, distances, bearings, dimensions, acreage and every measurement figure, observations and field notes, clients, owners, customers, contracts, fees, invoices, prices, payments and money, safety and condition verdicts, GIS, mapping, drone, LiDAR, photogrammetry and topographic paper, instrument brands, models and serials, maintenance and asset paper, surveyors, crews, shifts, workers, employees, rosters and hours, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the surveying operator’s own register paper, read as one hub and cross graph and not as one entry after another down a single line. The operator register’s entries by entry class (main office, branch office or field office) with the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) each lists, stated registered counts by kind (project, parcel, monument, traverse, plat or instrument) and a date span; project entries by project code, the hub, each under exactly one operator entry with one project class and stated parcel, monument, traverse and plat counts that recompute from the entries naming the project; parcel entries by opaque parcel code, each issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts; monument entries by monument code, each anchored inside exactly one parcel under that parcel’s own project, with one form and one disposition, a reset standing as a new monument entry linked by code to the monument it resets inside the same parcel, and a span starting no earlier than its parcel starts; traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, and a span inside one calibration span of its instrument; plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, every named monument standing in a parcel of the plat’s parcel set and every named traverse crossing parcels of that set only, with a span starting no earlier than the latest named traverse ends; and instrument entries by opaque instrument code, each with one instrument class and its calibration spans, separate from one another, every traverse naming the instrument dated inside one of them. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-land-surveying-records-contract. Human page: https://weverlabs.com/agent-land-surveying-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_surveying-traverse-record-check",
+      "title": "Surveying Traverse Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "instruments": {
+            "type": "array",
+            "maxItems": 5000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "instrument"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "instrument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "calibrations": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "starts_at"
+                    ],
+                    "properties": {
+                      "starts_at": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 25,
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                      },
+                      "ends_at": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 25,
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "description": "Instrument entries the instrument record carries, each with its calibration spans."
+          },
+          "monuments": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "monument"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "monument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Monument entries the monument record carries, each with its one project and parcel."
+          },
+          "parcels": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "parcel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Parcel entries the parcel record carries, each with its one project."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "traverse"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "traverse": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The traverse code."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one project the traverse stands under."
+                },
+                "instrument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one coded instrument the traverse runs on."
+                },
+                "monuments": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The monument codes in sequence, first to last."
+                },
+                "parcels": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The parcel codes the traverse crosses."
+                },
+                "traverse_class": {
+                  "enum": [
+                    "closed_loop",
+                    "open",
+                    "spur"
+                  ],
+                  "description": "The traverse class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, with one traverse class and the date span."
+          }
+        }
+      },
+      "description": "Agent Land Surveying Records: submit a surveying traverse record, the spine, the traverses by traverse code, where each traverse stands under one project on one coded instrument and crosses a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, dated inside one calibration span of its instrument, read against the instrument, monument and parcel records. The reading moment; each instrument entry the instrument record carries, with its id, the instrument code and its calibration spans by start and end; each monument entry with its id, the monument code, its one project code and its one parcel code; each parcel entry with its id, the parcel code and its one project code; each traverse with its id, the traverse code, its one project code, its one instrument code, its monument codes in sequence, the parcel codes it crosses, its traverse class (closed loop, open or spur) and its date span by start and end, as a day or a day and time in UTC. Reports traverses on instruments the instrument record does not carry, monument or parcel codes the records do not carry, members under another project, monuments standing outside the crossed parcel set, members named twice, closed loops ending elsewhere and open or spur traverses ending where they start, traverses dated outside every calibration span of their instrument, date spans that end before they start, traverse codes entered twice and traverses with no start. Verdict surveying_traverse_record_divergent, surveying_traverse_record_partial, surveying_traverse_record_unverified or surveying_traverse_record_consistent. POST /api/surveying-traverse-record-check. Reads the surveying records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Land Surveying Records reads a surveying operator’s own register paper: the surveying operator, project, parcel, monument, traverse, plat and instrument records, as entries by entry class, project class, parcel class, monument form, monument disposition, traverse class, plat class and instrument class with register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, stated counts, date spans and days only: what the operator registered by kind, each project entry the hub under one operator entry issuing its parcels, each parcel entry an opaque code under one project, each monument entry anchored inside one parcel under the same project, a reset standing as a new monument entry linked by code to the monument it resets, each traverse under one project on one coded instrument crossing a set of parcels as a sequence of monument codes, a closed loop starting and ending on one monument and every other traverse ending elsewhere, dated inside a calibration span of its instrument, each plat entry merging parcel, monument and traverse sets with every named monument and every crossed parcel inside the plat’s parcel set, and each instrument entry carrying its calibration spans, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a project entry, a parcel entry, a monument entry, a traverse, a plat entry, an instrument entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. Licensed surveyor identity, license numbers, stamps, seals, signatures and certifications, sealed, filed, recorded and approved status, coordinates, geolocation, datums, elevations, parcel numbers, addresses and legal descriptions, boundary, easement, title, ownership, encroachment, setback, zoning, flood and ALTA determinations, accuracy, closure, angles, distances, bearings, dimensions, acreage and every measurement figure, observations and field notes, clients, owners, customers, contracts, fees, invoices, prices, payments and money, safety and condition verdicts, GIS, mapping, drone, LiDAR, photogrammetry and topographic paper, instrument brands, models and serials, maintenance and asset paper, surveyors, crews, shifts, workers, employees, rosters and hours, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the surveying operator’s own register paper, read as one hub and cross graph and not as one entry after another down a single line. The operator register’s entries by entry class (main office, branch office or field office) with the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) each lists, stated registered counts by kind (project, parcel, monument, traverse, plat or instrument) and a date span; project entries by project code, the hub, each under exactly one operator entry with one project class and stated parcel, monument, traverse and plat counts that recompute from the entries naming the project; parcel entries by opaque parcel code, each issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts; monument entries by monument code, each anchored inside exactly one parcel under that parcel’s own project, with one form and one disposition, a reset standing as a new monument entry linked by code to the monument it resets inside the same parcel, and a span starting no earlier than its parcel starts; traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, and a span inside one calibration span of its instrument; plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, every named monument standing in a parcel of the plat’s parcel set and every named traverse crossing parcels of that set only, with a span starting no earlier than the latest named traverse ends; and instrument entries by opaque instrument code, each with one instrument class and its calibration spans, separate from one another, every traverse naming the instrument dated inside one of them. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-land-surveying-records-contract. Human page: https://weverlabs.com/agent-land-surveying-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_surveying-plat-record-check",
+      "title": "Surveying Plat Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "parcels": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "parcel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Parcel entries the parcel record carries, each with its one project."
+          },
+          "monuments": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "monument"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "monument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "parcel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Monument entries the monument record carries, each with its one parcel."
+          },
+          "traverses": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "traverse"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "traverse": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "parcels": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Traverses the traverse record carries, each with its parcel set and end."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plat"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "plat": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The plat code."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one project the plat stands under."
+                },
+                "plat_class": {
+                  "enum": [
+                    "subdivision",
+                    "parcel",
+                    "corridor"
+                  ],
+                  "description": "The plat class."
+                },
+                "parcels": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The parcel codes the plat merges."
+                },
+                "monuments": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The monument codes the plat merges."
+                },
+                "traverses": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The traverse codes the plat merges."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, and the date span."
+          }
+        }
+      },
+      "description": "Agent Land Surveying Records: submit a surveying plat record, the plat entries by plat code, where each plat entry stands under one project with one plat class and merges a parcel set, a monument set and a traverse set, every parcel under the plat's project, every named monument standing in a parcel of the plat's parcel set and every named traverse crossing parcels of that set only, with a span starting after the latest named traverse ends, read against the parcel, monument and traverse records. The reading moment; each parcel entry with its id, the parcel code and its one project code; each monument entry with its id, the monument code and its one parcel code; each traverse with its id, the traverse code, the parcel codes it crosses and its end, as a day or a day and time in UTC; each plat entry with its id, the plat code, its one project code, its plat class (subdivision, parcel or corridor), its parcel, monument and traverse codes and its date span by start and end. Reports codes the records do not carry, parcels under another project than the plat, monuments standing outside the plat's parcel set, traverses crossing a parcel outside that set, members named twice, plat entries starting before a traverse they merge ends, date spans that end before they start, plat codes entered twice and plat entries with no start. Verdict surveying_plat_record_divergent, surveying_plat_record_partial, surveying_plat_record_unverified or surveying_plat_record_consistent. POST /api/surveying-plat-record-check. Reads the surveying records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Land Surveying Records reads a surveying operator’s own register paper: the surveying operator, project, parcel, monument, traverse, plat and instrument records, as entries by entry class, project class, parcel class, monument form, monument disposition, traverse class, plat class and instrument class with register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, stated counts, date spans and days only: what the operator registered by kind, each project entry the hub under one operator entry issuing its parcels, each parcel entry an opaque code under one project, each monument entry anchored inside one parcel under the same project, a reset standing as a new monument entry linked by code to the monument it resets, each traverse under one project on one coded instrument crossing a set of parcels as a sequence of monument codes, a closed loop starting and ending on one monument and every other traverse ending elsewhere, dated inside a calibration span of its instrument, each plat entry merging parcel, monument and traverse sets with every named monument and every crossed parcel inside the plat’s parcel set, and each instrument entry carrying its calibration spans, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a project entry, a parcel entry, a monument entry, a traverse, a plat entry, an instrument entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. Licensed surveyor identity, license numbers, stamps, seals, signatures and certifications, sealed, filed, recorded and approved status, coordinates, geolocation, datums, elevations, parcel numbers, addresses and legal descriptions, boundary, easement, title, ownership, encroachment, setback, zoning, flood and ALTA determinations, accuracy, closure, angles, distances, bearings, dimensions, acreage and every measurement figure, observations and field notes, clients, owners, customers, contracts, fees, invoices, prices, payments and money, safety and condition verdicts, GIS, mapping, drone, LiDAR, photogrammetry and topographic paper, instrument brands, models and serials, maintenance and asset paper, surveyors, crews, shifts, workers, employees, rosters and hours, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the surveying operator’s own register paper, read as one hub and cross graph and not as one entry after another down a single line. The operator register’s entries by entry class (main office, branch office or field office) with the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) each lists, stated registered counts by kind (project, parcel, monument, traverse, plat or instrument) and a date span; project entries by project code, the hub, each under exactly one operator entry with one project class and stated parcel, monument, traverse and plat counts that recompute from the entries naming the project; parcel entries by opaque parcel code, each issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts; monument entries by monument code, each anchored inside exactly one parcel under that parcel’s own project, with one form and one disposition, a reset standing as a new monument entry linked by code to the monument it resets inside the same parcel, and a span starting no earlier than its parcel starts; traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, and a span inside one calibration span of its instrument; plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, every named monument standing in a parcel of the plat’s parcel set and every named traverse crossing parcels of that set only, with a span starting no earlier than the latest named traverse ends; and instrument entries by opaque instrument code, each with one instrument class and its calibration spans, separate from one another, every traverse naming the instrument dated inside one of them. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-land-surveying-records-contract. Human page: https://weverlabs.com/agent-land-surveying-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_surveying-instrument-record-check",
+      "title": "Surveying Instrument Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "traverses": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "traverse"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "traverse": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "instrument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Traverses the traverse record carries, each with its one instrument and date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 5000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "instrument"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "instrument": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The instrument code."
+                },
+                "instrument_class": {
+                  "enum": [
+                    "total_station",
+                    "gnss_receiver",
+                    "level",
+                    "theodolite"
+                  ],
+                  "description": "The instrument class."
+                },
+                "calibrations": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "starts_at"
+                    ],
+                    "properties": {
+                      "starts_at": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 25,
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                      },
+                      "ends_at": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 25,
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                      }
+                    }
+                  },
+                  "description": "The calibration spans of the instrument, each a start and an end."
+                }
+              }
+            },
+            "description": "Instrument entries by opaque instrument code, each with one instrument class and its calibration spans."
+          }
+        }
+      },
+      "description": "Agent Land Surveying Records: submit a surveying instrument record, the instrument entries by opaque instrument code, where each instrument entry carries one instrument class and its calibration spans, separate from one another, and every traverse naming the instrument is dated inside one of them, read against the traverse record. The reading moment; each traverse the traverse record carries, with its id, the traverse code, its one instrument code and its date span by start and end, as a day or a day and time in UTC; each instrument entry with its id, the instrument code, its instrument class (total station, GNSS receiver, level or theodolite) and its calibration spans by start and end. Reports traverses naming instruments the instrument record does not carry, traverses dated outside every calibration span of their instrument, calibration spans of one instrument that overlap, calibration spans that end before they start, instrument codes entered twice and instrument entries with no calibration span. Verdict surveying_instrument_record_divergent, surveying_instrument_record_partial, surveying_instrument_record_unverified or surveying_instrument_record_consistent. POST /api/surveying-instrument-record-check. Reads the surveying records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Land Surveying Records reads a surveying operator’s own register paper: the surveying operator, project, parcel, monument, traverse, plat and instrument records, as entries by entry class, project class, parcel class, monument form, monument disposition, traverse class, plat class and instrument class with register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, stated counts, date spans and days only: what the operator registered by kind, each project entry the hub under one operator entry issuing its parcels, each parcel entry an opaque code under one project, each monument entry anchored inside one parcel under the same project, a reset standing as a new monument entry linked by code to the monument it resets, each traverse under one project on one coded instrument crossing a set of parcels as a sequence of monument codes, a closed loop starting and ending on one monument and every other traverse ending elsewhere, dated inside a calibration span of its instrument, each plat entry merging parcel, monument and traverse sets with every named monument and every crossed parcel inside the plat’s parcel set, and each instrument entry carrying its calibration spans, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a project entry, a parcel entry, a monument entry, a traverse, a plat entry, an instrument entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. Licensed surveyor identity, license numbers, stamps, seals, signatures and certifications, sealed, filed, recorded and approved status, coordinates, geolocation, datums, elevations, parcel numbers, addresses and legal descriptions, boundary, easement, title, ownership, encroachment, setback, zoning, flood and ALTA determinations, accuracy, closure, angles, distances, bearings, dimensions, acreage and every measurement figure, observations and field notes, clients, owners, customers, contracts, fees, invoices, prices, payments and money, safety and condition verdicts, GIS, mapping, drone, LiDAR, photogrammetry and topographic paper, instrument brands, models and serials, maintenance and asset paper, surveyors, crews, shifts, workers, employees, rosters and hours, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the surveying operator’s own register paper, read as one hub and cross graph and not as one entry after another down a single line. The operator register’s entries by entry class (main office, branch office or field office) with the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) each lists, stated registered counts by kind (project, parcel, monument, traverse, plat or instrument) and a date span; project entries by project code, the hub, each under exactly one operator entry with one project class and stated parcel, monument, traverse and plat counts that recompute from the entries naming the project; parcel entries by opaque parcel code, each issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts; monument entries by monument code, each anchored inside exactly one parcel under that parcel’s own project, with one form and one disposition, a reset standing as a new monument entry linked by code to the monument it resets inside the same parcel, and a span starting no earlier than its parcel starts; traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, and a span inside one calibration span of its instrument; plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, every named monument standing in a parcel of the plat’s parcel set and every named traverse crossing parcels of that set only, with a span starting no earlier than the latest named traverse ends; and instrument entries by opaque instrument code, each with one instrument class and its calibration spans, separate from one another, every traverse naming the instrument dated inside one of them. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-land-surveying-records-contract. Human page: https://weverlabs.com/agent-land-surveying-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,

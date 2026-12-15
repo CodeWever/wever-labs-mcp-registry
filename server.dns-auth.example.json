@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.weverlabs/wever-labs",
   "title": "Wever Labs Agent Products",
-  "description": "1032 main, 1015 priced, 232 free. Agent directory, seller ladder and one-proof claim for Router.",
+  "description": "1039 main, 1022 priced, 234 free. Agent directory, seller ladder and one-proof claim for Router.",
   "websiteUrl": "https://weverlabs.com",
   "repository": {
     "url": "https://github.com/CodeWever/wever-labs-mcp-registry",
     "source": "github"
   },
-  "version": "0.8.2-registry.101",
+  "version": "0.8.2-registry.102",
   "remotes": [
     {
       "type": "streamable-http",
