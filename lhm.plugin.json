@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.100",
+  "version": "0.8.2-registry.101",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1024 main tools, including 1007 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 230 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1032 main tools, including 1015 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 232 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -191576,6 +191576,1937 @@
         }
       },
       "description": "Agent Glassworks Records: submit a glassworks packaging record, the packaging entries by packaging code, where each entry answers to exactly one lot with one package class, a stated package count and a span starting no earlier than the lot’s forming run, and the stated package counts across a lot’s entries recompute to the lot’s stated package total, read against the lot record, the annealing record and the operator register. The reading moment; the package classes (case, carton, crate or bundle) the register lists; each lot the lot record carries, with its id, the lot code, its stated package total and its forming run start, as a day or a day and time in UTC; each annealing entry the annealing record carries, with its id, the annealing code and its lot codes; each packaging entry with its id, the packaging code, its one lot code, the package class, the stated package count and the date span by start and end, as a day or a day and time in UTC. The signed report gives the entries and the records behind them, each entry lot against the lot record, each class against the register, each lot’s stated package total against its entries’ counts, each entry span against the lot’s forming run, each packaged lot against the annealing entries naming it, and each date span against itself, and counts them, and names divergent glassworks packaging records: an entry naming a lot the lot record does not carry, a package class the register does not list, a lot whose entries’ stated package counts do not recompute to its stated package total, an entry starting before its lot’s forming run, a lot no annealing entry names, as the stated disagreement between the two records, and a date span that ends before it starts; then a packaging code entered twice and an entry with no start, with the fix for each and what would change the verdict. No lots leave those points unverified. Packaging entries, lots and annealing entries match by letters and digits, classes as written, counts as written numbers, date spans as calendar days or days and times in UTC. A glassworks packaging entry is one lot’s package class and stated count: every entry carries opaque codes, a class, counts and days. Verdict glassworks_packaging_record_divergent, glassworks_packaging_record_partial, glassworks_packaging_record_unverified or glassworks_packaging_record_consistent. POST /api/glassworks-packaging-record-check. Reads the glassworks records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Glassworks Records reads a glassworks operator’s own plant paper: the glassworks operator, furnace, melt, forming, annealing, cullet, lot and packaging records, as entries by entry class, furnace class, batch class label, product class, forming line class, annealing class, cullet class label and package class with furnace codes, campaign codes, forming line codes, melt codes, forming run codes, lot codes, annealing codes, cullet codes, packaging codes, stated counts, date spans and days only: what the operator registered by kind, each furnace as a campaign shell carrying dated campaigns, each campaign on exactly one furnace with one batch class label, a stated product class set its furnace class pairs with under the congruence table and its forming line assignments, each forming line on one furnace at a time, each melt code a stated period segment inside exactly one campaign, each forming run issued on one assigned line inside one melt segment with one product class from the campaign’s set, each lot issued under exactly one forming run, each annealing entry a set of lots from one forming line, each cullet entry an internal return from one source lot to one destination campaign under the same register entry, and each packaging entry one lot’s package class and stated package count, the counts across a lot’s entries recomputing to its stated package total. Each entry is a furnace, a campaign, a forming line, a melt segment, a forming run, a lot, an annealing entry, a cullet entry, a packaging entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, compositions, ingredients, raw materials, proportions, ratios, percentages, colorants, fining agents and additives, temperatures, pull rates, residence times, viscosity, pressures, speeds, annealing or cooling curves, soaks, ramps, mold practice, process parameters, limits and yields, chemistry, conditions, dimensions and specifications, tests, inspections, quality, defects, seeds, stones, cords, strength, tempering, safety glazing standards, certificates, calibrations and lab paper, incidents, injuries, exposure, silica, dust and hazards, maintenance, refractory condition, rebuilds, repairs, fuel, burners, emissions and energy paper, molds, dies, tooling, machines, brands, models and serials, customers, clients, orders, shipments, freight, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, warehouses and locations, material weights and quantities, scrap, waste, recycling streams, disposal, manifest and hauler paper, permits, licenses, insurance, compliance and authority determinations, workers, crews, shifts, rosters, hours, payroll, training and credentials, studio day books, named makers, pieces and commissions, glazing, window and installation paper, food-contact and label claims, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the glassworks operator’s own plant paper, read as one campaign graph and not as units issued one at a time. The operator register’s entries by entry class (plant, works or satellite works) with the furnace, batch, product, forming line, annealing, cullet and package classes each lists, stated registered counts by kind (furnace, campaign, melt, forming, lot, annealing, cullet or packaging) and a date span; furnaces by furnace code with a furnace class (container, flat, fiber or specialty) and a date span, each a campaign shell only, beside forming lines by line code with a forming line class (press, blow, draw, float or fiber forming), identity and class only; campaigns by campaign code, each on exactly one furnace with one batch class label (standard charge, return blended, color transition or trial charge, four labels and the label only), a stated product class set (container, flat, fiber, pressed, tube or specialty) that the congruence table pairs with the furnace class, the forming lines assigned, stated melt, line and cullet counts and a date span, where one furnace carries one campaign at a time and one forming line stands on one furnace at a time; melt codes by melt code, each an operator-declared stated period segment inside exactly one campaign on its furnace, with stated forming run and lot counts and a date span; forming runs by run code, each on exactly one line the campaign assigns, inside exactly one melt segment, with one product class from the campaign’s set, a stated lot count and a span inside the segment; lots by lot code, each issued under exactly one forming run with that run’s product class, stated annealing and cullet counts, a stated package total and a span inside the run; annealing entries by annealing code, each one forming line with a set of lots from that line, one annealing class (lehr pass, oven pass or re-anneal), a stated lot count and a span starting no earlier than the earliest lot’s forming run, a lot in a second entry only under re-anneal; cullet entries by cullet code, each an internal return from one source lot to one destination campaign under the same register entry with one cullet class label (internal return, line return or color sorted), a span starting no earlier than the source lot’s forming run, and a destination batch class label that may differ from the source campaign’s; and packaging entries by packaging code, each one lot with one package class (case, carton, crate or bundle), a stated package count and a span starting no earlier than the lot’s forming run. The checks state where the records agree and where they disagree by code; a lot the packaging record names that no annealing entry names is the stated disagreement between two records and nothing more. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-glassworks-records-contract. Human page: https://weverlabs.com/agent-glassworks-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_distillery-operator-record-check",
+      "title": "Distillery Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "distillery_works",
+                    "satellite_works",
+                    "pilot_works"
+                  ],
+                  "description": "The entry class."
+                },
+                "stills": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "still"
+                    ],
+                    "properties": {
+                      "still": {
+                        "type": "string",
+                        "maxLength": 40,
+                        "pattern": "\\S",
+                        "description": "The still code."
+                      },
+                      "still_class": {
+                        "enum": [
+                          "pot",
+                          "column",
+                          "hybrid",
+                          "vacuum"
+                        ],
+                        "description": "The still class."
+                      }
+                    }
+                  },
+                  "description": "The coded stills the entry lists, each with its still class."
+                },
+                "source_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "grain",
+                      "fruit",
+                      "cane",
+                      "agave",
+                      "mixed_source"
+                    ]
+                  }
+                },
+                "fill_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "first_fill",
+                      "refill",
+                      "reconditioned",
+                      "seasoned"
+                    ]
+                  }
+                },
+                "holding_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "primary",
+                      "finishing",
+                      "resting"
+                    ]
+                  }
+                },
+                "format_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "standard_bottle",
+                      "small_bottle",
+                      "large_bottle",
+                      "can"
+                    ]
+                  }
+                },
+                "byproduct_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "spent_material",
+                      "stillage",
+                      "pomace",
+                      "spent_botanical_material"
+                    ]
+                  }
+                },
+                "outlet_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "internal_reuse",
+                      "feed",
+                      "compost",
+                      "energy_recovery"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "still",
+                          "mash",
+                          "run",
+                          "spirit",
+                          "barrel",
+                          "vatting",
+                          "bottling",
+                          "byproduct"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "planned",
+                    "retired"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with their coded stills, classes, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "mash",
+                    "run",
+                    "spirit",
+                    "barrel",
+                    "vatting",
+                    "bottling",
+                    "byproduct"
+                  ]
+                },
+                "still": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "still_class": {
+                  "enum": [
+                    "pot",
+                    "column",
+                    "hybrid",
+                    "vacuum"
+                  ]
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ]
+                },
+                "fill_class": {
+                  "enum": [
+                    "first_fill",
+                    "refill",
+                    "reconditioned",
+                    "seasoned"
+                  ]
+                },
+                "holding_class": {
+                  "enum": [
+                    "primary",
+                    "finishing",
+                    "resting"
+                  ]
+                },
+                "format_class": {
+                  "enum": [
+                    "standard_bottle",
+                    "small_bottle",
+                    "large_bottle",
+                    "can"
+                  ]
+                },
+                "byproduct_class": {
+                  "enum": [
+                    "spent_material",
+                    "stillage",
+                    "pomace",
+                    "spent_botanical_material"
+                  ]
+                },
+                "outlet_class": {
+                  "enum": [
+                    "internal_reuse",
+                    "feed",
+                    "compost",
+                    "energy_recovery"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other distillery records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Distillery Records: submit a distillery operator record, the operator register of entries by entry class with coded stills and classes every other check reads its classes and still codes against: the reading moment; each register entry with its id, the register entry code, the entry class (distillery works, satellite works or pilot works), the coded stills it lists, each with its still code and still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) it lists, the stated registered count for each kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct), the status (active, planned or retired) and the date span by start and end day; each entry in the other distillery records that names a register entry, with its id, the register entry code, the record it comes from, the still code and still class it names and the classes it uses, and its day. Reports register entries another record names that the register does not carry, classes a later entry uses that the register does not list at its entry, still codes the register does not list at that entry with that still class, still codes listed twice, stated counts by kind below the entries naming the entry, register date spans that end before they start, register entries entered twice and entries naming a register entry with no day. Verdict distillery_operator_record_divergent, distillery_operator_record_partial, distillery_operator_record_unverified or distillery_operator_record_consistent. POST /api/distillery-operator-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_distillery-mash-record-check",
+      "title": "Distillery Mash Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "grain",
+                      "fruit",
+                      "cane",
+                      "agave",
+                      "mixed_source"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed source classes."
+          },
+          "runs": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "run"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "mashes": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Still runs the still run record carries, each with its operator entry and its mash set."
+          },
+          "byproducts": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "byproduct"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "byproduct": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "mash": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Byproduct entries the byproduct record carries that link a mash, each with its one mash."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "mash"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "mash": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The mash code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the mash entry stands under."
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ],
+                  "description": "The source class."
+                },
+                "draw_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1,
+                  "description": "The number of still runs stated as drawing the mash, zero or one."
+                },
+                "byproduct_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of byproduct entries stated for the mash."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Mash entries by mash code, each under one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and the date span."
+          }
+        }
+      },
+      "description": "Agent Distillery Records: submit a distillery mash record, the mash entries by mash code, where each mash entry issues one coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span, read against the operator register, the still run record and the byproduct record: each mash is drawn into one still run's set at most. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed source classes (grain, fruit, cane, agave or mixed source); each still run the still run record carries, with its id, the run code, its operator entry and its mash codes; each byproduct entry that links a mash, with its id, the byproduct code and its one mash code; each mash entry with its id, the mash code, its one operator entry, its source class, its stated draw count, its stated byproduct count and its date span by start and end, as a day or a day and time in UTC. Reports mash entries under operator entries the register does not carry, source classes the register does not list there, mash codes two still runs draw, stated draw or byproduct counts the records do not answer to, date spans that end before they start, mash codes entered twice and mash entries with no start. Verdict distillery_mash_record_divergent, distillery_mash_record_partial, distillery_mash_record_unverified or distillery_mash_record_consistent. POST /api/distillery-mash-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_distillery-still-run-record-check",
+      "title": "Distillery Still Run Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "stills": {
+            "type": "array",
+            "maxItems": 5000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "still"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "still": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "still_class": {
+                  "enum": [
+                    "pot",
+                    "column",
+                    "hybrid",
+                    "vacuum"
+                  ]
+                }
+              }
+            },
+            "description": "Coded stills the operator register lists, each with its operator entry and still class."
+          },
+          "mashes": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "mash"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "mash": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Mash entries the mash record carries, each with its operator entry and its date span."
+          },
+          "spirits": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spirit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spirit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Spirit entries the spirit record carries that a still run issues, each with its one run."
+          },
+          "byproducts": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "byproduct"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "byproduct": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Byproduct entries the byproduct record carries that link a still run, each with its one run."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "run"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The run code."
+                },
+                "still": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one coded still the run stands on."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the run stands under."
+                },
+                "mashes": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The mash codes the run draws."
+                },
+                "spirit_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of spirit entries stated for the run."
+                },
+                "byproduct_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of byproduct entries stated for the run."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Still runs by run code, each on one coded still under one operator entry, drawing a set of mash codes, with stated spirit and byproduct counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Distillery Records: submit a distillery still run record, the still runs by run code, where each run code issued here stands on exactly one coded still the register lists and draws a set of mash codes under the same operator entry, no mash repeating in the set and no mash drawn by a second run, starting after every named mash span ends, with stated spirit and byproduct counts, read against the operator register, the mash record, the spirit record and the byproduct record; the span between a mash ending and a run starting is left unrecorded. The reading moment; each coded still the register lists, with its id, the still code, its operator entry and its still class (pot, column, hybrid or vacuum); each mash entry the mash record carries, with its id, the mash code, its operator entry and its date span by start and end, as a day or a day and time in UTC; each spirit entry a run issues, with its id, the spirit code and its one run code; each byproduct entry linking a run, with its id, the byproduct code and its one run code; each still run with its id, the run code, its one still code, its operator entry, its mash codes, its stated spirit and byproduct counts and its date span. Reports runs on stills the register does not list, mash codes the mash record does not carry, runs, stills or mashes under two operator entries, mashes named twice in a set or drawn by two runs, runs starting before a mash they draw ends, stated counts the records do not answer to, date spans that end before they start, run codes entered twice and runs with no start. Verdict distillery_still_run_record_divergent, distillery_still_run_record_partial, distillery_still_run_record_unverified or distillery_still_run_record_consistent. POST /api/distillery-still-run-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_distillery-spirit-record-check",
+      "title": "Distillery Spirit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "grain",
+                      "fruit",
+                      "cane",
+                      "agave",
+                      "mixed_source"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries with their source classes."
+          },
+          "runs": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "run"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "mashes": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Still runs with their mash set and end."
+          },
+          "mashes": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "mash"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "mash": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ]
+                }
+              }
+            },
+            "description": "Mash entries with their source class."
+          },
+          "barrels": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "barrel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "barrel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ]
+                },
+                "spirits": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                },
+                "closes_into": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "closed_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Barrel entries with their fill set and closing entry."
+          },
+          "vattings": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "vatting"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "vatting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "spirits": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Vatting entries with their spirit set."
+          },
+          "bottlings": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "bottling"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "bottling": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "spirit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Bottling entries taking a spirit directly."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spirit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "spirit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The spirit code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The origin run."
+                },
+                "barrels": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The origin barrels."
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ],
+                  "description": "The source class."
+                },
+                "fill_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "Stated barrel fill entries."
+                },
+                "vatting_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "Stated vatting entries."
+                },
+                "bottling_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "Stated direct bottling entries."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spirit entries by spirit code, each with one origin: a still run or a barrel closing set."
+          }
+        }
+      },
+      "description": "Agent Distillery Records: submit a distillery spirit record, the hub, the spirit entries by spirit code, where each spirit entry is issued by exactly one origin, one still run or one set of barrel closing entries, never both, under its origin's operator entry, with one source class congruent with the origin, a span starting no earlier than the origin ends and stated barrel fill, vatting and direct bottling counts, read against the operator register and the still run, mash, barrel, vatting and bottling records: one spirit entry splits across barrel fills and merges at vatting. A run-issued spirit entry of one source class needs every mash in its run to carry that class; the mixed source class is required where the mash set spans more than one class or carries a mixed source mash. The reading moment; each register entry with its id, the register entry code and its listed source classes (grain, fruit, cane, agave or mixed source); each still run with its id, the run code, its operator entry, its mash codes and its end; each mash entry with its id, the mash code and its source class; each barrel entry with its id, the barrel code, its operator entry, its source class, its fill set of spirit codes, the one spirit code it closes into and its closing day; each vatting entry with its id, the vatting code and its spirit codes; each bottling entry taking a spirit directly, with its id, the bottling code and its one spirit code; each spirit entry with its id, the spirit code, its operator entry, its one run code or its barrel codes, its source class, its stated barrel fill, vatting and direct bottling counts and its date span. Reports origins the records do not carry as the spirit's own, spirit entries with two origins or none, source classes the origin does not carry in either direction, operator entries other than the origin's, source classes the register does not list, spirit entries starting before their origin ends, stated counts the records do not answer to, date spans that end before they start, spirit codes entered twice and spirit entries with no start. Verdict distillery_spirit_record_divergent, distillery_spirit_record_partial, distillery_spirit_record_unverified or distillery_spirit_record_consistent. POST /api/distillery-spirit-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_distillery-barrel-record-check",
+      "title": "Distillery Barrel Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "fill_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "first_fill",
+                      "refill",
+                      "reconditioned",
+                      "seasoned"
+                    ]
+                  }
+                },
+                "holding_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "primary",
+                      "finishing",
+                      "resting"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed barrel fill and holding classes."
+          },
+          "spirits": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spirit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spirit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ]
+                },
+                "fill_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spirit entries the spirit record carries, each with its operator entry, source class, stated barrel fill count and start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "barrel"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "barrel": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The barrel code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the barrel entry stands under."
+                },
+                "fill_class": {
+                  "enum": [
+                    "first_fill",
+                    "refill",
+                    "reconditioned",
+                    "seasoned"
+                  ],
+                  "description": "The barrel fill class."
+                },
+                "spirits": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The spirit codes the barrel is filled from."
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ],
+                  "description": "The source class."
+                },
+                "holding_class": {
+                  "enum": [
+                    "primary",
+                    "finishing",
+                    "resting"
+                  ],
+                  "description": "The holding class."
+                },
+                "closes_into": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one spirit code the closing entry issues, once the barrel is closed."
+                },
+                "closed_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Barrel entries by barrel code, each one barrel identity under one operator entry with one barrel fill class, a fill set of spirit codes of one source class, a holding class and holding span, and an optional closing entry into exactly one spirit code."
+          }
+        }
+      },
+      "description": "Agent Distillery Records: submit a distillery barrel record, the barrel entries by barrel code, where each barrel entry is one barrel identity under one operator entry with one barrel fill class, a fill set of spirit codes of one source class under that operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit code no earlier than the holding span starts, read against the operator register and the spirit record: one spirit entry may split across many barrels, and one barrel may answer to two still runs through its spirit entries. The reading moment; each register entry with its id, the register entry code and its listed barrel fill classes (first fill, refill, reconditioned or seasoned) and holding classes (primary, finishing or resting); each spirit entry the spirit record carries, with its id, the spirit code, its operator entry, its source class, its stated barrel fill count and its start, as a day or a day and time in UTC; each barrel entry with its id, the barrel code, its operator entry, its barrel fill class, its spirit codes, its source class, its holding class, the spirit code it closes into, its closing day and its holding span by start and end. Reports fill or closing spirit codes the spirit record does not carry, spirit entries of another source class or operator entry, spirit codes named twice in a fill set, classes the register does not list, holding spans starting before a fill spirit starts, closing days before the holding span starts, stated barrel fill counts the barrels do not answer to, holding spans that end before they start, barrel codes entered twice and barrel entries with no holding start. Verdict distillery_barrel_record_divergent, distillery_barrel_record_partial, distillery_barrel_record_unverified or distillery_barrel_record_consistent. POST /api/distillery-barrel-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_distillery-vatting-record-check",
+      "title": "Distillery Vatting Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "spirits": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spirit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spirit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ]
+                },
+                "vatting_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spirit entries the spirit record carries, each with its operator entry, source class, stated vatting count and start."
+          },
+          "bottlings": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "bottling"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "bottling": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "vatting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Bottling entries the bottling record carries that take a vatting, each with its one vatting."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "vatting"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "vatting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The vatting code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the vatting entry stands under."
+                },
+                "spirits": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The spirit codes the vatting merges."
+                },
+                "source_class": {
+                  "enum": [
+                    "grain",
+                    "fruit",
+                    "cane",
+                    "agave",
+                    "mixed_source"
+                  ],
+                  "description": "The source class."
+                },
+                "bottling_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of bottling entries stated for the vatting."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Vatting entries by vatting code, each merging a set of at least two spirit codes of one source class under one operator entry, with a stated bottling count and the date span."
+          }
+        }
+      },
+      "description": "Agent Distillery Records: submit a distillery vatting record, the vatting entries by vatting code, where each vatting entry merges a set of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count, read against the spirit record and the bottling record; the merge names which spirit entries join as a set of codes. The reading moment; each spirit entry the spirit record carries, with its id, the spirit code, its operator entry, its source class (grain, fruit, cane, agave or mixed source), its stated vatting count and its start, as a day or a day and time in UTC; each bottling entry taking a vatting, with its id, the bottling code and its one vatting code; each vatting entry with its id, the vatting code, its operator entry, its spirit codes, its source class, its stated bottling count and its date span by start and end. Reports spirit codes the spirit record does not carry, spirit entries of another source class or operator entry, spirit codes named twice in a set, sets of fewer than two spirit codes, vatting entries starting before a spirit they merge, stated bottling or vatting counts the records do not answer to, date spans that end before they start, vatting codes entered twice and vatting entries with no start. Verdict distillery_vatting_record_divergent, distillery_vatting_record_partial, distillery_vatting_record_unverified or distillery_vatting_record_consistent. POST /api/distillery-vatting-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_distillery-bottling-record-check",
+      "title": "Distillery Bottling Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "format_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "standard_bottle",
+                      "small_bottle",
+                      "large_bottle",
+                      "can"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed format classes."
+          },
+          "spirits": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spirit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spirit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "bottling_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spirit entries the spirit record carries, each with its stated direct bottling count and start."
+          },
+          "vattings": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "vatting"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "vatting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "bottling_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Vatting entries the vatting record carries, each with its stated bottling count and start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "bottling"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "bottling": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The bottling code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the bottling entry stands under."
+                },
+                "vatting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one vatting code the entry takes, when a vatting is its source."
+                },
+                "spirit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one spirit code the entry takes directly, when a spirit is its source."
+                },
+                "format_class": {
+                  "enum": [
+                    "standard_bottle",
+                    "small_bottle",
+                    "large_bottle",
+                    "can"
+                  ],
+                  "description": "The format class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Bottling entries by bottling code, each taking exactly one source, one vatting code or one spirit code, under one operator entry with one format class and the date span."
+          }
+        }
+      },
+      "description": "Agent Distillery Records: submit a distillery bottling record, the bottling entries by bottling code, where each bottling entry takes exactly one source, one vatting code or one spirit code taken directly with no barrel or vatting behind it in the entry, never both, under one operator entry with one format class and a span starting no earlier than its source starts, read against the operator register, the spirit record and the vatting record. The reading moment; each register entry with its id, the register entry code and its listed format classes (standard bottle, small bottle, large bottle or can); each spirit entry with its id, the spirit code, its stated direct bottling count and its start, as a day or a day and time in UTC; each vatting entry with its id, the vatting code, its stated bottling count and its start; each bottling entry with its id, the bottling code, its operator entry, its one vatting code or its one spirit code, its format class and its date span by start and end. Reports sources the records do not carry, bottling entries with two sources or none, format classes the register does not list, bottling entries starting before their source starts, stated bottling counts the bottling entries do not answer to, date spans that end before they start, bottling codes entered twice and bottling entries with no start. Verdict distillery_bottling_record_divergent, distillery_bottling_record_partial, distillery_bottling_record_unverified or distillery_bottling_record_consistent. POST /api/distillery-bottling-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_distillery-byproduct-record-check",
+      "title": "Distillery Byproduct Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "byproduct_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "spent_material",
+                      "stillage",
+                      "pomace",
+                      "spent_botanical_material"
+                    ]
+                  }
+                },
+                "outlet_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "internal_reuse",
+                      "feed",
+                      "compost",
+                      "energy_recovery"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed byproduct and outlet classes."
+          },
+          "mashes": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "mash"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "mash": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "byproduct_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Mash entries the mash record carries, each with its stated byproduct count and start."
+          },
+          "runs": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "run"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "run": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "byproduct_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Still runs the still run record carries, each with its stated byproduct count and start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "byproduct"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "byproduct": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The byproduct code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the byproduct entry stands under."
+                },
+                "linked": {
+                  "enum": [
+                    "mash",
+                    "run"
+                  ],
+                  "description": "The one record the entry links: a mash or a still run."
+                },
+                "link": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one mash or run code the entry links."
+                },
+                "byproduct_class": {
+                  "enum": [
+                    "spent_material",
+                    "stillage",
+                    "pomace",
+                    "spent_botanical_material"
+                  ],
+                  "description": "The byproduct class."
+                },
+                "outlet_class": {
+                  "enum": [
+                    "internal_reuse",
+                    "feed",
+                    "compost",
+                    "energy_recovery"
+                  ],
+                  "description": "The outlet class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Byproduct entries by byproduct code, each linking exactly one mash or one still run under one operator entry with one byproduct class, one outlet class and the date span."
+          }
+        }
+      },
+      "description": "Agent Distillery Records: submit a distillery byproduct record, the byproduct entries by byproduct code, where each byproduct entry links exactly one mash entry or one still run, as the schema fixes it, under one operator entry with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, and the byproduct counts each mash entry and still run states recompute from the entries linking it, read against the operator register, the mash record and the still run record. The reading moment; each register entry with its id, the register entry code and its listed byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery); each mash entry with its id, the mash code, its stated byproduct count and its start, as a day or a day and time in UTC; each still run with its id, the run code, its stated byproduct count and its start; each byproduct entry with its id, the byproduct code, its operator entry, the kind of record it links (mash or run) and that record's code, its byproduct class, its outlet class and its date span by start and end. Reports links to records the mash and still run records do not carry, classes the register does not list, byproduct entries starting before their linked record starts, stated byproduct counts the linking entries do not recompute to, date spans that end before they start, byproduct codes entered twice and byproduct entries with no start. Verdict distillery_byproduct_record_divergent, distillery_byproduct_record_partial, distillery_byproduct_record_unverified or distillery_byproduct_record_consistent. POST /api/distillery-byproduct-record-check. Reads the distillery records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Distillery Records reads a distillery operator’s own register paper: the distillery operator, mash, still run, spirit, barrel, vatting, bottling and byproduct records, as entries by entry class, still class, source class, barrel fill class, holding class, format class, byproduct class and outlet class with register entry codes, still codes, mash codes, run codes, spirit codes, barrel codes, vatting codes, bottling codes, byproduct codes, stated counts, date spans and days only: what the operator registered by kind with its coded stills by still class, each mash entry one coded input identity under one operator entry with one source class, each still run on one coded still drawing a set of mash codes under the same operator entry and starting after every named mash span ends, each mash drawn by one still run at most, each spirit entry the hub with exactly one origin, one still run or one barrel closing set, and a source class congruent with that origin, each barrel entry one barrel identity filled from spirit codes of one source class under one operator entry, so one barrel may answer to two still runs through their spirit entries and one spirit entry may split across many barrels, with a holding class and span and, when closed, a closing entry into exactly one spirit entry, each vatting entry a merge of at least two spirit codes of one source class under one operator entry, each bottling entry exactly one source, a vatting or a spirit entry taken directly, and each byproduct entry linked to exactly one mash entry or still run, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a coded still, a mash entry, a still run, a spirit entry, a barrel entry, a vatting entry, a bottling entry, a byproduct entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a product identity. Recipes, formulas, grain bills, botanical bills, ingredients, proportions, ratios, percentages, yeast and enzymes, water, temperatures, pressures, cut points, fractions, heads, hearts and tails, proof, ABV, strength, yields, volumes, quantities, weights and charge sizes, fermentation stages, fermenters and readings, ages, age statements, years, durations, maturity and readiness, single barrel and small batch designations, excise, tax, duty, bond, bonded premises, gauge and proof gallon paper, permits, licenses, registrations, filings, label approvals, appellations, legal classes and product types, compliance and authority determinations, tasting, sensory, quality, defects, lab, analysis, inspections and certificates, release, customers, clients, orders, allocations, release lists, shipments, carriers, territories, invoices, prices, contracts, suppliers, purchases, sales and payments, inventory, stock, quantities on hand, case goods, warehouses, rickhouses, positions, locations and storage, cooperage, oak, toast and char, closures, capsules and cases, equipment, still assets, condensers, column packing, maintenance, calibration, brands, models and serials, fuel, energy use, emissions and discharge, waste manifests, haulers, disposal and environmental determinations, safety, hazards and incidents, distillers, blenders, coopers, tasters, inspectors, workers, crews, shifts, rosters, hours, payroll, training, credentials and age verification, tasting rooms and retail premises, home distilling, methods, instructions and how-to advice, addresses and site details, and narratives are no input to these checks. The ground is the distillery operator’s own register paper, read as one split and merge graph and not as one entry after another down a single line. The operator register’s entries by entry class (distillery works, satellite works or pilot works) with the coded stills each lists by still class (pot, column, hybrid or vacuum), the source classes (grain, fruit, cane, agave or mixed source), barrel fill classes (first fill, refill, reconditioned or seasoned), holding classes (primary, finishing or resting), format classes (standard bottle, small bottle, large bottle or can), byproduct classes (spent material, stillage, pomace or spent botanical material) and outlet classes (internal reuse, feed, compost or energy recovery) each lists, stated registered counts by kind (still, mash, run, spirit, barrel, vatting, bottling or byproduct) and a date span; mash entries by mash code, each a coded input identity under exactly one operator entry with one source class, a stated still draw count of zero or one, a stated byproduct count and a date span; still runs by run code, each on exactly one coded still the register lists, under the same operator entry as every mash it draws, drawing a set of mash codes in which no mash repeats, starting after every named mash span ends, with stated spirit and byproduct counts and a date span, where no mash is drawn by two still runs and the span between a mash ending and a still run starting is left unrecorded; spirit entries by spirit code, the hub, each issued by exactly one origin, one still run or one set of barrel closing entries, never both, under the operator entry of that origin, with one source class congruent with it (a run-issued spirit entry of one source class needs every mash in its run to carry that class, and the mixed source class is required where the mash set spans more than one source class or carries a mixed source mash), a span starting no earlier than its origin ends and stated barrel fill, vatting and direct bottling counts; barrel entries by barrel code, each one barrel identity with one barrel fill class, a fill set of spirit codes of one source class under one operator entry, a holding class and a holding span starting no earlier than its fill spirit entries, and, once closed, a closing entry into exactly one spirit entry no earlier than the holding span starts; vatting entries by vatting code, each a merge of at least two spirit codes of one source class under one operator entry, run-issued and barrel-closing origins alike, starting no earlier than the latest named spirit entry starts, with a stated bottling count; bottling entries by bottling code, each taking exactly one source, one vatting or one spirit entry taken directly with no barrel or vatting behind it, with one format class and a span starting no earlier than its source starts; and byproduct entries by byproduct code, each linking exactly one mash entry or one still run, with one byproduct class, one outlet class and a span starting no earlier than its linked record starts, the byproduct counts each mash entry and still run states recomputing from the entries linking it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-distillery-records-contract. Human page: https://weverlabs.com/agent-distillery-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
