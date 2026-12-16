@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.102",
+  "version": "0.8.2-registry.103",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1039 main tools, including 1022 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 234 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1047 main tools, including 1030 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 236 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -194942,6 +194942,1574 @@
         }
       },
       "description": "Agent Land Surveying Records: submit a surveying instrument record, the instrument entries by opaque instrument code, where each instrument entry carries one instrument class and its calibration spans, separate from one another, and every traverse naming the instrument is dated inside one of them, read against the traverse record. The reading moment; each traverse the traverse record carries, with its id, the traverse code, its one instrument code and its date span by start and end, as a day or a day and time in UTC; each instrument entry with its id, the instrument code, its instrument class (total station, GNSS receiver, level or theodolite) and its calibration spans by start and end. Reports traverses naming instruments the instrument record does not carry, traverses dated outside every calibration span of their instrument, calibration spans of one instrument that overlap, calibration spans that end before they start, instrument codes entered twice and instrument entries with no calibration span. Verdict surveying_instrument_record_divergent, surveying_instrument_record_partial, surveying_instrument_record_unverified or surveying_instrument_record_consistent. POST /api/surveying-instrument-record-check. Reads the surveying records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, vendor or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Land Surveying Records reads a surveying operator’s own register paper: the surveying operator, project, parcel, monument, traverse, plat and instrument records, as entries by entry class, project class, parcel class, monument form, monument disposition, traverse class, plat class and instrument class with register entry codes, project codes, parcel codes, monument codes, traverse codes, plat codes, instrument codes, stated counts, date spans and days only: what the operator registered by kind, each project entry the hub under one operator entry issuing its parcels, each parcel entry an opaque code under one project, each monument entry anchored inside one parcel under the same project, a reset standing as a new monument entry linked by code to the monument it resets, each traverse under one project on one coded instrument crossing a set of parcels as a sequence of monument codes, a closed loop starting and ending on one monument and every other traverse ending elsewhere, dated inside a calibration span of its instrument, each plat entry merging parcel, monument and traverse sets with every named monument and every crossed parcel inside the plat’s parcel set, and each instrument entry carrying its calibration spans, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a project entry, a parcel entry, a monument entry, a traverse, a plat entry, an instrument entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. Licensed surveyor identity, license numbers, stamps, seals, signatures and certifications, sealed, filed, recorded and approved status, coordinates, geolocation, datums, elevations, parcel numbers, addresses and legal descriptions, boundary, easement, title, ownership, encroachment, setback, zoning, flood and ALTA determinations, accuracy, closure, angles, distances, bearings, dimensions, acreage and every measurement figure, observations and field notes, clients, owners, customers, contracts, fees, invoices, prices, payments and money, safety and condition verdicts, GIS, mapping, drone, LiDAR, photogrammetry and topographic paper, instrument brands, models and serials, maintenance and asset paper, surveyors, crews, shifts, workers, employees, rosters and hours, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the surveying operator’s own register paper, read as one hub and cross graph and not as one entry after another down a single line. The operator register’s entries by entry class (main office, branch office or field office) with the project classes (single parcel, multi parcel or corridor), parcel classes (lot, tract, strip, remainder or common parcel), monument forms (iron rod, iron pipe, stone, disk or nail), monument dispositions (set, found, reset or referenced), traverse classes (closed loop, open or spur), plat classes (subdivision, parcel or corridor) and instrument classes (total station, GNSS receiver, level or theodolite) each lists, stated registered counts by kind (project, parcel, monument, traverse, plat or instrument) and a date span; project entries by project code, the hub, each under exactly one operator entry with one project class and stated parcel, monument, traverse and plat counts that recompute from the entries naming the project; parcel entries by opaque parcel code, each issued by exactly one project, a single parcel project issuing one parcel only, with one parcel class, a span starting no earlier than its project starts and stated monument and crossing counts; monument entries by monument code, each anchored inside exactly one parcel under that parcel’s own project, with one form and one disposition, a reset standing as a new monument entry linked by code to the monument it resets inside the same parcel, and a span starting no earlier than its parcel starts; traverses by traverse code, each under one project on one coded instrument, crossing a set of parcels as a sequence of monument codes, every monument in the sequence standing in a crossed parcel of the same project, no member named twice, a shared first and last monument counting once, a closed loop ending on the monument it starts on and an open or spur traverse ending on another, and a span inside one calibration span of its instrument; plat entries by plat code, each under one project with one plat class, merging parcel, monument and traverse sets, every named monument standing in a parcel of the plat’s parcel set and every named traverse crossing parcels of that set only, with a span starting no earlier than the latest named traverse ends; and instrument entries by opaque instrument code, each with one instrument class and its calibration spans, separate from one another, every traverse naming the instrument dated inside one of them. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-land-surveying-records-contract. Human page: https://weverlabs.com/agent-land-surveying-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_vending-operator-record-check",
+      "title": "Vending Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "depot_office",
+                    "branch_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "placement_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "indoor_public",
+                      "indoor_restricted",
+                      "outdoor_covered",
+                      "outdoor_open"
+                    ]
+                  }
+                },
+                "machine_classes": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "enum": [
+                      "snack",
+                      "beverage",
+                      "combination",
+                      "hot_drink",
+                      "cold_food",
+                      "frozen",
+                      "non_food"
+                    ]
+                  }
+                },
+                "route_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "fixed",
+                      "variable",
+                      "seasonal"
+                    ]
+                  }
+                },
+                "planogram_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "standard",
+                      "seasonal",
+                      "changeover"
+                    ]
+                  }
+                },
+                "selection_classes": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "enum": [
+                      "packaged_snack",
+                      "bottled_drink",
+                      "canned_drink",
+                      "hot_drink",
+                      "cold_food",
+                      "frozen",
+                      "non_food"
+                    ]
+                  }
+                },
+                "fill_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "full",
+                      "top_up",
+                      "changeover"
+                    ]
+                  }
+                },
+                "meter_classes": {
+                  "type": "array",
+                  "maxItems": 2,
+                  "items": {
+                    "enum": [
+                      "vend_count",
+                      "selection_count"
+                    ]
+                  }
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "preventive",
+                      "corrective",
+                      "cleaning"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "placement",
+                          "machine",
+                          "route",
+                          "planogram",
+                          "fill",
+                          "meter",
+                          "service"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "placement",
+                    "machine",
+                    "route",
+                    "planogram",
+                    "fill",
+                    "meter",
+                    "service"
+                  ]
+                },
+                "placement_class": {
+                  "enum": [
+                    "indoor_public",
+                    "indoor_restricted",
+                    "outdoor_covered",
+                    "outdoor_open"
+                  ]
+                },
+                "machine_class": {
+                  "enum": [
+                    "snack",
+                    "beverage",
+                    "combination",
+                    "hot_drink",
+                    "cold_food",
+                    "frozen",
+                    "non_food"
+                  ]
+                },
+                "route_class": {
+                  "enum": [
+                    "fixed",
+                    "variable",
+                    "seasonal"
+                  ]
+                },
+                "planogram_class": {
+                  "enum": [
+                    "standard",
+                    "seasonal",
+                    "changeover"
+                  ]
+                },
+                "selection_class": {
+                  "enum": [
+                    "packaged_snack",
+                    "bottled_drink",
+                    "canned_drink",
+                    "hot_drink",
+                    "cold_food",
+                    "frozen",
+                    "non_food"
+                  ]
+                },
+                "fill_class": {
+                  "enum": [
+                    "full",
+                    "top_up",
+                    "changeover"
+                  ]
+                },
+                "meter_class": {
+                  "enum": [
+                    "vend_count",
+                    "selection_count"
+                  ]
+                },
+                "service_class": {
+                  "enum": [
+                    "preventive",
+                    "corrective",
+                    "cleaning"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other vending records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Vending Records: submit a vending operator record, the operator register of entries by entry class with the classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (depot office or branch office), the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) it lists, the stated registered count for each kind (placement, machine, route, planogram, fill, meter or service) and the date span by start and end day; each entry in the other vending records that names a register entry, with its id, the register entry code, the record it comes from, the classes it uses and its day. Reports register entries another record names that the register does not carry, classes a later entry uses that the register does not list at its entry, stated counts by kind below the entries naming the entry, register date spans that end before they start, register entries entered twice and entries naming a register entry with no day. Verdict vending_operator_record_divergent, vending_operator_record_partial, vending_operator_record_unverified or vending_operator_record_consistent. POST /api/vending-operator-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_vending-placement-record-check",
+      "title": "Vending Placement Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "placement_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "indoor_public",
+                      "indoor_restricted",
+                      "outdoor_covered",
+                      "outdoor_open"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed placement classes."
+          },
+          "machines": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Machine entries the machine record carries, each with the one placement it is stationed at."
+          },
+          "routes": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "route"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "placements": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Routes the route record carries, each with the placements it runs through."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "placement"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The placement code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry that issues the placement."
+                },
+                "placement_class": {
+                  "enum": [
+                    "indoor_public",
+                    "indoor_restricted",
+                    "outdoor_covered",
+                    "outdoor_open"
+                  ],
+                  "description": "The placement class."
+                },
+                "machine_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of machine entries stated as stationed at the placement."
+                },
+                "route_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of routes stated as running through the placement."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Placement entries by opaque placement code, each issued by one operator entry with one placement class, stated machine and route counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Vending Records: submit a vending placement record, the placement entries by opaque placement code, where each placement entry is issued by exactly one operator entry with one placement class and states the machines stationed at it and the routes that run through it, read against the operator register and the machine and route records; the placement code is a register identity and names no place. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed placement classes (indoor public, indoor restricted, outdoor covered or outdoor open); each machine entry with its id, the machine code and the one placement it is stationed at; each route with its id, the route code and the placement codes it runs through; each placement entry with its id, the placement code, its one operator entry, its placement class, its stated machine and route counts and its date span by start and end, as a day or a day and time in UTC. Reports placement entries under operator entries the register does not carry, placement classes the register does not list there, stated machine or route counts the records do not answer to, date spans that end before they start, placement codes entered twice and placement entries with no start. Verdict vending_placement_record_divergent, vending_placement_record_partial, vending_placement_record_unverified or vending_placement_record_consistent. POST /api/vending-placement-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_vending-machine-record-check",
+      "title": "Vending Machine Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "placements": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "placement"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Placement entries the placement record carries, each with its start."
+          },
+          "planograms": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "planogram"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "planogram": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Planogram entries the planogram record carries, each with its one machine."
+          },
+          "fills": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fill"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "fill": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Fill entries the fill record carries, each with its one machine."
+          },
+          "services": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "service"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "service": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Service spans the service record carries, each with its one machine."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The machine code."
+                },
+                "machine_class": {
+                  "enum": [
+                    "snack",
+                    "beverage",
+                    "combination",
+                    "hot_drink",
+                    "cold_food",
+                    "frozen",
+                    "non_food"
+                  ],
+                  "description": "The machine class."
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one placement the machine is stationed at; left out while the machine is unplaced."
+                },
+                "planogram_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of planogram entries stated for the machine."
+                },
+                "fill_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of fill entries stated for the machine."
+                },
+                "service_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of service spans stated for the machine."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Machine entries by opaque machine code, each with one machine class, stationed at one placement or unplaced, stated planogram, fill and service counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Vending Records: submit a vending machine record, the machine entries by opaque machine code, where each machine entry carries one machine class, stands stationed at exactly one placement or unplaced, starts no earlier than its placement starts and states the planogram, fill and service entries that name it, an unplaced machine taking no fill, read against the placement, planogram, fill and service records. The reading moment; each placement entry the placement record carries, with its id, the placement code and its start, as a day or a day and time in UTC; each planogram entry, fill entry and service span that names a machine, with its id, its own code and its one machine code; each machine entry with its id, the machine code, its machine class (snack, beverage, combination, hot drink, cold food, frozen or non-food), the one placement it is stationed at or none while unplaced, its stated planogram, fill and service counts and its date span by start and end. Reports machines stationed at placements the placement record does not carry, machines starting before their placement, unplaced machines that fill entries name, stated counts the entries naming the machine do not answer to, date spans that end before they start, machine codes entered twice and machine entries with no start. Verdict vending_machine_record_divergent, vending_machine_record_partial, vending_machine_record_unverified or vending_machine_record_consistent. POST /api/vending-machine-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_vending-route-record-check",
+      "title": "Vending Route Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "route_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "fixed",
+                      "variable",
+                      "seasonal"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed route classes."
+          },
+          "placements": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "placement"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Placement entries the placement record carries, each with its one operator entry."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "route"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The route code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry that runs the route."
+                },
+                "placements": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The placement codes in route order, first to last."
+                },
+                "route_class": {
+                  "enum": [
+                    "fixed",
+                    "variable",
+                    "seasonal"
+                  ],
+                  "description": "The route class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Routes by route code, each run by one operator entry through an ordered set of placements, with one route class and the date span."
+          }
+        }
+      },
+      "description": "Agent Vending Records: submit a vending route record, the routes by route code, where each route is run by one operator entry through an ordered set of placements with one route class, every placement carried by the placement record under the route's own operator entry and none named twice, read against the operator register and the placement record. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed route classes (fixed, variable or seasonal); each placement entry with its id, the placement code and its one operator entry; each route with its id, the route code, its one operator entry, its placement codes in route order, its route class and its date span by start and end, as a day or a day and time in UTC. Reports routes under operator entries the register does not carry, route classes the register does not list there, placement codes the placement record does not carry, placements under another operator entry than the route, placements named twice on one route, date spans that end before they start, route codes entered twice and routes with no start. Verdict vending_route_record_divergent, vending_route_record_partial, vending_route_record_unverified or vending_route_record_consistent. POST /api/vending-route-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_vending-planogram-record-check",
+      "title": "Vending Planogram Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "machines": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Machine entries the machine record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "planogram"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "planogram": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The planogram code."
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one machine the planogram belongs to."
+                },
+                "planogram_class": {
+                  "enum": [
+                    "standard",
+                    "seasonal",
+                    "changeover"
+                  ],
+                  "description": "The planogram class."
+                },
+                "selections": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "selection",
+                      "capacity"
+                    ],
+                    "properties": {
+                      "selection": {
+                        "type": "string",
+                        "maxLength": 40,
+                        "pattern": "\\S"
+                      },
+                      "selection_class": {
+                        "enum": [
+                          "packaged_snack",
+                          "bottled_drink",
+                          "canned_drink",
+                          "hot_drink",
+                          "cold_food",
+                          "frozen",
+                          "non_food"
+                        ]
+                      },
+                      "capacity": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000
+                      }
+                    }
+                  },
+                  "description": "The selections of the planogram, each an opaque selection code with its selection class and stated capacity in units."
+                },
+                "total_capacity": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units the planogram states as its total capacity."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Planogram entries by planogram code, each belonging to one machine with one planogram class, selection codes with stated capacities, a stated total capacity and the date span."
+          }
+        }
+      },
+      "description": "Agent Vending Records: submit a vending planogram record, the planogram entries by planogram code, where each planogram entry belongs to one machine with one planogram class, lists selection codes with selection classes and stated capacities in units that sum to its stated total capacity, names each selection once and starts no earlier than its machine starts, and one planogram of a machine ends before the next starts, read against the machine record; a selection code is a register identity and names no item. The reading moment; each machine entry the machine record carries, with its id, the machine code and its start, as a day or a day and time in UTC; each planogram entry with its id, the planogram code, its one machine code, its planogram class (standard, seasonal or changeover), its selections, each with the selection code, its selection class (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food) and its stated capacity, its stated total capacity and its date span by start and end. Reports planograms for machines the machine record does not carry, planograms starting before their machine, selection capacities that do not sum to the stated total, selections named twice, planograms of one machine that overlap, date spans that end before they start, planogram codes entered twice and planogram entries with no start. Verdict vending_planogram_record_divergent, vending_planogram_record_partial, vending_planogram_record_unverified or vending_planogram_record_consistent. POST /api/vending-planogram-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_vending-fill-record-check",
+      "title": "Vending Fill Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "machines": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "placement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Machine entries the machine record carries, each with the one placement it is stationed at, left out while unplaced."
+          },
+          "planograms": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "planogram"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "planogram": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "selections": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "selection",
+                      "capacity"
+                    ],
+                    "properties": {
+                      "selection": {
+                        "type": "string",
+                        "maxLength": 40,
+                        "pattern": "\\S"
+                      },
+                      "capacity": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000
+                      }
+                    }
+                  }
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Planogram entries the planogram record carries, each with its one machine, its selections and capacities and its date span."
+          },
+          "routes": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "route"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "placements": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            "description": "Routes the route record carries, each with the placements it runs through."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fill"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "fill": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The fill code."
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one machine the fill names."
+                },
+                "planogram": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The planogram the fill names as the machine’s current planogram."
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one route the fill was made on."
+                },
+                "fill_class": {
+                  "enum": [
+                    "full",
+                    "top_up",
+                    "changeover"
+                  ],
+                  "description": "The fill class."
+                },
+                "quantities": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "selection",
+                      "quantity"
+                    ],
+                    "properties": {
+                      "selection": {
+                        "type": "string",
+                        "maxLength": 40,
+                        "pattern": "\\S"
+                      },
+                      "quantity": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000
+                      }
+                    }
+                  },
+                  "description": "The units placed in each selection, each an opaque selection code with its quantity in units."
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Fill entries by fill code, each naming one machine, its current planogram and one route, with one fill class, the units placed per selection and the day."
+          }
+        }
+      },
+      "description": "Agent Vending Records: submit a vending fill record, the spine, the fill entries by fill code, where each fill entry names one machine, the machine's current planogram and one route, with one fill class, its day and the units placed in each selection; the machine stands stationed at a placement, the planogram belongs to the machine and is dated over the fill, the route runs through the machine's placement, and every selection filled stands in the planogram, named once, with its units never past its stated capacity, read against the machine, planogram and route records. The reading moment; each machine entry the machine record carries, with its id, the machine code and the one placement it is stationed at or none while unplaced; each planogram entry with its id, the planogram code, its one machine code, its selections with their capacities and its date span; each route with its id, the route code and the placement codes it runs through; each fill entry with its id, the fill code, its machine, planogram and route codes, its fill class (full, top-up or changeover), the units placed per selection code and its day, as a day or a day and time in UTC. Reports machine, planogram or route codes the records do not carry, fills on unplaced machines, planograms that belong to another machine, fills dated outside their planogram's span, routes that do not run through the machine's placement, selections the planogram does not carry, units past a selection's capacity, selections named twice in one fill, fill codes entered twice and fill entries with no day. Verdict vending_fill_record_divergent, vending_fill_record_partial, vending_fill_record_unverified or vending_fill_record_consistent. POST /api/vending-fill-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_vending-meter-record-check",
+      "title": "Vending Meter Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "machines": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Machine entries the machine record carries."
+          },
+          "fills": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fill"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "fill": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Fill entries the fill record carries, each with its one machine and day."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "meter"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "meter": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The meter code."
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one machine the meter reads."
+                },
+                "meter_class": {
+                  "enum": [
+                    "vend_count",
+                    "selection_count"
+                  ],
+                  "description": "The meter class."
+                },
+                "readings": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "at",
+                      "count"
+                    ],
+                    "properties": {
+                      "at": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 25,
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000
+                      }
+                    }
+                  },
+                  "description": "The readings of the meter, each a day or a day and time in UTC with the count read."
+                }
+              }
+            },
+            "description": "Meter entries by meter code, each reading one machine with one meter class and its readings by day and count."
+          }
+        }
+      },
+      "description": "Agent Vending Records: submit a vending meter record, the meter entries by meter code, where each meter entry reads one machine with one meter class and carries its readings by day and whole count, the counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it, read against the machine and fill records; a reading is a whole count and never a sum. The reading moment; each machine entry the machine record carries, with its id and the machine code; each fill entry with its id, the fill code, its one machine code and its day; each meter entry with its id, the meter code, its one machine code, its meter class (vend count or selection count) and its readings, each a day or a day and time in UTC with the count read. Reports meters on machines the machine record does not carry, counts below an earlier reading, fills of the machine before the first reading or after the last, two counts at one moment, meter codes entered twice and meter entries with no reading. Verdict vending_meter_record_divergent, vending_meter_record_partial, vending_meter_record_unverified or vending_meter_record_consistent. POST /api/vending-meter-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_vending-service-record-check",
+      "title": "Vending Service Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "machines": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Machine entries the machine record carries, each with its start."
+          },
+          "fills": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "fill"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "fill": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Fill entries the fill record carries, each with its one machine and day."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "service"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "service": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The service code."
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one machine the service span takes out of service."
+                },
+                "service_class": {
+                  "enum": [
+                    "preventive",
+                    "corrective",
+                    "cleaning"
+                  ],
+                  "description": "The service class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Service spans by service code, each taking one machine out of service for one service class over the date span."
+          }
+        }
+      },
+      "description": "Agent Vending Records: submit a vending service record, the service spans by service code, where each service span takes one machine out of service for one service class, starts no earlier than the machine starts and stands separate from the machine's other service spans, and no fill of the machine is dated inside it, read against the machine and fill records. The reading moment; each machine entry the machine record carries, with its id, the machine code and its start; each fill entry with its id, the fill code, its one machine code and its day, as a day or a day and time in UTC; each service span with its id, the service code, its one machine code, its service class (preventive, corrective or cleaning) and its date span by start and end. Reports service spans on machines the machine record does not carry, spans starting before their machine, fills of the machine dated inside a service span, service spans of one machine that overlap, date spans that end before they start, service codes entered twice and service spans with no start. Verdict vending_service_record_divergent, vending_service_record_partial, vending_service_record_unverified or vending_service_record_consistent. POST /api/vending-service-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
