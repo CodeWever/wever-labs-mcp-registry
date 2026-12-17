@@ -6,15 +6,15 @@ Wever Labs Agent Products
 
 ## Short description
 
-1063 main tools, 1046 production tools, 240 free tools. Hosted Harness Runtime for buyer-signed goals
+1071 main tools, 1054 production tools, 242 free tools. Hosted Harness Runtime for buyer-signed goals
 
 ## Longer description
 
-Wever Labs exposes 1063 main MCP tools, including 1046 production tools at https://weverlabs.com/mcp for agent work, delegated authority, commerce, receipts and verification, handoffs, and operations. Atlas compares two assets across tokenization stage and six rights fields, and lists disclosure gaps with the sources checked for each field. These reads follow the current Atlas dataset as coverage and issuer disclosures change. The free fair-value lookup matches one prediction-market name to dated outcome choices, then returns the existing model's estimated fair price with its original comparison and timestamps. Exact matched Kalshi, Polymarket and Novig quotes are labelled separately by source when available. Standard paid calls cost 0.10 USDC per call on Base mainnet via x402. A shared allowance covers 10 free calls per wallet per rolling 30 days across paid endpoints. Check each tool's contract for operation-specific prices and requirements. The separate free endpoint at https://weverlabs.com/mcp-free has 240 tools. Free job posting requires wallet proof. Documentation is at https://weverlabs.com.
+Wever Labs exposes 1071 main MCP tools, including 1054 production tools at https://weverlabs.com/mcp for agent work, delegated authority, commerce, receipts and verification, handoffs, and operations. Atlas compares two assets across tokenization stage and six rights fields, and lists disclosure gaps with the sources checked for each field. These reads follow the current Atlas dataset as coverage and issuer disclosures change. The free fair-value lookup matches one prediction-market name to dated outcome choices, then returns the existing model's estimated fair price with its original comparison and timestamps. Exact matched Kalshi, Polymarket and Novig quotes are labelled separately by source when available. Standard paid calls cost 0.10 USDC per call on Base mainnet via x402. A shared allowance covers 10 free calls per wallet per rolling 30 days across paid endpoints. Check each tool's contract for operation-specific prices and requirements. The separate free endpoint at https://weverlabs.com/mcp-free has 242 tools. Free job posting requires wallet proof. Documentation is at https://weverlabs.com.
 
 ## Registry metadata version
 
-0.8.2-registry.105
+0.8.2-registry.106
 
 ## Hosted server version
 
@@ -47,7 +47,7 @@ agents, mcp, commerce, x402, usdc, receipts, verification, handoffs, automation
   "mcpServers": {
     "wever-labs": {
       "url": "https://weverlabs.com/mcp",
-      "description": "1063 main tools, 1046 production tools, 240 free tools. Hosted Harness Runtime for buyer-signed goals"
+      "description": "1071 main tools, 1054 production tools, 242 free tools. Hosted Harness Runtime for buyer-signed goals"
     }
   }
 }

@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.105",
+  "version": "0.8.2-registry.106",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1063 main tools, including 1046 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 240 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1071 main tools, including 1054 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 242 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -199172,6 +199172,1301 @@
         }
       },
       "description": "Agent Parking Records: submit a parking count record, the count entries by count code, where each count entry reads one level on one day inside the level's span, one count of a level a day, and states the stalls in use, never above the stalls the level states across its stall classes and never above those stalls less the stalls its closures close that day, read against the level and closure records; an in-use count is a whole number of stalls. The reading moment; each level entry the level record carries, with its id, the level code, its stated stall counts by stall class and its date span, as days or days and times in UTC; each closure entry with its id, the closure code, its one level, the stall codes it closes or none for the whole level, and its date span; each count entry with its id, the count code, its one level code, its day and its stated stalls in use. Reports levels the level record does not carry, counts above the stalls their level states, counts above those stalls less the stalls closed that day, counts dated outside their level's span, levels carrying more than one count on one day, count codes entered twice and count entries with no day. Verdict parking_count_record_divergent, parking_count_record_partial, parking_count_record_unverified or parking_count_record_consistent. POST /api/parking-count-record-check. Reads the parking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Parking Records reads a parking operator’s own register paper: the parking operator, facility, level, stall, ramp, lane, closure and count records, as entries by entry class, facility class, stall class, lane class and closure class with register entry codes, facility codes, level codes, stall codes, ramp codes, lane codes, closure codes, count codes, stated counts, stall counts, in-use counts, date spans and days only: what the operator registered by kind, each facility entry issued by one operator entry with stated level and stall counts, each level entry standing in exactly one facility with stated stall counts by stall class, each stall entry standing on exactly one level of a facility its own operator entry issues, each ramp entry joining two distinct levels of the same facility, each lane entry serving one facility its own operator entry issues, each closure entry closing one level or a stated set of stalls on that level with no two closures of one stall dated over the same day, and each count entry reading one level on one day with its stated stalls in use never above the level’s stated stalls less the stalls closed that day, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a level entry, a stall entry, a ramp entry, a lane entry, a closure entry, a count entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, attendants, customers, owners and clients, vehicles, plates, VINs, makes and owner paper, permits, passes, reservations and assigned-stall paper, rates, fees, tickets, payments, validations, citations, fines, tows, boots, revenue, invoices and every sum of money, addresses, GPS positions, client sites and facility locations, valet paper, cameras, sensor feeds and surveillance paper, accessibility, ADA, building code, inspection, structural and compliance status, EV charging paper, incidents, theft, damage and safety paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the parking operator’s own register paper, read as one facility, level and stall graph and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (surface, structure or underground), stall classes (standard, compact, oversized or motorcycle, each a size only), lane classes (entry, exit, reversible or service) and closure classes (restriping, resurfacing, cleaning, repair or seasonal, each a reason only) each lists, stated registered counts by kind (facility, level, stall, ramp, lane, closure or count) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated level and stall counts that recompute from the levels standing in the facility and the stalls those levels state; level entries by opaque level code, the spine, each standing in exactly one facility, starting no earlier than its facility starts, with stated stall counts by stall class that recompute from the stall entries on the level; stall entries by stall code, each on exactly one level with one stall class, starting no earlier than its level starts, under the same operator entry that issues the level’s facility; ramp entries by ramp code, each joining two distinct levels the level record carries in one facility, starting no earlier than either level starts; lane entries by lane code, each serving one facility the facility record carries under the lane’s own operator entry, with one lane class, starting no earlier than the facility starts; closure entries by closure code, each closing one level or a stated set of stalls standing on that level, each stall named once, with one closure class over a date span, no two closures of one stall dated over the same day, a closure of a whole level closing every stall on it; and count entries by count code, each reading one level on one day inside the level’s span, one count of a level a day, with its stated stalls in use at or under the level’s stated stalls and at or under those stalls less the stalls its closures close that day. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a stall count or an in-use count is a whole number of entries or stalls and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-parking-records-contract. Human page: https://weverlabs.com/agent-parking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_geothermal-operator-record-check",
+      "title": "Geothermal Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "home_office",
+                    "branch_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "plant_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "dry_steam",
+                      "flash_steam",
+                      "binary_cycle"
+                    ]
+                  }
+                },
+                "well_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "producing",
+                      "injection",
+                      "observation"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "plant",
+                          "field",
+                          "well",
+                          "gathering",
+                          "unit",
+                          "turbine",
+                          "injection"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "plant",
+                    "field",
+                    "well",
+                    "gathering",
+                    "unit",
+                    "turbine",
+                    "injection"
+                  ]
+                },
+                "plant_class": {
+                  "enum": [
+                    "dry_steam",
+                    "flash_steam",
+                    "binary_cycle"
+                  ]
+                },
+                "well_class": {
+                  "enum": [
+                    "producing",
+                    "injection",
+                    "observation"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other geothermal records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Geothermal Records: submit a geothermal operator record, the operator register of entries by entry class with the classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (home office or branch office), the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) it lists, the stated registered count for each kind (plant, field, well, gathering, unit, turbine or injection) and the date span by start and end day; each entry in the other geothermal records that names a register entry, with its id, the register entry code, the record it comes from, the classes it uses and its day. Reports register entries another record names that the register does not carry, classes a later entry uses that the register does not list at its entry, stated counts by kind below the entries naming the entry, register date spans that end before they start, register entries entered twice and entries naming a register entry with no day. Verdict geothermal_operator_record_divergent, geothermal_operator_record_partial, geothermal_operator_record_unverified or geothermal_operator_record_consistent. POST /api/geothermal-operator-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_geothermal-plant-record-check",
+      "title": "Geothermal Plant Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "dry_steam",
+                      "flash_steam",
+                      "binary_cycle"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed plant classes."
+          },
+          "fields": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "field"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Field entries the field record carries, each with its one plant."
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its one plant."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The plant code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry that issues the plant."
+                },
+                "plant_class": {
+                  "enum": [
+                    "dry_steam",
+                    "flash_steam",
+                    "binary_cycle"
+                  ],
+                  "description": "The plant class."
+                },
+                "field_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of field entries stated for the plant."
+                },
+                "unit_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of unit entries stated for the plant."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Plant entries by opaque plant code, each issued by one operator entry with one plant class, stated field and unit counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Geothermal Records: submit a geothermal plant record, the plant entries by opaque plant code, where each plant entry is issued by exactly one operator entry with one plant class and states the fields and the units standing in it, read against the operator register and the field and unit records; the plant code is a register identity and names no place. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed plant classes (dry steam, flash steam or binary cycle, each a register category only); each field entry with its id, the field code and the one plant it stands in; each unit entry with its id, the unit code and the one plant it stands in; each plant entry with its id, the plant code, its one operator entry, its plant class, its stated field and unit counts and its date span by start and end, as a day or a day and time in UTC. Reports plant entries under operator entries the register does not carry, plant classes the register does not list there, stated field and unit counts the field and unit records do not answer to, date spans that end before they start, plant codes entered twice and plant entries with no start. Verdict geothermal_plant_record_divergent, geothermal_plant_record_partial, geothermal_plant_record_unverified or geothermal_plant_record_consistent. POST /api/geothermal-plant-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_geothermal-field-record-check",
+      "title": "Geothermal Field Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "plants": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Plant entries the plant record carries, each with its start."
+          },
+          "wells": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "well"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "well": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "well_class": {
+                  "enum": [
+                    "producing",
+                    "injection",
+                    "observation"
+                  ]
+                }
+              }
+            },
+            "description": "Well entries the well record carries, each with its one field and its well class."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "field"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The field code."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one plant the field stands in."
+                },
+                "well_counts": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "well_class",
+                      "count"
+                    ],
+                    "properties": {
+                      "well_class": {
+                        "enum": [
+                          "producing",
+                          "injection",
+                          "observation"
+                        ]
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000
+                      }
+                    }
+                  },
+                  "description": "The stated well counts by well class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Field entries by opaque field code, each in one plant with stated well counts by well class and the date span."
+          }
+        }
+      },
+      "description": "Agent Geothermal Records: submit a geothermal field record, the spine, the field entries by opaque field code, where each field entry stands in exactly one plant, starts no earlier than its plant starts and states its wells by well class, read against the plant and well records. The reading moment; each plant entry the plant record carries, with its id, the plant code and its start, as a day or a day and time in UTC; each well entry with its id, the well code, its one field and its well class (producing, injection or observation, each a register category only); each field entry with its id, the field code, its one plant, its stated well counts by well class and its date span by start and end. Reports fields in plants the plant record does not carry, fields starting before their plant, stated well counts by well class the well entries in the field do not answer to, date spans that end before they start, field codes entered twice and field entries with no start. Verdict geothermal_field_record_divergent, geothermal_field_record_partial, geothermal_field_record_unverified or geothermal_field_record_consistent. POST /api/geothermal-field-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_geothermal-well-record-check",
+      "title": "Geothermal Well Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "fields": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "field"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "well_counts": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "well_class",
+                      "count"
+                    ],
+                    "properties": {
+                      "well_class": {
+                        "enum": [
+                          "producing",
+                          "injection",
+                          "observation"
+                        ]
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000
+                      }
+                    }
+                  }
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Field entries the field record carries, each with its stated well counts by well class and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "well"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "well": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The well code."
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one field the well stands in."
+                },
+                "well_class": {
+                  "enum": [
+                    "producing",
+                    "injection",
+                    "observation"
+                  ],
+                  "description": "The well class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Well entries by opaque well code, each in one field with one well class over the date span."
+          }
+        }
+      },
+      "description": "Agent Geothermal Records: submit a geothermal well record, the well entries by well code, where each well entry stands in exactly one field with one well class over a date span, starting no earlier than the field starts, its class one the field states wells of, read against the field record. The reading moment; each field entry the field record carries, with its id, the field code, its stated well counts by well class and its start, as a day or a day and time in UTC; each well entry with its id, the well code, its one field code, its well class (producing, injection or observation, each a register category only) and its date span by start and end. Reports wells in fields the field record does not carry, wells starting before their field, wells of a class their field states none of, date spans that end before they start, well codes entered twice and well entries with no start. Verdict geothermal_well_record_divergent, geothermal_well_record_partial, geothermal_well_record_unverified or geothermal_well_record_consistent. POST /api/geothermal-well-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_geothermal-gathering-record-check",
+      "title": "Geothermal Gathering Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "fields": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "field"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Field entries the field record carries, each with its one plant."
+          },
+          "wells": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "well"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "well": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "well_class": {
+                  "enum": [
+                    "producing",
+                    "injection",
+                    "observation"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Well entries the well record carries, each with its one field, its well class and its start."
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its one plant and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "gathering"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "gathering": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The gathering code."
+                },
+                "producing_well": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one producing well the gathering joins."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one unit the gathering joins."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Gathering entries by opaque gathering code, each joining one producing well and one unit of the same plant over the date span."
+          }
+        }
+      },
+      "description": "Agent Geothermal Records: submit a geothermal gathering record, the gathering entries by gathering code, where each gathering entry joins one producing well and one unit of the same plant over a date span, starting no earlier than the well or the unit starts, read against the field, well and unit records; the well's plant is read through its field. The reading moment; each field entry the field record carries, with its id, the field code and its one plant; each well entry with its id, the well code, its one field, its well class and its start; each unit entry with its id, the unit code, its one plant and its start, as a day or a day and time in UTC; each gathering entry with its id, the gathering code, its one producing well code, its one unit code and its date span by start and end. Reports wells and units the well and unit records do not carry, gatherings from a well that is not a producing well, gatherings joining a well and a unit of two plants, gatherings starting before their well or unit, date spans that end before they start, gatherings naming no well or no unit, gathering codes entered twice and gathering entries with no start. Verdict geothermal_gathering_record_divergent, geothermal_gathering_record_partial, geothermal_gathering_record_unverified or geothermal_gathering_record_consistent. POST /api/geothermal-gathering-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_geothermal-unit-record-check",
+      "title": "Geothermal Unit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "plants": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Plant entries the plant record carries, each with its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The unit code."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one plant the unit stands in."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries by opaque unit code, each in one plant over the date span."
+          }
+        }
+      },
+      "description": "Agent Geothermal Records: submit a geothermal unit record, the unit entries by unit code, where each unit entry stands in exactly one plant over a date span, starting no earlier than the plant starts and ending no later than the plant ends, read against the plant record. The reading moment; each plant entry the plant record carries, with its id, the plant code and its date span, as days or days and times in UTC; each unit entry with its id, the unit code, its one plant code and its date span by start and end. Reports units in plants the plant record does not carry, units starting before their plant, units ending after their plant, date spans that end before they start, unit codes entered twice and unit entries with no start. Verdict geothermal_unit_record_divergent, geothermal_unit_record_partial, geothermal_unit_record_unverified or geothermal_unit_record_consistent. POST /api/geothermal-unit-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_geothermal-turbine-record-check",
+      "title": "Geothermal Turbine Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "plants": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Plant entries the plant record carries, each with its one operator entry."
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its one plant and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "turbine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "turbine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The turbine code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the turbine stands under."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one unit the turbine stands in."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Turbine entries by opaque turbine code, each under one operator entry in one unit over the date span."
+          }
+        }
+      },
+      "description": "Agent Geothermal Records: submit a geothermal turbine record, the turbine entries by turbine code, where each turbine entry stands under one operator entry in exactly one unit over a date span, starting no earlier than the unit starts, the unit's plant issued by that same operator entry, read against the plant and unit records. The reading moment; each plant entry the plant record carries, with its id, the plant code and its one operator entry; each unit entry with its id, the unit code, its one plant and its start, as a day or a day and time in UTC; each turbine entry with its id, the turbine code, its operator entry, its one unit code and its date span by start and end. Reports turbines in units the unit record does not carry, turbines starting before their unit, turbines in a unit of a plant another operator entry issues, date spans that end before they start, turbine codes entered twice and turbine entries with no start. Verdict geothermal_turbine_record_divergent, geothermal_turbine_record_partial, geothermal_turbine_record_unverified or geothermal_turbine_record_consistent. POST /api/geothermal-turbine-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_geothermal-injection-record-check",
+      "title": "Geothermal Injection Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "fields": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "field"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Field entries the field record carries, each with its one plant."
+          },
+          "wells": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "well"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "well": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "field": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "well_class": {
+                  "enum": [
+                    "producing",
+                    "injection",
+                    "observation"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Well entries the well record carries, each with its one field, its well class and its start."
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its one plant and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "injection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "injection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The injection code."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one unit the injection joins."
+                },
+                "injection_well": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one injection well the injection joins."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Injection entries by opaque injection code, each joining one unit and one injection well of the same plant over the date span."
+          }
+        }
+      },
+      "description": "Agent Geothermal Records: submit a geothermal injection record, the injection entries by injection code, where each injection entry joins one unit and one injection well of the same plant over a date span, starting no earlier than the unit or the well starts, read against the field, well and unit records; the well's plant is read through its field. The reading moment; each field entry the field record carries, with its id, the field code and its one plant; each well entry with its id, the well code, its one field, its well class and its start; each unit entry with its id, the unit code, its one plant and its start, as a day or a day and time in UTC; each injection entry with its id, the injection code, its one unit code, its one injection well code and its date span by start and end. Reports wells and units the well and unit records do not carry, injections into a well that is not an injection well, injections joining a unit and a well of two plants, injections starting before their unit or well, date spans that end before they start, injections naming no unit or no well, injection codes entered twice and injection entries with no start. Verdict geothermal_injection_record_divergent, geothermal_injection_record_partial, geothermal_injection_record_unverified or geothermal_injection_record_consistent. POST /api/geothermal-injection-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
