@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.103",
+  "version": "0.8.2-registry.104",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1047 main tools, including 1030 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 236 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1055 main tools, including 1038 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 238 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -196510,6 +196510,1372 @@
         }
       },
       "description": "Agent Vending Records: submit a vending service record, the service spans by service code, where each service span takes one machine out of service for one service class, starts no earlier than the machine starts and stands separate from the machine's other service spans, and no fill of the machine is dated inside it, read against the machine and fill records. The reading moment; each machine entry the machine record carries, with its id, the machine code and its start; each fill entry with its id, the fill code, its one machine code and its day, as a day or a day and time in UTC; each service span with its id, the service code, its one machine code, its service class (preventive, corrective or cleaning) and its date span by start and end. Reports service spans on machines the machine record does not carry, spans starting before their machine, fills of the machine dated inside a service span, service spans of one machine that overlap, date spans that end before they start, service codes entered twice and service spans with no start. Verdict vending_service_record_divergent, vending_service_record_partial, vending_service_record_unverified or vending_service_record_consistent. POST /api/vending-service-record-check. Reads the vending records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Vending Records reads a vending operator’s own register paper: the vending operator, placement, machine, route, planogram, fill, meter and service records, as entries by entry class, placement class, machine class, route class, planogram class, selection class, fill class, meter class and service class with register entry codes, placement codes, machine codes, route codes, planogram codes, selection codes, fill codes, meter codes, service codes, stated counts, capacities, quantities, readings, date spans and days only: what the operator registered by kind, each placement entry issued by one operator entry, each machine entry stationed at exactly one placement or unplaced, each route run by one operator entry through an ordered set of unique placements, each planogram entry belonging to one machine with selection codes whose stated capacities sum to its stated total, each fill entry naming one machine, its current planogram and one route that runs through the machine’s placement with the units per selection never past capacity, each meter entry’s readings for one machine never decreasing and bracketing its fills, and each service span taking one machine out of service with no fill inside it, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a placement entry, a machine entry, a route, a planogram entry, a selection, a fill entry, a meter entry, a reading, a service span, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, drivers, route staff, technicians, customers and consumers, cash, coins, bills, cash boxes, collections, cashless and card payments, wallets, transactions, amounts, prices and vend prices, commissions, revenue, sales figures, refunds, floats, change funds, shrinkage and every sum of money, addresses, GPS positions, clients, hosts and site identities, brands, product names, SKUs and suppliers, nutrition, allergen, expiry, lot, temperature and food-safety paper, keys, locks, access codes, theft, vandalism and security paper, vehicles, trucks and driving, permits, licenses, health inspections and compliance status, machine brands, models and serials, telemetry feeds, conditions and values, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the vending operator’s own register paper, read as one placement, route and machine graph and not as one entry after another down a single line. The operator register’s entries by entry class (depot office or branch office) with the placement classes (indoor public, indoor restricted, outdoor covered or outdoor open), machine classes (snack, beverage, combination, hot drink, cold food, frozen or non-food), route classes (fixed, variable or seasonal), planogram classes (standard, seasonal or changeover), selection classes (packaged snack, bottled drink, canned drink, hot drink, cold food, frozen or non-food), fill classes (full, top-up or changeover), meter classes (vend count or selection count) and service classes (preventive, corrective or cleaning) each lists, stated registered counts by kind (placement, machine, route, planogram, fill, meter or service) and a date span; placement entries by opaque placement code, each issued by exactly one operator entry with one placement class, a date span and stated machine and route counts that recompute from the machines stationed at the placement and the routes running through it; machine entries by opaque machine code, each with one machine class, stationed at exactly one placement or unplaced, starting no earlier than its placement starts, with stated planogram, fill and service counts that recompute from the entries naming the machine, an unplaced machine taking no fill; routes by route code, each run by one operator entry through an ordered set of placements, every placement carried by the placement record under the route’s own operator entry and none named twice, with one route class and a date span; planogram entries by planogram code, each belonging to one machine with one planogram class and selection codes with selection classes and stated capacities summing to the stated total, no selection named twice, starting no earlier than its machine starts, one planogram of a machine ending before the next starts; fill entries by fill code, each naming one machine, the machine’s current planogram dated over the fill and one route that runs through the machine’s placement, with one fill class and the units placed per selection, every selection in the planogram, named once and never past its capacity; meter entries by meter code, each reading one machine with one meter class, its counts never decreasing over time, one count at each moment, and every fill of the machine bracketed by a reading at or before it and one at or after it; and service spans by service code, each taking one machine out of service for one service class, starting no earlier than the machine starts, separate from the machine’s other service spans, with no fill of the machine dated inside it. The checks state where the records agree and where they disagree by code and kind of disagreement only. Every class is a register category and every span a span of register days; a count, a capacity, a quantity or a reading is a whole number of entries or units and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-vending-records-contract. Human page: https://weverlabs.com/agent-vending-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_apiary-operator-record-check",
+      "title": "Apiary Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "home_yard_office",
+                    "branch_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "yard_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "permanent",
+                      "seasonal",
+                      "holding"
+                    ]
+                  }
+                },
+                "hive_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "langstroth",
+                      "top_bar",
+                      "warre",
+                      "nucleus"
+                    ]
+                  }
+                },
+                "colony_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "established",
+                      "nucleus",
+                      "package",
+                      "split"
+                    ]
+                  }
+                },
+                "queen_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "raised",
+                      "introduced",
+                      "supersedure"
+                    ]
+                  }
+                },
+                "super_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "shallow",
+                      "medium",
+                      "deep"
+                    ]
+                  }
+                },
+                "extraction_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "radial",
+                      "tangential",
+                      "crush_and_strain"
+                    ]
+                  }
+                },
+                "container_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "bucket",
+                      "drum",
+                      "tote"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "yard",
+                          "hive",
+                          "colony",
+                          "queen",
+                          "super",
+                          "extraction",
+                          "lot"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "yard",
+                    "hive",
+                    "colony",
+                    "queen",
+                    "super",
+                    "extraction",
+                    "lot"
+                  ]
+                },
+                "yard_class": {
+                  "enum": [
+                    "permanent",
+                    "seasonal",
+                    "holding"
+                  ]
+                },
+                "hive_class": {
+                  "enum": [
+                    "langstroth",
+                    "top_bar",
+                    "warre",
+                    "nucleus"
+                  ]
+                },
+                "colony_class": {
+                  "enum": [
+                    "established",
+                    "nucleus",
+                    "package",
+                    "split"
+                  ]
+                },
+                "queen_class": {
+                  "enum": [
+                    "raised",
+                    "introduced",
+                    "supersedure"
+                  ]
+                },
+                "super_class": {
+                  "enum": [
+                    "shallow",
+                    "medium",
+                    "deep"
+                  ]
+                },
+                "extraction_class": {
+                  "enum": [
+                    "radial",
+                    "tangential",
+                    "crush_and_strain"
+                  ]
+                },
+                "container_class": {
+                  "enum": [
+                    "bucket",
+                    "drum",
+                    "tote"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other apiary records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Apiary Records: submit an apiary operator record, the operator register of entries by entry class with the classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (home yard office or branch office), the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) it lists, the stated registered count for each kind (yard, hive, colony, queen, super, extraction or honey lot) and the date span by start and end day; each entry in the other apiary records that names a register entry, with its id, the register entry code, the record it comes from, the classes it uses and its day. Reports register entries another record names that the register does not carry, classes a later entry uses that the register does not list at its entry, stated counts by kind below the entries naming the entry, register date spans that end before they start, register entries entered twice and entries naming a register entry with no day. Verdict apiary_operator_record_divergent, apiary_operator_record_partial, apiary_operator_record_unverified or apiary_operator_record_consistent. POST /api/apiary-operator-record-check. Reads the apiary records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Apiary Records reads an apiary operator’s own register paper: the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, as entries by entry class, yard class, hive class, colony class, queen class, super class, extraction class and container class with register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, stated counts, frame counts, container counts, date spans and days only: what the operator registered by kind, each yard entry issued by one operator entry, each hive entry standing in exactly one yard or stored, each colony entry occupying one hive that stands in a yard with no two colonies in one hive at once, each queen entry dated inside its one colony with one queen of a colony at a time, each super entry on one hive that stands in a yard with a stated frame count, each extraction entry naming supers whose spans have closed under its own operator entry with the frames extracted never past each super’s stated frame count, and each honey lot naming extractions only under its own operator entry with its stated containers never past the containers its extractions state, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a yard entry, a hive entry, a colony entry, a queen entry, a super entry, an extraction entry, a honey lot entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, beekeepers, owners, landowners, clients and inspectors, prices, sales, buyers, fees, payments, pollination contracts, rents, invoices and every sum of money, addresses, GPS positions, yard locations and landowner identities, disease, mite, pest, treatment, chemical, antibiotic and feeding paper and every health determination, colony strength, population estimates, weights and yields, honey quality, moisture, adulteration, floral sources, labels, expiry and food-safety paper, stings, allergies and safety paper, permits, registrations, inspections and compliance status, breeds and genetics, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the apiary operator’s own register paper, read as one yard, hive and colony graph and not as one entry after another down a single line. The operator register’s entries by entry class (home yard office or branch office) with the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) each lists, stated registered counts by kind (yard, hive, colony, queen, super, extraction or honey lot) and a date span; yard entries by opaque yard code, each issued by exactly one operator entry with one yard class, a date span and a stated hive count that recomputes from the hives standing in the yard; hive entries by opaque hive code, each with one hive class, standing in exactly one yard or stored, starting no earlier than its yard starts, with stated colony and super counts that recompute from the entries naming the hive, a stored hive holding no colony and carrying no super; colony entries by colony code, the spine, each occupying one hive that the hive record carries in a yard, never a stored hive, with one colony class, starting no earlier than its hive starts, no two colonies of one hive dated over the same day; queen entries by queen code, each in one colony with one queen class, its span inside the colony’s span, one queen of a colony at a time; super entries by super code, each on one hive that stands in a yard, never a stored hive, with one super class, a stated frame count and a date span starting no earlier than the hive starts; extraction entries by extraction code, each under one operator entry with one extraction class and a day, naming supers whose spans closed on or before that day, every super standing under the extraction’s own operator entry through its hive and yard, named once, with the frames extracted never past the super’s stated frame count, and stated container counts by container class; and honey lot entries by lot code, each under one operator entry, naming extractions only, every one carried by the extraction record under the lot’s own operator entry, named once and dated no later than the lot starts, with stated container counts by container class never past the containers its extractions state of that class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a frame count or a container count is a whole number of entries, frames or containers and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-apiary-records-contract. Human page: https://weverlabs.com/agent-apiary-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_apiary-yard-record-check",
+      "title": "Apiary Yard Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "yard_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "permanent",
+                      "seasonal",
+                      "holding"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed yard classes."
+          },
+          "hives": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "hive"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "yard": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Hive entries the hive record carries, each with the one yard it stands in, left out while stored."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "yard"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "yard": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The yard code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry that issues the yard."
+                },
+                "yard_class": {
+                  "enum": [
+                    "permanent",
+                    "seasonal",
+                    "holding"
+                  ],
+                  "description": "The yard class."
+                },
+                "hive_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of hive entries stated as standing in the yard."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Yard entries by opaque yard code, each issued by one operator entry with one yard class, a stated hive count and the date span."
+          }
+        }
+      },
+      "description": "Agent Apiary Records: submit an apiary yard record, the yard entries by opaque yard code, where each yard entry is issued by exactly one operator entry with one yard class and states the hives standing in it, read against the operator register and the hive record; the yard code is a register identity and names no place. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed yard classes (permanent, seasonal or holding); each hive entry with its id, the hive code and the one yard it stands in, or none while stored; each yard entry with its id, the yard code, its one operator entry, its yard class, its stated hive count and its date span by start and end, as a day or a day and time in UTC. Reports yard entries under operator entries the register does not carry, yard classes the register does not list there, stated hive counts the hive record does not answer to, date spans that end before they start, yard codes entered twice and yard entries with no start. Verdict apiary_yard_record_divergent, apiary_yard_record_partial, apiary_yard_record_unverified or apiary_yard_record_consistent. POST /api/apiary-yard-record-check. Reads the apiary records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Apiary Records reads an apiary operator’s own register paper: the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, as entries by entry class, yard class, hive class, colony class, queen class, super class, extraction class and container class with register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, stated counts, frame counts, container counts, date spans and days only: what the operator registered by kind, each yard entry issued by one operator entry, each hive entry standing in exactly one yard or stored, each colony entry occupying one hive that stands in a yard with no two colonies in one hive at once, each queen entry dated inside its one colony with one queen of a colony at a time, each super entry on one hive that stands in a yard with a stated frame count, each extraction entry naming supers whose spans have closed under its own operator entry with the frames extracted never past each super’s stated frame count, and each honey lot naming extractions only under its own operator entry with its stated containers never past the containers its extractions state, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a yard entry, a hive entry, a colony entry, a queen entry, a super entry, an extraction entry, a honey lot entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, beekeepers, owners, landowners, clients and inspectors, prices, sales, buyers, fees, payments, pollination contracts, rents, invoices and every sum of money, addresses, GPS positions, yard locations and landowner identities, disease, mite, pest, treatment, chemical, antibiotic and feeding paper and every health determination, colony strength, population estimates, weights and yields, honey quality, moisture, adulteration, floral sources, labels, expiry and food-safety paper, stings, allergies and safety paper, permits, registrations, inspections and compliance status, breeds and genetics, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the apiary operator’s own register paper, read as one yard, hive and colony graph and not as one entry after another down a single line. The operator register’s entries by entry class (home yard office or branch office) with the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) each lists, stated registered counts by kind (yard, hive, colony, queen, super, extraction or honey lot) and a date span; yard entries by opaque yard code, each issued by exactly one operator entry with one yard class, a date span and a stated hive count that recomputes from the hives standing in the yard; hive entries by opaque hive code, each with one hive class, standing in exactly one yard or stored, starting no earlier than its yard starts, with stated colony and super counts that recompute from the entries naming the hive, a stored hive holding no colony and carrying no super; colony entries by colony code, the spine, each occupying one hive that the hive record carries in a yard, never a stored hive, with one colony class, starting no earlier than its hive starts, no two colonies of one hive dated over the same day; queen entries by queen code, each in one colony with one queen class, its span inside the colony’s span, one queen of a colony at a time; super entries by super code, each on one hive that stands in a yard, never a stored hive, with one super class, a stated frame count and a date span starting no earlier than the hive starts; extraction entries by extraction code, each under one operator entry with one extraction class and a day, naming supers whose spans closed on or before that day, every super standing under the extraction’s own operator entry through its hive and yard, named once, with the frames extracted never past the super’s stated frame count, and stated container counts by container class; and honey lot entries by lot code, each under one operator entry, naming extractions only, every one carried by the extraction record under the lot’s own operator entry, named once and dated no later than the lot starts, with stated container counts by container class never past the containers its extractions state of that class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a frame count or a container count is a whole number of entries, frames or containers and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-apiary-records-contract. Human page: https://weverlabs.com/agent-apiary-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_apiary-hive-record-check",
+      "title": "Apiary Hive Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "yards": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "yard"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "yard": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Yard entries the yard record carries, each with its start."
+          },
+          "colonies": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "colony"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "colony": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Colony entries the colony record carries, each with its one hive."
+          },
+          "supers": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "super"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "super": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Super entries the super record carries, each with its one hive."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "hive"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The hive code."
+                },
+                "hive_class": {
+                  "enum": [
+                    "langstroth",
+                    "top_bar",
+                    "warre",
+                    "nucleus"
+                  ],
+                  "description": "The hive class."
+                },
+                "yard": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one yard the hive stands in; left out while the hive is stored."
+                },
+                "colony_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of colony entries stated for the hive."
+                },
+                "super_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of super entries stated for the hive."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Hive entries by opaque hive code, each with one hive class, standing in one yard or stored, stated colony and super counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Apiary Records: submit an apiary hive record, the hive entries by opaque hive code, where each hive entry carries one hive class, stands in exactly one yard or stored, starts no earlier than its yard starts and states the colony and super entries that name it, a stored hive holding no colony and carrying no super, read against the yard, colony and super records. The reading moment; each yard entry the yard record carries, with its id, the yard code and its start, as a day or a day and time in UTC; each colony and super entry that names a hive, with its id, its own code and its one hive code; each hive entry with its id, the hive code, its hive class (Langstroth, top bar, Warré or nucleus), the one yard it stands in or none while stored, its stated colony and super counts and its date span by start and end. Reports hives in yards the yard record does not carry, hives starting before their yard, stored hives that colony or super entries name, stated counts the entries naming the hive do not answer to, date spans that end before they start, hive codes entered twice and hive entries with no start. Verdict apiary_hive_record_divergent, apiary_hive_record_partial, apiary_hive_record_unverified or apiary_hive_record_consistent. POST /api/apiary-hive-record-check. Reads the apiary records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Apiary Records reads an apiary operator’s own register paper: the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, as entries by entry class, yard class, hive class, colony class, queen class, super class, extraction class and container class with register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, stated counts, frame counts, container counts, date spans and days only: what the operator registered by kind, each yard entry issued by one operator entry, each hive entry standing in exactly one yard or stored, each colony entry occupying one hive that stands in a yard with no two colonies in one hive at once, each queen entry dated inside its one colony with one queen of a colony at a time, each super entry on one hive that stands in a yard with a stated frame count, each extraction entry naming supers whose spans have closed under its own operator entry with the frames extracted never past each super’s stated frame count, and each honey lot naming extractions only under its own operator entry with its stated containers never past the containers its extractions state, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a yard entry, a hive entry, a colony entry, a queen entry, a super entry, an extraction entry, a honey lot entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, beekeepers, owners, landowners, clients and inspectors, prices, sales, buyers, fees, payments, pollination contracts, rents, invoices and every sum of money, addresses, GPS positions, yard locations and landowner identities, disease, mite, pest, treatment, chemical, antibiotic and feeding paper and every health determination, colony strength, population estimates, weights and yields, honey quality, moisture, adulteration, floral sources, labels, expiry and food-safety paper, stings, allergies and safety paper, permits, registrations, inspections and compliance status, breeds and genetics, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the apiary operator’s own register paper, read as one yard, hive and colony graph and not as one entry after another down a single line. The operator register’s entries by entry class (home yard office or branch office) with the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) each lists, stated registered counts by kind (yard, hive, colony, queen, super, extraction or honey lot) and a date span; yard entries by opaque yard code, each issued by exactly one operator entry with one yard class, a date span and a stated hive count that recomputes from the hives standing in the yard; hive entries by opaque hive code, each with one hive class, standing in exactly one yard or stored, starting no earlier than its yard starts, with stated colony and super counts that recompute from the entries naming the hive, a stored hive holding no colony and carrying no super; colony entries by colony code, the spine, each occupying one hive that the hive record carries in a yard, never a stored hive, with one colony class, starting no earlier than its hive starts, no two colonies of one hive dated over the same day; queen entries by queen code, each in one colony with one queen class, its span inside the colony’s span, one queen of a colony at a time; super entries by super code, each on one hive that stands in a yard, never a stored hive, with one super class, a stated frame count and a date span starting no earlier than the hive starts; extraction entries by extraction code, each under one operator entry with one extraction class and a day, naming supers whose spans closed on or before that day, every super standing under the extraction’s own operator entry through its hive and yard, named once, with the frames extracted never past the super’s stated frame count, and stated container counts by container class; and honey lot entries by lot code, each under one operator entry, naming extractions only, every one carried by the extraction record under the lot’s own operator entry, named once and dated no later than the lot starts, with stated container counts by container class never past the containers its extractions state of that class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a frame count or a container count is a whole number of entries, frames or containers and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-apiary-records-contract. Human page: https://weverlabs.com/agent-apiary-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_apiary-colony-record-check",
+      "title": "Apiary Colony Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "hives": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "hive"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "yard": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Hive entries the hive record carries, each with the one yard it stands in, left out while stored, and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "colony"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "colony": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The colony code."
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one hive the colony occupies."
+                },
+                "colony_class": {
+                  "enum": [
+                    "established",
+                    "nucleus",
+                    "package",
+                    "split"
+                  ],
+                  "description": "The colony class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Colony entries by opaque colony code, each occupying one hive with one colony class over the date span."
+          }
+        }
+      },
+      "description": "Agent Apiary Records: submit an apiary colony record, the spine, the colony entries by colony code, where each colony entry occupies one hive with one colony class over a date span; the hive stands in a yard and is never stored, the colony starts no earlier than the hive starts, and no two colonies of one hive are dated over the same day, read against the hive record. The reading moment; each hive entry the hive record carries, with its id, the hive code, the one yard it stands in or none while stored, and its start, as a day or a day and time in UTC; each colony entry with its id, the colony code, its one hive code, its colony class (established, nucleus, package or split) and its date span by start and end. Reports colonies in hives the hive record does not carry, colonies in stored hives, colonies starting before their hive, colonies of one hive that overlap, date spans that end before they start, colony codes entered twice and colony entries with no start. Verdict apiary_colony_record_divergent, apiary_colony_record_partial, apiary_colony_record_unverified or apiary_colony_record_consistent. POST /api/apiary-colony-record-check. Reads the apiary records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Apiary Records reads an apiary operator’s own register paper: the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, as entries by entry class, yard class, hive class, colony class, queen class, super class, extraction class and container class with register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, stated counts, frame counts, container counts, date spans and days only: what the operator registered by kind, each yard entry issued by one operator entry, each hive entry standing in exactly one yard or stored, each colony entry occupying one hive that stands in a yard with no two colonies in one hive at once, each queen entry dated inside its one colony with one queen of a colony at a time, each super entry on one hive that stands in a yard with a stated frame count, each extraction entry naming supers whose spans have closed under its own operator entry with the frames extracted never past each super’s stated frame count, and each honey lot naming extractions only under its own operator entry with its stated containers never past the containers its extractions state, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a yard entry, a hive entry, a colony entry, a queen entry, a super entry, an extraction entry, a honey lot entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, beekeepers, owners, landowners, clients and inspectors, prices, sales, buyers, fees, payments, pollination contracts, rents, invoices and every sum of money, addresses, GPS positions, yard locations and landowner identities, disease, mite, pest, treatment, chemical, antibiotic and feeding paper and every health determination, colony strength, population estimates, weights and yields, honey quality, moisture, adulteration, floral sources, labels, expiry and food-safety paper, stings, allergies and safety paper, permits, registrations, inspections and compliance status, breeds and genetics, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the apiary operator’s own register paper, read as one yard, hive and colony graph and not as one entry after another down a single line. The operator register’s entries by entry class (home yard office or branch office) with the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) each lists, stated registered counts by kind (yard, hive, colony, queen, super, extraction or honey lot) and a date span; yard entries by opaque yard code, each issued by exactly one operator entry with one yard class, a date span and a stated hive count that recomputes from the hives standing in the yard; hive entries by opaque hive code, each with one hive class, standing in exactly one yard or stored, starting no earlier than its yard starts, with stated colony and super counts that recompute from the entries naming the hive, a stored hive holding no colony and carrying no super; colony entries by colony code, the spine, each occupying one hive that the hive record carries in a yard, never a stored hive, with one colony class, starting no earlier than its hive starts, no two colonies of one hive dated over the same day; queen entries by queen code, each in one colony with one queen class, its span inside the colony’s span, one queen of a colony at a time; super entries by super code, each on one hive that stands in a yard, never a stored hive, with one super class, a stated frame count and a date span starting no earlier than the hive starts; extraction entries by extraction code, each under one operator entry with one extraction class and a day, naming supers whose spans closed on or before that day, every super standing under the extraction’s own operator entry through its hive and yard, named once, with the frames extracted never past the super’s stated frame count, and stated container counts by container class; and honey lot entries by lot code, each under one operator entry, naming extractions only, every one carried by the extraction record under the lot’s own operator entry, named once and dated no later than the lot starts, with stated container counts by container class never past the containers its extractions state of that class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a frame count or a container count is a whole number of entries, frames or containers and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-apiary-records-contract. Human page: https://weverlabs.com/agent-apiary-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_apiary-queen-record-check",
+      "title": "Apiary Queen Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "colonies": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "colony"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "colony": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Colony entries the colony record carries, each with its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "queen"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "queen": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The queen code."
+                },
+                "colony": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one colony the queen belongs to."
+                },
+                "queen_class": {
+                  "enum": [
+                    "raised",
+                    "introduced",
+                    "supersedure"
+                  ],
+                  "description": "The queen class."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Queen entries by opaque queen code, each in one colony with one queen class over the date span."
+          }
+        }
+      },
+      "description": "Agent Apiary Records: submit an apiary queen record, the queen entries by queen code, where each queen entry belongs to one colony with one queen class over a date span inside the colony's span, one queen of a colony at a time, read against the colony record. The reading moment; each colony entry the colony record carries, with its id, the colony code and its date span, as days or days and times in UTC; each queen entry with its id, the queen code, its one colony code, its queen class (raised, introduced or supersedure) and its date span by start and end. Reports queens in colonies the colony record does not carry, queens dated outside their colony's span, queens of one colony that overlap, date spans that end before they start, queen codes entered twice and queen entries with no start. Verdict apiary_queen_record_divergent, apiary_queen_record_partial, apiary_queen_record_unverified or apiary_queen_record_consistent. POST /api/apiary-queen-record-check. Reads the apiary records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Apiary Records reads an apiary operator’s own register paper: the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, as entries by entry class, yard class, hive class, colony class, queen class, super class, extraction class and container class with register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, stated counts, frame counts, container counts, date spans and days only: what the operator registered by kind, each yard entry issued by one operator entry, each hive entry standing in exactly one yard or stored, each colony entry occupying one hive that stands in a yard with no two colonies in one hive at once, each queen entry dated inside its one colony with one queen of a colony at a time, each super entry on one hive that stands in a yard with a stated frame count, each extraction entry naming supers whose spans have closed under its own operator entry with the frames extracted never past each super’s stated frame count, and each honey lot naming extractions only under its own operator entry with its stated containers never past the containers its extractions state, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a yard entry, a hive entry, a colony entry, a queen entry, a super entry, an extraction entry, a honey lot entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, beekeepers, owners, landowners, clients and inspectors, prices, sales, buyers, fees, payments, pollination contracts, rents, invoices and every sum of money, addresses, GPS positions, yard locations and landowner identities, disease, mite, pest, treatment, chemical, antibiotic and feeding paper and every health determination, colony strength, population estimates, weights and yields, honey quality, moisture, adulteration, floral sources, labels, expiry and food-safety paper, stings, allergies and safety paper, permits, registrations, inspections and compliance status, breeds and genetics, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the apiary operator’s own register paper, read as one yard, hive and colony graph and not as one entry after another down a single line. The operator register’s entries by entry class (home yard office or branch office) with the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) each lists, stated registered counts by kind (yard, hive, colony, queen, super, extraction or honey lot) and a date span; yard entries by opaque yard code, each issued by exactly one operator entry with one yard class, a date span and a stated hive count that recomputes from the hives standing in the yard; hive entries by opaque hive code, each with one hive class, standing in exactly one yard or stored, starting no earlier than its yard starts, with stated colony and super counts that recompute from the entries naming the hive, a stored hive holding no colony and carrying no super; colony entries by colony code, the spine, each occupying one hive that the hive record carries in a yard, never a stored hive, with one colony class, starting no earlier than its hive starts, no two colonies of one hive dated over the same day; queen entries by queen code, each in one colony with one queen class, its span inside the colony’s span, one queen of a colony at a time; super entries by super code, each on one hive that stands in a yard, never a stored hive, with one super class, a stated frame count and a date span starting no earlier than the hive starts; extraction entries by extraction code, each under one operator entry with one extraction class and a day, naming supers whose spans closed on or before that day, every super standing under the extraction’s own operator entry through its hive and yard, named once, with the frames extracted never past the super’s stated frame count, and stated container counts by container class; and honey lot entries by lot code, each under one operator entry, naming extractions only, every one carried by the extraction record under the lot’s own operator entry, named once and dated no later than the lot starts, with stated container counts by container class never past the containers its extractions state of that class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a frame count or a container count is a whole number of entries, frames or containers and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-apiary-records-contract. Human page: https://weverlabs.com/agent-apiary-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_apiary-super-record-check",
+      "title": "Apiary Super Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "hives": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "hive"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "yard": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Hive entries the hive record carries, each with the one yard it stands in, left out while stored, and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "super"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "super": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The super code."
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one hive the super sits on."
+                },
+                "super_class": {
+                  "enum": [
+                    "shallow",
+                    "medium",
+                    "deep"
+                  ],
+                  "description": "The super class."
+                },
+                "frame_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000,
+                  "description": "The number of frames stated for the super."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Super entries by opaque super code, each on one hive with one super class, a stated frame count and the date span."
+          }
+        }
+      },
+      "description": "Agent Apiary Records: submit an apiary super record, the super entries by super code, where each super entry sits on one hive with one super class, a stated frame count and a date span; the hive stands in a yard and is never stored, and the super starts no earlier than the hive starts, read against the hive record; a frame count is a whole number of frames. The reading moment; each hive entry the hive record carries, with its id, the hive code, the one yard it stands in or none while stored, and its start, as a day or a day and time in UTC; each super entry with its id, the super code, its one hive code, its super class (shallow, medium or deep), its stated frame count and its date span by start and end. Reports supers on hives the hive record does not carry, supers on stored hives, supers starting before their hive, date spans that end before they start, super codes entered twice and super entries with no start. Verdict apiary_super_record_divergent, apiary_super_record_partial, apiary_super_record_unverified or apiary_super_record_consistent. POST /api/apiary-super-record-check. Reads the apiary records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Apiary Records reads an apiary operator’s own register paper: the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, as entries by entry class, yard class, hive class, colony class, queen class, super class, extraction class and container class with register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, stated counts, frame counts, container counts, date spans and days only: what the operator registered by kind, each yard entry issued by one operator entry, each hive entry standing in exactly one yard or stored, each colony entry occupying one hive that stands in a yard with no two colonies in one hive at once, each queen entry dated inside its one colony with one queen of a colony at a time, each super entry on one hive that stands in a yard with a stated frame count, each extraction entry naming supers whose spans have closed under its own operator entry with the frames extracted never past each super’s stated frame count, and each honey lot naming extractions only under its own operator entry with its stated containers never past the containers its extractions state, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a yard entry, a hive entry, a colony entry, a queen entry, a super entry, an extraction entry, a honey lot entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, beekeepers, owners, landowners, clients and inspectors, prices, sales, buyers, fees, payments, pollination contracts, rents, invoices and every sum of money, addresses, GPS positions, yard locations and landowner identities, disease, mite, pest, treatment, chemical, antibiotic and feeding paper and every health determination, colony strength, population estimates, weights and yields, honey quality, moisture, adulteration, floral sources, labels, expiry and food-safety paper, stings, allergies and safety paper, permits, registrations, inspections and compliance status, breeds and genetics, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the apiary operator’s own register paper, read as one yard, hive and colony graph and not as one entry after another down a single line. The operator register’s entries by entry class (home yard office or branch office) with the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) each lists, stated registered counts by kind (yard, hive, colony, queen, super, extraction or honey lot) and a date span; yard entries by opaque yard code, each issued by exactly one operator entry with one yard class, a date span and a stated hive count that recomputes from the hives standing in the yard; hive entries by opaque hive code, each with one hive class, standing in exactly one yard or stored, starting no earlier than its yard starts, with stated colony and super counts that recompute from the entries naming the hive, a stored hive holding no colony and carrying no super; colony entries by colony code, the spine, each occupying one hive that the hive record carries in a yard, never a stored hive, with one colony class, starting no earlier than its hive starts, no two colonies of one hive dated over the same day; queen entries by queen code, each in one colony with one queen class, its span inside the colony’s span, one queen of a colony at a time; super entries by super code, each on one hive that stands in a yard, never a stored hive, with one super class, a stated frame count and a date span starting no earlier than the hive starts; extraction entries by extraction code, each under one operator entry with one extraction class and a day, naming supers whose spans closed on or before that day, every super standing under the extraction’s own operator entry through its hive and yard, named once, with the frames extracted never past the super’s stated frame count, and stated container counts by container class; and honey lot entries by lot code, each under one operator entry, naming extractions only, every one carried by the extraction record under the lot’s own operator entry, named once and dated no later than the lot starts, with stated container counts by container class never past the containers its extractions state of that class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a frame count or a container count is a whole number of entries, frames or containers and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-apiary-records-contract. Human page: https://weverlabs.com/agent-apiary-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_apiary-extraction-record-check",
+      "title": "Apiary Extraction Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "yards": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "yard"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "yard": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Yard entries the yard record carries, each with its one operator entry."
+          },
+          "hives": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "hive"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "yard": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Hive entries the hive record carries, each with the one yard it stands in, left out while stored."
+          },
+          "supers": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "super"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "super": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "hive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "frame_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Super entries the super record carries, each with its one hive, its stated frame count and its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "extraction"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "extraction": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The extraction code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the extraction runs under."
+                },
+                "extraction_class": {
+                  "enum": [
+                    "radial",
+                    "tangential",
+                    "crush_and_strain"
+                  ],
+                  "description": "The extraction class."
+                },
+                "supers": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "super",
+                      "frames"
+                    ],
+                    "properties": {
+                      "super": {
+                        "type": "string",
+                        "maxLength": 40,
+                        "pattern": "\\S"
+                      },
+                      "frames": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000
+                      }
+                    }
+                  },
+                  "description": "The supers the extraction names, each an opaque super code with the frames extracted from it."
+                },
+                "containers": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "container_class",
+                      "count"
+                    ],
+                    "properties": {
+                      "container_class": {
+                        "enum": [
+                          "bucket",
+                          "drum",
+                          "tote"
+                        ]
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000
+                      }
+                    }
+                  },
+                  "description": "The containers filled, each a container class with its stated count."
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Extraction entries by extraction code, each under one operator entry with one extraction class, naming supers with the frames extracted from each, stated container counts and the day."
+          }
+        }
+      },
+      "description": "Agent Apiary Records: submit an apiary extraction record, the extraction entries by extraction code, where each extraction entry runs under one operator entry with one extraction class and a day, names the supers it extracted with the frames taken from each and states its container counts by container class; every super named stands in the super record with a span closed on or before the extraction's day, under the extraction's own operator entry through its hive and yard, named once, with its frames never past its stated frame count, read against the yard, hive and super records. The reading moment; each yard entry the yard record carries, with its id, the yard code and its one operator entry; each hive entry with its id, the hive code and the one yard it stands in or none while stored; each super entry with its id, the super code, its one hive code, its stated frame count and its date span; each extraction entry with its id, the extraction code, its operator entry, its extraction class (radial, tangential or crush and strain), its supers with the frames taken from each, its container counts by container class (bucket, drum or tote) and its day, as a day or a day and time in UTC. Reports super codes the super record does not carry, supers whose spans had not closed by the extraction's day, supers under another operator entry, frames past a super's stated frame count, supers named twice in one extraction, extraction codes entered twice and extraction entries with no day. Verdict apiary_extraction_record_divergent, apiary_extraction_record_partial, apiary_extraction_record_unverified or apiary_extraction_record_consistent. POST /api/apiary-extraction-record-check. Reads the apiary records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Apiary Records reads an apiary operator’s own register paper: the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, as entries by entry class, yard class, hive class, colony class, queen class, super class, extraction class and container class with register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, stated counts, frame counts, container counts, date spans and days only: what the operator registered by kind, each yard entry issued by one operator entry, each hive entry standing in exactly one yard or stored, each colony entry occupying one hive that stands in a yard with no two colonies in one hive at once, each queen entry dated inside its one colony with one queen of a colony at a time, each super entry on one hive that stands in a yard with a stated frame count, each extraction entry naming supers whose spans have closed under its own operator entry with the frames extracted never past each super’s stated frame count, and each honey lot naming extractions only under its own operator entry with its stated containers never past the containers its extractions state, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a yard entry, a hive entry, a colony entry, a queen entry, a super entry, an extraction entry, a honey lot entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, beekeepers, owners, landowners, clients and inspectors, prices, sales, buyers, fees, payments, pollination contracts, rents, invoices and every sum of money, addresses, GPS positions, yard locations and landowner identities, disease, mite, pest, treatment, chemical, antibiotic and feeding paper and every health determination, colony strength, population estimates, weights and yields, honey quality, moisture, adulteration, floral sources, labels, expiry and food-safety paper, stings, allergies and safety paper, permits, registrations, inspections and compliance status, breeds and genetics, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the apiary operator’s own register paper, read as one yard, hive and colony graph and not as one entry after another down a single line. The operator register’s entries by entry class (home yard office or branch office) with the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) each lists, stated registered counts by kind (yard, hive, colony, queen, super, extraction or honey lot) and a date span; yard entries by opaque yard code, each issued by exactly one operator entry with one yard class, a date span and a stated hive count that recomputes from the hives standing in the yard; hive entries by opaque hive code, each with one hive class, standing in exactly one yard or stored, starting no earlier than its yard starts, with stated colony and super counts that recompute from the entries naming the hive, a stored hive holding no colony and carrying no super; colony entries by colony code, the spine, each occupying one hive that the hive record carries in a yard, never a stored hive, with one colony class, starting no earlier than its hive starts, no two colonies of one hive dated over the same day; queen entries by queen code, each in one colony with one queen class, its span inside the colony’s span, one queen of a colony at a time; super entries by super code, each on one hive that stands in a yard, never a stored hive, with one super class, a stated frame count and a date span starting no earlier than the hive starts; extraction entries by extraction code, each under one operator entry with one extraction class and a day, naming supers whose spans closed on or before that day, every super standing under the extraction’s own operator entry through its hive and yard, named once, with the frames extracted never past the super’s stated frame count, and stated container counts by container class; and honey lot entries by lot code, each under one operator entry, naming extractions only, every one carried by the extraction record under the lot’s own operator entry, named once and dated no later than the lot starts, with stated container counts by container class never past the containers its extractions state of that class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a frame count or a container count is a whole number of entries, frames or containers and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-apiary-records-contract. Human page: https://weverlabs.com/agent-apiary-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_apiary-honey-lot-record-check",
+      "title": "Apiary Honey Lot Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "extractions": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "extraction"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "extraction": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "containers": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "container_class",
+                      "count"
+                    ],
+                    "properties": {
+                      "container_class": {
+                        "enum": [
+                          "bucket",
+                          "drum",
+                          "tote"
+                        ]
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000
+                      }
+                    }
+                  }
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Extraction entries the extraction record carries, each with its one operator entry, its stated containers and its day."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The honey lot code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the honey lot stands under."
+                },
+                "extractions": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The extraction codes the honey lot names."
+                },
+                "containers": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "container_class",
+                      "count"
+                    ],
+                    "properties": {
+                      "container_class": {
+                        "enum": [
+                          "bucket",
+                          "drum",
+                          "tote"
+                        ]
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000
+                      }
+                    }
+                  },
+                  "description": "The containers in the honey lot, each a container class with its stated count."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Honey lot entries by opaque lot code, each under one operator entry, naming extractions only, with stated container counts by container class and the date span."
+          }
+        }
+      },
+      "description": "Agent Apiary Records: submit an apiary honey lot record, the honey lot entries by lot code, where each honey lot stands under one operator entry, names extractions only, states its container counts by container class and carries a date span; every extraction named stands in the extraction record under the lot's own operator entry, named once and dated no later than the lot starts, and each container count stays at or under the containers of that class its extractions state, read against the extraction record. The reading moment; each extraction entry the extraction record carries, with its id, the extraction code, its one operator entry, its container counts by container class (bucket, drum or tote) and its day, as a day or a day and time in UTC; each honey lot with its id, the lot code, its operator entry, its extraction codes, its container counts by container class and its date span by start and end. Reports extraction codes the extraction record does not carry, extractions under another operator entry, extractions named twice in one lot, container counts past the containers of that class the lot's extractions state, lots starting before an extraction they name, date spans that end before they start, lot codes entered twice and honey lots with no start. Verdict apiary_honey_lot_record_divergent, apiary_honey_lot_record_partial, apiary_honey_lot_record_unverified or apiary_honey_lot_record_consistent. POST /api/apiary-honey-lot-record-check. Reads the apiary records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Apiary Records reads an apiary operator’s own register paper: the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, as entries by entry class, yard class, hive class, colony class, queen class, super class, extraction class and container class with register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, stated counts, frame counts, container counts, date spans and days only: what the operator registered by kind, each yard entry issued by one operator entry, each hive entry standing in exactly one yard or stored, each colony entry occupying one hive that stands in a yard with no two colonies in one hive at once, each queen entry dated inside its one colony with one queen of a colony at a time, each super entry on one hive that stands in a yard with a stated frame count, each extraction entry naming supers whose spans have closed under its own operator entry with the frames extracted never past each super’s stated frame count, and each honey lot naming extractions only under its own operator entry with its stated containers never past the containers its extractions state, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a yard entry, a hive entry, a colony entry, a queen entry, a super entry, an extraction entry, a honey lot entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, beekeepers, owners, landowners, clients and inspectors, prices, sales, buyers, fees, payments, pollination contracts, rents, invoices and every sum of money, addresses, GPS positions, yard locations and landowner identities, disease, mite, pest, treatment, chemical, antibiotic and feeding paper and every health determination, colony strength, population estimates, weights and yields, honey quality, moisture, adulteration, floral sources, labels, expiry and food-safety paper, stings, allergies and safety paper, permits, registrations, inspections and compliance status, breeds and genetics, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the apiary operator’s own register paper, read as one yard, hive and colony graph and not as one entry after another down a single line. The operator register’s entries by entry class (home yard office or branch office) with the yard classes (permanent, seasonal or holding), hive classes (Langstroth, top bar, Warré or nucleus), colony classes (established, nucleus, package or split), queen classes (raised, introduced or supersedure), super classes (shallow, medium or deep), extraction classes (radial, tangential or crush and strain) and container classes (bucket, drum or tote) each lists, stated registered counts by kind (yard, hive, colony, queen, super, extraction or honey lot) and a date span; yard entries by opaque yard code, each issued by exactly one operator entry with one yard class, a date span and a stated hive count that recomputes from the hives standing in the yard; hive entries by opaque hive code, each with one hive class, standing in exactly one yard or stored, starting no earlier than its yard starts, with stated colony and super counts that recompute from the entries naming the hive, a stored hive holding no colony and carrying no super; colony entries by colony code, the spine, each occupying one hive that the hive record carries in a yard, never a stored hive, with one colony class, starting no earlier than its hive starts, no two colonies of one hive dated over the same day; queen entries by queen code, each in one colony with one queen class, its span inside the colony’s span, one queen of a colony at a time; super entries by super code, each on one hive that stands in a yard, never a stored hive, with one super class, a stated frame count and a date span starting no earlier than the hive starts; extraction entries by extraction code, each under one operator entry with one extraction class and a day, naming supers whose spans closed on or before that day, every super standing under the extraction’s own operator entry through its hive and yard, named once, with the frames extracted never past the super’s stated frame count, and stated container counts by container class; and honey lot entries by lot code, each under one operator entry, naming extractions only, every one carried by the extraction record under the lot’s own operator entry, named once and dated no later than the lot starts, with stated container counts by container class never past the containers its extractions state of that class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a frame count or a container count is a whole number of entries, frames or containers and never a sum of money. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-apiary-records-contract. Human page: https://weverlabs.com/agent-apiary-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
