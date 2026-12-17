@@ -1,0 +1,13 @@
+---
+name: agent-geothermal-records
+description: "Reconcile a geothermal operator record, the operator's own register of entries by entry class with the classes each lists, with the entries that name it."
+---
+
+# Geothermal operator record check
+
+Agent Geothermal Records reads a geothermal operator's own register paper as one plant, field and well graph joined to its units, the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, where each plant entry is issued by one operator entry with stated field and unit counts, each field entry stands in one plant with stated well counts by well class, each well entry stands in one field with one well class its field states, each gathering entry joins one producing well and one unit of the same plant, each unit entry stands in one plant inside its span, each turbine entry stands in one unit of a plant its own operator entry issues, and each injection entry joins one unit and one injection well of the same plant. Every geothermal record carries register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, classes, stated counts, well counts, date spans and days: water systems and water wells are the work of Agent Water Records, line pipe and integrity paper is the work of Agent Pipeline Records, and data center cooling paper is the work of Agent Data Center Records. Reconcile a geothermal operator record with the entries that name it.
+
+1. Collect the geothermal register entries with their entry codes, entry classes, the plant and well classes each lists, stated registered counts by kind and date spans, then the entries in the other geothermal records that name register entries with the record they come from, the classes they use and their dates. Use excerpts relevant to the requested review, keep source IDs and dates, and keep every row to opaque codes, classes, counts and days.
+2. Look up `wever_geothermal-operator-record-check` on `https://weverlabs.com/mcp` with `tools/list`. Prepare the arguments using its published `inputSchema`. Leave missing evidence explicit and remove secrets and unrelated private data from the arguments.
+3. Call the check only when the operator has approved execution and the declared terms of use. Otherwise return the prepared arguments for review. A challenge or an error from the endpoint leaves the check pending.
+4. List a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a stated count by kind below the entries naming its entry and a register date span that ends before it starts. Include the tool, record identifiers and evidence gaps in the handoff.
