@@ -1,0 +1,13 @@
+---
+name: agent-apiary-records
+description: "Reconcile an apiary operator record, the operator's own register of entries by entry class with the classes each lists, with the entries that name it."
+---
+
+# Apiary operator record check
+
+Agent Apiary Records reads an apiary operator's own register paper as one yard, hive and colony graph, the apiary operator, yard, hive, colony, queen, super, extraction and honey lot records, where each yard entry is issued by one operator entry, each hive entry stands in one yard or stored, each colony entry occupies one hive in a yard with no two colonies in one hive at once, each queen entry stands inside its colony's span one at a time, each super entry sits on one hive in a yard with a stated frame count, each extraction entry names closed supers under its own operator entry with the frames taken never past each frame count, and each honey lot names extractions only with its containers never past theirs. Every apiary record carries register entry codes, yard codes, hive codes, colony codes, queen codes, super codes, extraction codes, honey lot codes, classes, stated counts, frame counts, container counts, date spans and days: field, crop and livestock paper is the work of Agent Agriculture Records, animal care paper is the work of Agent Veterinary Records, and food handling paper is the work of Agent Food Safety Records. Reconcile an apiary operator record with the entries that name it.
+
+1. Collect the apiary register entries with their entry codes, entry classes, the yard, hive, colony, queen, super, extraction and container classes each lists, stated registered counts by kind and date spans, then the entries in the other apiary records that name register entries with the record they come from, the classes they use and their dates. Use excerpts relevant to the requested review, keep source IDs and dates, and keep every row to opaque codes, classes, counts and days.
+2. Look up `wever_apiary-operator-record-check` on `https://weverlabs.com/mcp` with `tools/list`. Prepare the arguments using its published `inputSchema`. Leave missing evidence explicit and remove secrets and unrelated private data from the arguments.
+3. Call the check only when the operator has approved execution and the declared terms of use. Otherwise return the prepared arguments for review. A challenge or an error from the endpoint leaves the check pending.
+4. List a register entry another record names that the register does not carry, a class a later entry uses that the register does not list at its entry, a stated count by kind below the entries naming its entry and a register date span that ends before it starts. Include the tool, record identifiers and evidence gaps in the handoff.
