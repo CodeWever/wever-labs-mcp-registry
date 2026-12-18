@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.108",
+  "version": "0.8.2-registry.109",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1087 main tools, including 1070 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 246 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1095 main tools, including 1078 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 248 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -202901,6 +202901,1229 @@
         }
       },
       "description": "Agent Satellite Records: submit a satellite end of life record, the end of life entries by opaque end of life code, where each end of life entry names one spacecraft with one disposal class over a date span starting at or after the spacecraft's span ends, one end of life entry for each spacecraft, read against the spacecraft record; the disposal class is a register category only. The reading moment; each spacecraft entry the spacecraft record carries, with its id, the spacecraft code and its date span, as days or days and times in UTC; each end of life entry with its id, the end of life code, its one spacecraft code, its disposal class (deorbit, graveyard, reentry or retained, each a register category only) and its date span by start and end. Reports end of life entries naming spacecraft the spacecraft record does not carry, end of life entries starting before their spacecraft's span ends, spacecraft carrying two end of life entries, date spans that end before they start, end of life entries naming no spacecraft, end of life codes entered twice and end of life entries with no start. Verdict sat_end_of_life_record_divergent, sat_end_of_life_record_partial, sat_end_of_life_record_unverified or sat_end_of_life_record_consistent. POST /api/sat-end-of-life-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_prompt-operator-record-check",
+      "title": "Agent Prompt Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "home_office",
+                    "branch_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "prompt_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "system",
+                      "task",
+                      "workflow",
+                      "support"
+                    ]
+                  }
+                },
+                "version_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "draft",
+                      "candidate",
+                      "stable"
+                    ]
+                  }
+                },
+                "channel_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "internal",
+                      "staged",
+                      "general"
+                    ]
+                  }
+                },
+                "task_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "drafting",
+                      "classification",
+                      "extraction",
+                      "summarization",
+                      "routing",
+                      "review"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "register",
+                          "version",
+                          "variable",
+                          "test_case",
+                          "release",
+                          "deprecation",
+                          "task_binding"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "register",
+                    "version",
+                    "variable",
+                    "test_case",
+                    "release",
+                    "deprecation",
+                    "task_binding"
+                  ]
+                },
+                "prompt_class": {
+                  "enum": [
+                    "system",
+                    "task",
+                    "workflow",
+                    "support"
+                  ]
+                },
+                "version_class": {
+                  "enum": [
+                    "draft",
+                    "candidate",
+                    "stable"
+                  ]
+                },
+                "channel_class": {
+                  "enum": [
+                    "internal",
+                    "staged",
+                    "general"
+                  ]
+                },
+                "task_class": {
+                  "enum": [
+                    "drafting",
+                    "classification",
+                    "extraction",
+                    "summarization",
+                    "routing",
+                    "review"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other agent prompt records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Prompt Records: submit an agent prompt operator record, the operator's own list of operator entries by entry class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the entry class (home office or branch office), the prompt classes (system, task, workflow or support, each a register category only), version classes (draft, candidate or stable, each a register category only), channel classes (internal, staged or general, each a register category only) and task classes (drafting, classification, extraction, summarization, routing or review, each a register category only) it lists, the stated registered count for each kind (register, version, variable, test case, release, deprecation or task binding) and the date span by start and end day; each entry in the other agent prompt records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no day. Verdict prompt_operator_record_divergent, prompt_operator_record_partial, prompt_operator_record_unverified or prompt_operator_record_consistent. POST /api/prompt-operator-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_prompt-register-record-check",
+      "title": "Agent Prompt Register Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "prompt_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "system",
+                      "task",
+                      "workflow",
+                      "support"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its listed prompt classes."
+          },
+          "versions": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "register": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Version entries the version record carries, each with its one register."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "register"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "register": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque register code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry that issues the register."
+                },
+                "prompt_class": {
+                  "enum": [
+                    "system",
+                    "task",
+                    "workflow",
+                    "support"
+                  ],
+                  "description": "The prompt class, a register category only."
+                },
+                "version_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of version entries stated for the register."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by opaque register code, each issued by one operator entry with one prompt class, a stated version count and the date span."
+          }
+        }
+      },
+      "description": "Agent Prompt Records: submit an agent prompt register record, the register entries by opaque register code, where each register entry is issued by exactly one operator entry with one prompt class and states the versions standing in it, read against the operator record and the version record; the register code is a register identity and names no prompt. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its listed prompt classes (system, task, workflow or support, each a register category only); each version entry with its id, the version code and the one register it stands in; each register entry with its id, the register code, its one operator entry, its prompt class, its stated version count and its date span by start and end, as a day or a day and time in UTC. Reports register entries under operator entries the operator record does not carry, prompt classes the operator record does not list there, stated version counts the version record does not answer to, date spans that end before they start, register codes entered twice and register entries with no start. Verdict prompt_register_record_divergent, prompt_register_record_partial, prompt_register_record_unverified or prompt_register_record_consistent. POST /api/prompt-register-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_prompt-version-record-check",
+      "title": "Agent Prompt Version Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "registers": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "register"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "register": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries the register record carries, each with its start."
+          },
+          "variables": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "variable"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "variable": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Variable entries the variable record carries, each with its one version."
+          },
+          "test_cases": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "test_case"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "test_case": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Test case entries the test case record carries, each with its one version."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque version code."
+                },
+                "register": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one register the version stands in."
+                },
+                "version_class": {
+                  "enum": [
+                    "draft",
+                    "candidate",
+                    "stable"
+                  ],
+                  "description": "The version class, a register category only."
+                },
+                "digest": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The opaque content digest reference the operator keeps for the version, a hash reference only."
+                },
+                "variable_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of variable entries stated for the version."
+                },
+                "test_case_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of test case entries stated for the version."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Version entries by opaque version code, each in one register with one version class, an opaque content digest reference, stated variable and test case counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Prompt Records: submit an agent prompt version record, the spine, the version entries by opaque version code, where each version entry stands in exactly one register with one version class and an opaque content digest reference, starts no earlier than its register starts and states the variables and test cases standing in it, read against the register, variable and test case records; the digest is a hash reference the operator keeps. The reading moment; each register entry the register record carries, with its id, the register code and its start, as a day or a day and time in UTC; each variable entry and each test case entry with its id, its code and the one version it stands in; each version entry with its id, the version code, its one register, its version class (draft, candidate or stable, each a register category only), its digest reference, its stated variable and test case counts and its date span by start and end. Reports versions in registers the register record does not carry, versions starting before their register, stated variable or test case counts the records do not answer to, date spans that end before they start, versions with no digest reference, version codes entered twice and version entries with no start. Verdict prompt_version_record_divergent, prompt_version_record_partial, prompt_version_record_unverified or prompt_version_record_consistent. POST /api/prompt-version-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_prompt-variable-record-check",
+      "title": "Agent Prompt Variable Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "versions": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "register": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "variable_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Version entries the version record carries, each with its one register and its stated variable count."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "variable"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "variable": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque variable code."
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one version the variable stands in."
+                },
+                "register": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one register the variable entry gives its version."
+                },
+                "variable_class": {
+                  "enum": [
+                    "text",
+                    "number",
+                    "boolean",
+                    "list",
+                    "record"
+                  ],
+                  "description": "The variable class, a register category only."
+                },
+                "requirement": {
+                  "enum": [
+                    "required",
+                    "optional"
+                  ],
+                  "description": "The requirement class, a register category only."
+                }
+              }
+            },
+            "description": "Variable entries by opaque variable code, each in one version with one variable class and one requirement class."
+          }
+        }
+      },
+      "description": "Agent Prompt Records: submit an agent prompt variable record, the variable entries by opaque variable code, where each variable entry stands in one version of the register the variable entry gives, with one variable class and one requirement class, read against the version record; the variable code is opaque and carries no variable name or default value. The reading moment; each version entry the version record carries, with its id, the version code, its one register and its stated variable count; each variable entry with its id, the variable code, its one version code, its one register code, its variable class (text, number, boolean, list or record, each a register category only) and its requirement class (required or optional, each a register category only). Reports variables in versions the version record does not carry, variables in a version of another register, stated variable counts the variable entries do not answer to, variables naming no version and variable codes entered twice. Verdict prompt_variable_record_divergent, prompt_variable_record_partial, prompt_variable_record_unverified or prompt_variable_record_consistent. POST /api/prompt-variable-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_prompt-test-case-record-check",
+      "title": "Agent Prompt Test Case Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "versions": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "test_case_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Version entries the version record carries, each with its stated test case count."
+          },
+          "variables": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "variable"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "variable": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Variable entries the variable record carries, each with its one version."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "test_case"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "test_case": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque test case code."
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one version the test case stands in."
+                },
+                "case_class": {
+                  "enum": [
+                    "standard",
+                    "boundary",
+                    "missing_variable",
+                    "long_input"
+                  ],
+                  "description": "The test case class, a register category only."
+                },
+                "variables": {
+                  "type": "array",
+                  "maxItems": 200,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S",
+                    "description": "The opaque variable code."
+                  },
+                  "description": "The variable codes the test case names, each a code of its own version."
+                }
+              }
+            },
+            "description": "Test case entries by opaque test case code, each in one version with one test case class, naming variable codes of that version."
+          }
+        }
+      },
+      "description": "Agent Prompt Records: submit an agent prompt test case record, the test case entries by opaque test case code, where each test case entry stands in one version with one test case class and names variable codes of that same version only, read against the version and variable records; the test case entry carries codes and a class only. The reading moment; each version entry the version record carries, with its id, the version code and its stated test case count; each variable entry with its id, the variable code and the one version it stands in; each test case entry with its id, the test case code, its one version code, its test case class (standard, boundary, missing variable or long input, each a register category only) and the variable codes it names. Reports test cases in versions the version record does not carry, test cases naming variable codes the variable record does not carry, test cases naming a variable code of another version, stated test case counts the test case entries do not answer to, test cases naming no version and test case codes entered twice. Verdict prompt_test_case_record_divergent, prompt_test_case_record_partial, prompt_test_case_record_unverified or prompt_test_case_record_consistent. POST /api/prompt-test-case-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_prompt-release-record-check",
+      "title": "Agent Prompt Release Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "versions": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Version entries the version record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "release"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "release": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The release code."
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one version the release names."
+                },
+                "channel_class": {
+                  "enum": [
+                    "internal",
+                    "staged",
+                    "general"
+                  ],
+                  "description": "The channel class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Release entries by opaque release code, each naming one version with one channel class over the stated span."
+          }
+        }
+      },
+      "description": "Agent Prompt Records: submit an agent prompt release record, the release entries by opaque release code, where each release entry names one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel, read against the version record; the channel class is a register category only. The reading moment; each version entry the version record carries, with its id, the version code and its start, as a day or a day and time in UTC; each release entry with its id, the release code, its one version code, its channel class (internal, staged or general, each a register category only) and its date span by start and end. Reports releases naming versions the version record does not carry, releases starting before their version, releases of one version overlapping on one channel, date spans that end before they start, releases naming no version, release codes entered twice and release entries with no start. Verdict prompt_release_record_divergent, prompt_release_record_partial, prompt_release_record_unverified or prompt_release_record_consistent. POST /api/prompt-release-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_prompt-deprecation-record-check",
+      "title": "Agent Prompt Deprecation Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "versions": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Version entries the version record carries."
+          },
+          "releases": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "release"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "release": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Release entries the release record carries, each with its one version and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "deprecation"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "deprecation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The deprecation code."
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one version the deprecation names."
+                },
+                "deprecation_class": {
+                  "enum": [
+                    "superseded",
+                    "retired",
+                    "withdrawn"
+                  ],
+                  "description": "The deprecation class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Deprecation entries by opaque deprecation code, each naming one version with one deprecation class over the date span."
+          }
+        }
+      },
+      "description": "Agent Prompt Records: submit an agent prompt deprecation record, the deprecation entries by opaque deprecation code, where each deprecation entry names one version with one deprecation class over a date span starting at or after the version's first release starts, one deprecation entry for each version, read against the version and release records; the deprecation class is a register category only. The reading moment; each version entry the version record carries, with its id and the version code; each release entry with its id, the release code, its one version code and its start, as a day or a day and time in UTC; each deprecation entry with its id, the deprecation code, its one version code, its deprecation class (superseded, retired or withdrawn, each a register category only) and its date span by start and end. Reports deprecations naming versions the version record does not carry, deprecations starting before their version's first release, versions carrying two deprecation entries, date spans that end before they start, deprecations naming no version, deprecation codes entered twice and deprecation entries with no start. Verdict prompt_deprecation_record_divergent, prompt_deprecation_record_partial, prompt_deprecation_record_unverified or prompt_deprecation_record_consistent. POST /api/prompt-deprecation-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_prompt-task-binding-record-check",
+      "title": "Agent Prompt Task Binding Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "versions": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Version entries the version record carries."
+          },
+          "releases": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "release"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "release": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Release entries the release record carries, each with its one version and its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "task_binding"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "task_binding": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The task binding code."
+                },
+                "version": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one version the task binding names."
+                },
+                "task_class": {
+                  "enum": [
+                    "drafting",
+                    "classification",
+                    "extraction",
+                    "summarization",
+                    "routing",
+                    "review"
+                  ],
+                  "description": "The task class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Task binding entries by opaque task binding code, each naming one version with one task class over the date span."
+          }
+        }
+      },
+      "description": "Agent Prompt Records: submit an agent prompt task binding record, the task binding entries by opaque task binding code, where each task binding entry names one version with one task class over a date span inside a release span of that version, read against the version and release records; the task class is a register category only. The reading moment; each version entry the version record carries, with its id and the version code; each release entry with its id, the release code, its one version code and its date span, as days or days and times in UTC; each task binding entry with its id, the task binding code, its one version code, its task class (drafting, classification, extraction, summarization, routing or review, each a register category only) and its date span by start and end. Reports task bindings naming versions the version record does not carry, task bindings naming versions the release record gives no release, task binding spans outside every release span of their version, date spans that end before they start, task bindings naming no version, task binding codes entered twice and task binding entries with no start. Verdict prompt_task_binding_record_divergent, prompt_task_binding_record_partial, prompt_task_binding_record_unverified or prompt_task_binding_record_consistent. POST /api/prompt-task-binding-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
