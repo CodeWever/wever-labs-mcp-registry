@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.106",
+  "version": "0.8.2-registry.107",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1071 main tools, including 1054 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 242 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1079 main tools, including 1062 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 244 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -200467,6 +200467,1228 @@
         }
       },
       "description": "Agent Geothermal Records: submit a geothermal injection record, the injection entries by injection code, where each injection entry joins one unit and one injection well of the same plant over a date span, starting no earlier than the unit or the well starts, read against the field, well and unit records; the well's plant is read through its field. The reading moment; each field entry the field record carries, with its id, the field code and its one plant; each well entry with its id, the well code, its one field, its well class and its start; each unit entry with its id, the unit code, its one plant and its start, as a day or a day and time in UTC; each injection entry with its id, the injection code, its one unit code, its one injection well code and its date span by start and end. Reports wells and units the well and unit records do not carry, injections into a well that is not an injection well, injections joining a unit and a well of two plants, injections starting before their unit or well, date spans that end before they start, injections naming no unit or no well, injection codes entered twice and injection entries with no start. Verdict geothermal_injection_record_divergent, geothermal_injection_record_partial, geothermal_injection_record_unverified or geothermal_injection_record_consistent. POST /api/geothermal-injection-record-check. Reads the geothermal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Geothermal Records reads a geothermal operator’s own register paper: the geothermal operator, plant, field, well, gathering, unit, turbine and injection records, as entries by entry class, plant class and well class with register entry codes, plant codes, field codes, well codes, gathering codes, unit codes, turbine codes, injection codes, stated counts, well counts, date spans and days only: what the operator registered by kind, each plant entry issued by one operator entry with stated field and unit counts, each field entry standing in exactly one plant with stated well counts by well class, each well entry standing in exactly one field with one well class its field states, each gathering entry joining one producing well and one unit of the same plant, each unit entry standing in exactly one plant inside the plant’s span, each turbine entry standing in exactly one unit of a plant its own operator entry issues, and each injection entry joining one unit and one injection well of the same plant, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a plant entry, a field entry, a well entry, a gathering entry, a unit entry, a turbine entry, an injection entry, a class, a date span or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, workers, customers and clients, addresses, GPS positions, leases, claims, client sites and land paper, tariffs, bills, credits, prices, payments, power sales, revenue, invoices and every sum of money, generation, output, capacity ratings, meters and grid paper, temperatures, pressures, flows, depths, chemistry and reservoir measurements, permits, inspections, safety, environmental, emissions, seismic, water rights, discharge and compliance status, incidents, outage causes, leaks and repair paper, drilling contractors and vendor paper, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the geothermal operator’s own register paper, read as one plant, field and well graph joined to its units and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the plant classes (dry steam, flash steam or binary cycle, each a register category only) and well classes (producing, injection or observation, each a register category only) each lists, stated registered counts by kind (plant, field, well, gathering, unit, turbine or injection) and a date span; plant entries by opaque plant code, each issued by exactly one operator entry with one plant class, a date span and stated field and unit counts that recompute from the fields and units standing in the plant; field entries by opaque field code, the spine, each standing in exactly one plant, starting no earlier than its plant starts, with stated well counts by well class that recompute from the well entries in the field; well entries by well code, each in exactly one field with one well class the field states, starting no earlier than its field starts; gathering entries by gathering code, each joining one producing well and one unit of the same plant, the well’s plant read through its field, starting no earlier than the well or the unit starts; unit entries by unit code, each standing in exactly one plant the plant record carries, starting no earlier than the plant starts and ending no later than the plant ends; turbine entries by turbine code, each in exactly one unit the unit record carries, under the same operator entry that issues the unit’s plant, starting no earlier than the unit starts; and injection entries by injection code, each joining one unit and one injection well of the same plant, starting no earlier than the unit or the well starts. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a well count is a whole number of entries or wells and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-geothermal-records-contract. Human page: https://weverlabs.com/agent-geothermal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_terminal-operator-record-check",
+      "title": "Container Terminal Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "home_office",
+                    "branch_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "facility_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "coastal",
+                      "river",
+                      "inland"
+                    ]
+                  }
+                },
+                "crane_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "ship_to_shore",
+                      "rail_mounted_gantry",
+                      "rubber_tyred_gantry",
+                      "reach_stacker"
+                    ]
+                  }
+                },
+                "container_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "dry",
+                      "reefer",
+                      "tank",
+                      "open_top",
+                      "flat_rack"
+                    ]
+                  }
+                },
+                "vessel_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "feeder",
+                      "deep_sea",
+                      "barge",
+                      "ro_ro"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "facility",
+                          "berth",
+                          "crane",
+                          "container",
+                          "yard_block",
+                          "gate_move",
+                          "vessel_call"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "facility",
+                    "berth",
+                    "crane",
+                    "container",
+                    "yard_block",
+                    "gate_move",
+                    "vessel_call"
+                  ]
+                },
+                "facility_class": {
+                  "enum": [
+                    "coastal",
+                    "river",
+                    "inland"
+                  ]
+                },
+                "crane_class": {
+                  "enum": [
+                    "ship_to_shore",
+                    "rail_mounted_gantry",
+                    "rubber_tyred_gantry",
+                    "reach_stacker"
+                  ]
+                },
+                "container_class": {
+                  "enum": [
+                    "dry",
+                    "reefer",
+                    "tank",
+                    "open_top",
+                    "flat_rack"
+                  ]
+                },
+                "vessel_class": {
+                  "enum": [
+                    "feeder",
+                    "deep_sea",
+                    "barge",
+                    "ro_ro"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other container terminal records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Container Terminal Records: submit a container terminal operator record, the operator register of entries by entry class with the classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (home office or branch office), the facility classes (coastal, river or inland, each a register category only), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker, each a register category only), container classes (dry, reefer, tank, open top or flat rack, each a register category only) and vessel classes (feeder, deep sea, barge or ro-ro, each a register category only) it lists, the stated registered count for each kind (facility, berth, crane, container, yard block, gate move or vessel call) and the date span by start and end day; each entry in the other container terminal records that names a register entry, with its id, the register entry code, the record it comes from, the classes it uses and its day. Reports register entries another record names that the register does not carry, classes a later entry uses that the register does not list at its entry, stated counts by kind below the entries naming the entry, register date spans that end before they start, register entries entered twice and entries naming a register entry with no day. Verdict terminal_operator_record_divergent, terminal_operator_record_partial, terminal_operator_record_unverified or terminal_operator_record_consistent. POST /api/terminal-operator-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_terminal-facility-record-check",
+      "title": "Container Terminal Facility Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "facility_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "coastal",
+                      "river",
+                      "inland"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed facility classes."
+          },
+          "berths": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "berth"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "berth": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Berth entries the berth record carries, each with its one facility."
+          },
+          "cranes": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "crane"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "crane": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Crane entries the crane record carries, each with its one facility."
+          },
+          "yard_blocks": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "yard_block"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "yard_block": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Yard block entries the yard block record carries, each with its one facility."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "facility"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The facility code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry that issues the facility."
+                },
+                "facility_class": {
+                  "enum": [
+                    "coastal",
+                    "river",
+                    "inland"
+                  ],
+                  "description": "The facility class."
+                },
+                "berth_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of berth entries stated for the facility."
+                },
+                "crane_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of crane entries stated for the facility."
+                },
+                "yard_block_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of yard block entries stated for the facility."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Facility entries by opaque facility code, each issued by one operator entry with one facility class, stated berth, crane and yard block counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Container Terminal Records: submit a container terminal facility record, the facility entries by opaque facility code, where each facility entry is issued by exactly one operator entry with one facility class and states the berths, the cranes and the yard blocks standing in it, read against the operator register and the berth, crane and yard block records; the facility code is a register identity and names no place. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed facility classes (coastal, river or inland, each a register category only); each berth entry with its id, the berth code and the one facility it stands in; each crane entry with its id, the crane code and the one facility it stands in; each yard block entry with its id, the yard block code and the one facility it stands in; each facility entry with its id, the facility code, its one operator entry, its facility class, its stated berth, crane and yard block counts and its date span by start and end, as a day or a day and time in UTC. Reports facility entries under operator entries the register does not carry, facility classes the register does not list there, stated berth, crane and yard block counts the berth, crane and yard block records do not answer to, date spans that end before they start, facility codes entered twice and facility entries with no start. Verdict terminal_facility_record_divergent, terminal_facility_record_partial, terminal_facility_record_unverified or terminal_facility_record_consistent. POST /api/terminal-facility-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_terminal-berth-record-check",
+      "title": "Container Terminal Berth Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "facilities": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "facility"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Facility entries the facility record carries, each with its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "berth"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "berth": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The berth code."
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one facility the berth stands in."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Berth entries by opaque berth code, each in one facility over the date span."
+          }
+        }
+      },
+      "description": "Agent Container Terminal Records: submit a container terminal berth record, the berth entries by berth code, where each berth entry stands in exactly one facility over a date span, starting no earlier than the facility starts and ending no later than the facility ends, read against the facility record; a berth entry carries codes and days only. The reading moment; each facility entry the facility record carries, with its id, the facility code and its date span, as days or days and times in UTC; each berth entry with its id, the berth code, its one facility code and its date span by start and end. Reports berths in facilities the facility record does not carry, berths starting before their facility, berths ending after their facility, date spans that end before they start, berth codes entered twice and berth entries with no start. Verdict terminal_berth_record_divergent, terminal_berth_record_partial, terminal_berth_record_unverified or terminal_berth_record_consistent. POST /api/terminal-berth-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_terminal-crane-record-check",
+      "title": "Container Terminal Crane Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "berths": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "berth"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "berth": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Berth entries the berth record carries, each with its one facility and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "crane"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "crane": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The crane code."
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one facility the crane stands in."
+                },
+                "assigned_berth": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one berth the crane is assigned to."
+                },
+                "crane_class": {
+                  "enum": [
+                    "ship_to_shore",
+                    "rail_mounted_gantry",
+                    "rubber_tyred_gantry",
+                    "reach_stacker"
+                  ],
+                  "description": "The crane class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Crane entries by opaque crane code, each in one facility, assigned to one berth, with one crane class over the date span."
+          }
+        }
+      },
+      "description": "Agent Container Terminal Records: submit a container terminal crane record, the crane entries by crane code, where each crane entry stands in one facility and is assigned to one berth of that same facility, with one crane class, over a date span starting no earlier than the berth starts, read against the berth record. The reading moment; each berth entry the berth record carries, with its id, the berth code, its one facility and its start, as a day or a day and time in UTC; each crane entry with its id, the crane code, its one facility code, its one assigned berth code, its crane class (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker, each a register category only) and its date span by start and end. Reports cranes assigned to berths the berth record does not carry, cranes assigned to a berth of another facility, cranes starting before their berth, date spans that end before they start, cranes naming no berth, crane codes entered twice and crane entries with no start. Verdict terminal_crane_record_divergent, terminal_crane_record_partial, terminal_crane_record_unverified or terminal_crane_record_consistent. POST /api/terminal-crane-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_terminal-container-record-check",
+      "title": "Container Terminal Container Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "yard_blocks": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "yard_block"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "yard_block": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "reefer_plug_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Yard block entries the yard block record carries, each with its one facility and its stated reefer plug count."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "container"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "container": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque container code."
+                },
+                "container_class": {
+                  "enum": [
+                    "dry",
+                    "reefer",
+                    "tank",
+                    "open_top",
+                    "flat_rack"
+                  ],
+                  "description": "The container class, a register category only."
+                },
+                "yard_block": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one yard block the container stands in."
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one facility the container stands in."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Container entries by opaque container code, each one coded unit of one container class standing in one yard block of one facility over the date span."
+          }
+        }
+      },
+      "description": "Agent Container Terminal Records: submit a container terminal container record, the container entries by opaque container code, where each container entry is one coded unit of one container class standing in one yard block of one facility over a stated span, read against the yard block record; the container code is an opaque register identity, and one container code may stand in many entries over spans that do not overlap. The reading moment; each yard block entry the yard block record carries, with its id, the yard block code, its one facility and its stated reefer plug count; each container entry with its id, the container code, its container class (dry, reefer, tank, open top or flat rack, each a register category only), its one yard block code, its one facility code and its date span by start and end, as a day or a day and time in UTC. Reports containers in yard blocks the yard block record does not carry, containers in a yard block of another facility, reefer containers in a yard block stating no reefer plugs, entries of one container over spans that overlap, date spans that end before they start, containers naming no yard block and container entries with no start. Verdict terminal_container_record_divergent, terminal_container_record_partial, terminal_container_record_unverified or terminal_container_record_consistent. POST /api/terminal-container-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_terminal-yard-block-record-check",
+      "title": "Container Terminal Yard Block Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "facilities": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "facility"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Facility entries the facility record carries, each with its start."
+          },
+          "containers": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "container"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "container": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "yard_block": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "container_class": {
+                  "enum": [
+                    "dry",
+                    "reefer",
+                    "tank",
+                    "open_top",
+                    "flat_rack"
+                  ]
+                }
+              }
+            },
+            "description": "Container entries the container record carries, each with its one yard block and its container class."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "yard_block"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "yard_block": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The yard block code."
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one facility the yard block stands in."
+                },
+                "container_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of container entries stated for the yard block."
+                },
+                "reefer_plug_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of reefer plugs stated for the yard block."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Yard block entries by opaque yard block code, each in one facility with stated container and reefer plug counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Container Terminal Records: submit a container terminal yard block record, the spine, the yard block entries by opaque yard block code, where each yard block entry stands in exactly one facility, starts no earlier than its facility starts and states the containers standing in it and its reefer plugs, read against the facility and container records. The reading moment; each facility entry the facility record carries, with its id, the facility code and its start, as a day or a day and time in UTC; each container entry with its id, the container code, its one yard block and its container class (dry, reefer, tank, open top or flat rack, each a register category only); each yard block entry with its id, the yard block code, its one facility, its stated container count, its stated reefer plug count and its date span by start and end. Reports yard blocks in facilities the facility record does not carry, yard blocks starting before their facility, stated container counts the containers standing in the block do not answer to, stated reefer plug counts below the reefer containers standing there, date spans that end before they start, yard block codes entered twice and yard block entries with no start. Verdict terminal_yard_block_record_divergent, terminal_yard_block_record_partial, terminal_yard_block_record_unverified or terminal_yard_block_record_consistent. POST /api/terminal-yard-block-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_terminal-gate-move-record-check",
+      "title": "Container Terminal Gate Move Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "containers": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "container"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "container": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Container entries the container record carries, each with its one facility and its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "gate_move"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "gate_move": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The gate move code."
+                },
+                "container": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one container the gate move names."
+                },
+                "facility": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one facility the gate move names."
+                },
+                "move_class": {
+                  "enum": [
+                    "gate_in",
+                    "gate_out"
+                  ],
+                  "description": "The move class, a register category only."
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Gate move entries by opaque gate move code, each naming one container and one facility with one move class on one day."
+          }
+        }
+      },
+      "description": "Agent Container Terminal Records: submit a container terminal gate move record, the gate move entries by opaque gate move code, where each gate move entry names one container and one facility with one move class on one day, at the facility the container record gives the container, a gate out never ahead of the container's gate in and each day inside a span the container record gives the container, read against the container record. The reading moment; each container entry the container record carries, with its id, the container code, its one facility and its date span, as days or days and times in UTC; each gate move entry with its id, the gate move code, its one container code, its one facility code, its move class (gate in or gate out, each a register category only) and its day. Reports gate moves naming containers the container record does not carry, gate moves at another facility than their container's, gate outs ahead of any gate in of the same container, gate moves on a day outside every span the container record gives the container, gate moves naming no container or no facility, gate move codes entered twice and gate move entries with no day. Verdict terminal_gate_move_record_divergent, terminal_gate_move_record_partial, terminal_gate_move_record_unverified or terminal_gate_move_record_consistent. POST /api/terminal-gate-move-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_terminal-vessel-call-record-check",
+      "title": "Container Terminal Vessel Call Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "berths": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "berth"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "berth": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Berth entries the berth record carries, each with its start."
+          },
+          "cranes": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "crane"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "crane": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "assigned_berth": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Crane entries the crane record carries, each with the one berth it is assigned to."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "vessel_call"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "vessel_call": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The vessel call code."
+                },
+                "berth": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one berth the vessel call names."
+                },
+                "vessel_class": {
+                  "enum": [
+                    "feeder",
+                    "deep_sea",
+                    "barge",
+                    "ro_ro"
+                  ],
+                  "description": "The vessel class, a register category only."
+                },
+                "crane_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of cranes stated for the vessel call."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Vessel call entries by opaque vessel call code, each naming one berth with one vessel class, a stated crane count and the date span."
+          }
+        }
+      },
+      "description": "Agent Container Terminal Records: submit a container terminal vessel call record, the vessel call entries by opaque vessel call code, where each vessel call entry names one berth with one vessel class over a date span, starting no earlier than the berth starts, never overlapping another call at the same berth, and states a crane count at or below the cranes assigned to the berth, read against the berth and crane records; the vessel call code names no vessel. The reading moment; each berth entry the berth record carries, with its id, the berth code and its start, as a day or a day and time in UTC; each crane entry with its id, the crane code and the one berth it is assigned to; each vessel call entry with its id, the vessel call code, its one berth code, its vessel class (feeder, deep sea, barge or ro-ro, each a register category only), its stated crane count and its date span by start and end. Reports vessel calls at berths the berth record does not carry, vessel calls starting before their berth, vessel calls overlapping another call at the same berth, stated crane counts above the cranes assigned to the berth, date spans that end before they start, vessel calls naming no berth, vessel call codes entered twice and vessel call entries with no start. Verdict terminal_vessel_call_record_divergent, terminal_vessel_call_record_partial, terminal_vessel_call_record_unverified or terminal_vessel_call_record_consistent. POST /api/terminal-vessel-call-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
