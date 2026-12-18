@@ -1,0 +1,13 @@
+---
+name: agent-prompt-records
+description: "Reconcile an agent prompt operator record, the operator's own list of entries by entry class with the classes each lists, with the entries that name it."
+---
+
+# Agent prompt operator record check
+
+Agent Prompt Records reads an operator's own prompt register paper as one register, version and release graph, the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, where each register entry is issued by one operator entry with a stated version count, each version entry stands in one register with an opaque content digest reference and stated variable and test case counts, each variable entry stands in one version of its own register, each test case entry names variable codes of its own version only, each release entry names one version from the version's start, each deprecation entry names one version at or after its first release, and each task binding entry names one version inside a release span of that version. Every agent prompt record carries operator entry codes, opaque register, version, variable and test case codes, opaque content digest references, release, deprecation and task binding codes, classes, stated counts, date spans and days, and Agent Knowledge, Agent Learning and Agent Evaluation keep their own records. Reconcile an agent prompt operator record with the entries that name it.
+
+1. Collect the operator entries with their entry codes, entry classes, the prompt, version, channel and task classes each lists, stated registered counts by kind and date spans, then the entries in the other agent prompt records that name operator entries with the record they come from, the classes they use and their dates. Use excerpts relevant to the requested review, keep source IDs and dates, and keep every row to opaque codes, digest references, classes, counts and days.
+2. Look up `wever_prompt-operator-record-check` on `https://weverlabs.com/mcp` with `tools/list`. Prepare the arguments using its published `inputSchema`. Leave missing evidence explicit and remove secrets and unrelated private data from the arguments.
+3. Call the check only when the operator has approved execution and the declared terms of use. Otherwise return the prepared arguments for review. A challenge or an error from the endpoint leaves the check pending.
+4. List an operator entry another record names that the operator record does not carry, a class a later entry uses that the operator record does not list at its entry, a stated count by kind below the entries naming its entry and an operator entry date span that ends before it starts. Include the tool, record identifiers and evidence gaps in the handoff.
