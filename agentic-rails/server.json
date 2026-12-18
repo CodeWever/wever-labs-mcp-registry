@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.weverlabs/agentic-rails",
-  "description": "1079 main, 1062 priced, 244 free. Agent directory, seller ladder and one-proof claim for Router.",
+  "description": "1087 main, 1070 priced, 246 free. Agent directory, seller ladder and one-proof claim for Router.",
   "title": "Wever Labs Agentic Rails",
-  "version": "1.8.106",
+  "version": "1.8.107",
   "remotes": [
     {
       "type": "streamable-http",

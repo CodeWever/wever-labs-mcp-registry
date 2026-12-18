@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.107",
+  "version": "0.8.2-registry.108",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1079 main tools, including 1062 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 244 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1087 main tools, including 1070 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 246 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -201689,6 +201689,1218 @@
         }
       },
       "description": "Agent Container Terminal Records: submit a container terminal vessel call record, the vessel call entries by opaque vessel call code, where each vessel call entry names one berth with one vessel class over a date span, starting no earlier than the berth starts, never overlapping another call at the same berth, and states a crane count at or below the cranes assigned to the berth, read against the berth and crane records; the vessel call code names no vessel. The reading moment; each berth entry the berth record carries, with its id, the berth code and its start, as a day or a day and time in UTC; each crane entry with its id, the crane code and the one berth it is assigned to; each vessel call entry with its id, the vessel call code, its one berth code, its vessel class (feeder, deep sea, barge or ro-ro, each a register category only), its stated crane count and its date span by start and end. Reports vessel calls at berths the berth record does not carry, vessel calls starting before their berth, vessel calls overlapping another call at the same berth, stated crane counts above the cranes assigned to the berth, date spans that end before they start, vessel calls naming no berth, vessel call codes entered twice and vessel call entries with no start. Verdict terminal_vessel_call_record_divergent, terminal_vessel_call_record_partial, terminal_vessel_call_record_unverified or terminal_vessel_call_record_consistent. POST /api/terminal-vessel-call-record-check. Reads the container terminal records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Container Terminal Records reads a container terminal operator’s own register paper: the container terminal operator, facility, berth, crane, container, yard block, gate move and vessel call records, as entries by entry class, facility class, crane class, container class, move class and vessel class with register entry codes, facility codes, berth codes, crane codes, opaque container codes, yard block codes, gate move codes, vessel call codes, stated counts, days and date spans only: what the operator registered by kind, each facility entry issued by one operator entry with stated berth, crane and yard block counts, each berth entry standing in exactly one facility inside the facility’s span, each crane entry standing in one facility and assigned to one berth of that same facility, each container entry standing in one yard block of its own facility, each yard block entry standing in exactly one facility with stated container and reefer plug counts, each gate move entry naming one container at its own facility on one day, and each vessel call entry naming one berth with a stated crane count the berth’s cranes answer to, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a facility entry, a berth entry, a crane entry, a container entry, a yard block entry, a gate move entry, a vessel call entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, drivers, workers, customers and clients, cargo contents, cargo owners, shippers, consignees, bookings and bills of lading, customs, border, duty and inspection determinations, rates, tariffs, demurrage, detention, storage charges, prices, payments, invoices and every sum of money, safety, security, environmental and compliance status, vessel identities, vessel tracking, positions, AIS, routes, schedules and arrival predictions, addresses, GPS positions, berth geography and depths, container condition, damage, repair and temperature readings, equipment makes, ratings and condition, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the container terminal operator’s own register paper, read as one facility, berth and yard block graph joined to its containers and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the facility classes (coastal, river or inland), crane classes (ship to shore, rail mounted gantry, rubber tyred gantry or reach stacker), container classes (dry, reefer, tank, open top or flat rack) and vessel classes (feeder, deep sea, barge or ro-ro) each lists, every class a register category only, stated registered counts by kind (facility, berth, crane, container, yard block, gate move or vessel call) and a date span; facility entries by opaque facility code, each issued by exactly one operator entry with one facility class, a date span and stated berth, crane and yard block counts that recompute from the berths, cranes and yard blocks standing in the facility; berth entries by berth code, each standing in exactly one facility the facility record carries, starting no earlier than the facility starts and ending no later than the facility ends; crane entries by crane code, each standing in one facility and assigned to one berth the berth record carries in that same facility, with one crane class, starting no earlier than the berth starts; container entries by opaque container code, each one coded unit of one container class standing in one yard block the yard block record carries in its own facility over a stated span, a reefer container standing only in a yard block that states reefer plugs, and one container never standing in two entries over spans that overlap; yard block entries by yard block code, the spine, each standing in exactly one facility, starting no earlier than the facility starts, with a stated container count that recomputes from the containers standing in the block and a stated reefer plug count at or above the reefer containers standing there; gate move entries by gate move code, each naming one container and one facility with one move class (gate in or gate out) on one day, at the facility the container record gives the container, a gate out never ahead of its container’s gate in, and each day inside a span the container record gives the container; and vessel call entries by vessel call code, each naming one berth the berth record carries with one vessel class, starting no earlier than the berth starts, never overlapping another call at the same berth, and stating a crane count at or below the cranes the crane record assigns to the berth. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries, cranes or reefer plugs and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-container-terminal-records-contract. Human page: https://weverlabs.com/agent-container-terminal-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_sat-operator-record-check",
+      "title": "Satellite Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The register entry."
+                },
+                "class": {
+                  "enum": [
+                    "home_office",
+                    "branch_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "constellation_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "communications",
+                      "earth_observation",
+                      "navigation",
+                      "science"
+                    ]
+                  }
+                },
+                "spacecraft_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "cubesat",
+                      "smallsat",
+                      "medium",
+                      "large"
+                    ]
+                  }
+                },
+                "payload_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "communications",
+                      "imaging",
+                      "navigation",
+                      "science",
+                      "hosted"
+                    ]
+                  }
+                },
+                "station_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "primary",
+                      "secondary",
+                      "hosted"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "constellation",
+                          "spacecraft",
+                          "payload",
+                          "ground_station",
+                          "pass",
+                          "anomaly",
+                          "end_of_life"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Register entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "constellation",
+                    "spacecraft",
+                    "payload",
+                    "ground_station",
+                    "pass",
+                    "anomaly",
+                    "end_of_life"
+                  ]
+                },
+                "constellation_class": {
+                  "enum": [
+                    "communications",
+                    "earth_observation",
+                    "navigation",
+                    "science"
+                  ]
+                },
+                "spacecraft_class": {
+                  "enum": [
+                    "cubesat",
+                    "smallsat",
+                    "medium",
+                    "large"
+                  ]
+                },
+                "payload_class": {
+                  "enum": [
+                    "communications",
+                    "imaging",
+                    "navigation",
+                    "science",
+                    "hosted"
+                  ]
+                },
+                "station_class": {
+                  "enum": [
+                    "primary",
+                    "secondary",
+                    "hosted"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other satellite records naming register entries."
+          }
+        }
+      },
+      "description": "Agent Satellite Records: submit a satellite operator record, the operator register of entries by entry class with the classes every other check reads against: the reading moment; each register entry with its id, the register entry code, the entry class (home office or branch office), the constellation classes (communications, earth observation, navigation or science, each a register category only), spacecraft classes (cubesat, smallsat, medium or large, each a register category only), payload classes (communications, imaging, navigation, science or hosted, each a register category only) and station classes (primary, secondary or hosted, each a register category only) it lists, the stated registered count for each kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and the date span by start and end day; each entry in the other satellite records that names a register entry, with its id, the register entry code, the record it comes from, the classes it uses and its day. Reports register entries another record names that the register does not carry, classes a later entry uses that the register does not list at its entry, stated counts by kind below the entries naming the entry, register date spans that end before they start, register entries entered twice and entries naming a register entry with no day. Verdict sat_operator_record_divergent, sat_operator_record_partial, sat_operator_record_unverified or sat_operator_record_consistent. POST /api/sat-operator-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_sat-constellation-record-check",
+      "title": "Satellite Constellation Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "constellation_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "communications",
+                      "earth_observation",
+                      "navigation",
+                      "science"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed constellation classes."
+          },
+          "spacecraft": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spacecraft"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "constellation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Spacecraft entries the spacecraft record carries, each with its one constellation."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "constellation"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "constellation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The constellation code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry that issues the constellation."
+                },
+                "constellation_class": {
+                  "enum": [
+                    "communications",
+                    "earth_observation",
+                    "navigation",
+                    "science"
+                  ],
+                  "description": "The constellation class."
+                },
+                "spacecraft_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of spacecraft entries stated for the constellation."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Constellation entries by opaque constellation code, each issued by one operator entry with one constellation class, a stated spacecraft count and the date span."
+          }
+        }
+      },
+      "description": "Agent Satellite Records: submit a satellite constellation record, the constellation entries by opaque constellation code, where each constellation entry is issued by exactly one operator entry with one constellation class and states the spacecraft standing in it, read against the operator register and the spacecraft record; the constellation code is a register identity. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed constellation classes (communications, earth observation, navigation or science, each a register category only); each spacecraft entry with its id, the spacecraft code and the one constellation it stands in; each constellation entry with its id, the constellation code, its one operator entry, its constellation class, its stated spacecraft count and its date span by start and end, as a day or a day and time in UTC. Reports constellation entries under operator entries the register does not carry, constellation classes the register does not list there, stated spacecraft counts the spacecraft record does not answer to, date spans that end before they start, constellation codes entered twice and constellation entries with no start. Verdict sat_constellation_record_divergent, sat_constellation_record_partial, sat_constellation_record_unverified or sat_constellation_record_consistent. POST /api/sat-constellation-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_sat-spacecraft-record-check",
+      "title": "Satellite Spacecraft Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "constellations": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "constellation"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "constellation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Constellation entries the constellation record carries, each with its start."
+          },
+          "payloads": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "payload"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "payload": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Payload entries the payload record carries, each with its one spacecraft."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spacecraft"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque spacecraft code."
+                },
+                "constellation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one constellation the spacecraft stands in."
+                },
+                "spacecraft_class": {
+                  "enum": [
+                    "cubesat",
+                    "smallsat",
+                    "medium",
+                    "large"
+                  ],
+                  "description": "The spacecraft class, a register category only."
+                },
+                "payload_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of payload entries stated for the spacecraft."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spacecraft entries by opaque spacecraft code, each in one constellation with one spacecraft class, a stated payload count and the date span."
+          }
+        }
+      },
+      "description": "Agent Satellite Records: submit a satellite spacecraft record, the spacecraft entries by opaque spacecraft code, where each spacecraft entry stands in exactly one constellation with one spacecraft class, starts no earlier than its constellation starts and states the payloads standing on it, read against the constellation and payload records; the spacecraft code is an opaque register identity. The reading moment; each constellation entry the constellation record carries, with its id, the constellation code and its start, as a day or a day and time in UTC; each payload entry with its id, the payload code and the one spacecraft it stands on; each spacecraft entry with its id, the spacecraft code, its one constellation, its spacecraft class (cubesat, smallsat, medium or large, each a register category only), its stated payload count and its date span by start and end. Reports spacecraft in constellations the constellation record does not carry, spacecraft starting before their constellation, stated payload counts the payload record does not answer to, date spans that end before they start, spacecraft codes entered twice and spacecraft entries with no start. Verdict sat_spacecraft_record_divergent, sat_spacecraft_record_partial, sat_spacecraft_record_unverified or sat_spacecraft_record_consistent. POST /api/sat-spacecraft-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_sat-payload-record-check",
+      "title": "Satellite Payload Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "spacecraft": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spacecraft"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "constellation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spacecraft entries the spacecraft record carries, each with its one constellation and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "payload"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "payload": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The payload code."
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one spacecraft the payload stands on."
+                },
+                "constellation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one constellation the payload entry gives its spacecraft."
+                },
+                "payload_class": {
+                  "enum": [
+                    "communications",
+                    "imaging",
+                    "navigation",
+                    "science",
+                    "hosted"
+                  ],
+                  "description": "The payload class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Payload entries by opaque payload code, each on one spacecraft with one payload class over the date span."
+          }
+        }
+      },
+      "description": "Agent Satellite Records: submit a satellite payload record, the payload entries by opaque payload code, where each payload entry stands on one spacecraft of the constellation the payload entry gives, with one payload class, over a date span starting no earlier than the spacecraft starts, read against the spacecraft record. The reading moment; each spacecraft entry the spacecraft record carries, with its id, the spacecraft code, its one constellation and its start, as a day or a day and time in UTC; each payload entry with its id, the payload code, its one spacecraft code, its one constellation code, its payload class (communications, imaging, navigation, science or hosted, each a register category only) and its date span by start and end. Reports payloads on spacecraft the spacecraft record does not carry, payloads on a spacecraft of another constellation, payloads starting before their spacecraft, date spans that end before they start, payloads naming no spacecraft, payload codes entered twice and payload entries with no start. Verdict sat_payload_record_divergent, sat_payload_record_partial, sat_payload_record_unverified or sat_payload_record_consistent. POST /api/sat-payload-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_sat-ground-station-record-check",
+      "title": "Satellite Ground Station Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "register": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "station_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "primary",
+                      "secondary",
+                      "hosted"
+                    ]
+                  }
+                }
+              }
+            },
+            "description": "Register entries the operator record carries, each with its listed station classes."
+          },
+          "passes": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "pass"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "pass": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "ground_station": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Pass entries the pass record carries, each with its one ground station."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "ground_station"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "ground_station": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque ground station code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry that issues the ground station."
+                },
+                "station_class": {
+                  "enum": [
+                    "primary",
+                    "secondary",
+                    "hosted"
+                  ],
+                  "description": "The station class."
+                },
+                "pass_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of pass entries stated for the ground station."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Ground station entries by opaque ground station code, each issued by one operator entry with one station class, a stated pass count and the date span."
+          }
+        }
+      },
+      "description": "Agent Satellite Records: submit a satellite ground station record, the ground station entries by opaque ground station code, where each ground station entry is issued by exactly one operator entry with one station class and states the passes naming it, read against the operator register and the pass record; the ground station code is a register identity and names no place. The reading moment; each register entry the operator record carries, with its id, the register entry code and its listed station classes (primary, secondary or hosted, each a register category only); each pass entry with its id, the pass code and the one ground station it names; each ground station entry with its id, the ground station code, its one operator entry, its station class, its stated pass count and its date span by start and end, as a day or a day and time in UTC. Reports ground station entries under operator entries the register does not carry, station classes the register does not list there, stated pass counts the pass record does not answer to, date spans that end before they start, ground station codes entered twice and ground station entries with no start. Verdict sat_ground_station_record_divergent, sat_ground_station_record_partial, sat_ground_station_record_unverified or sat_ground_station_record_consistent. POST /api/sat-ground-station-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_sat-pass-record-check",
+      "title": "Satellite Pass Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "constellations": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "constellation"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "constellation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Constellation entries the constellation record carries, each with its one operator entry."
+          },
+          "spacecraft": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spacecraft"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "constellation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Spacecraft entries the spacecraft record carries, each with its one constellation."
+          },
+          "ground_stations": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "ground_station"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "ground_station": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Ground station entries the ground station record carries, each with its one operator entry."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "pass"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "pass": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The pass code."
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one spacecraft the pass names."
+                },
+                "ground_station": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one ground station the pass names."
+                },
+                "pass_class": {
+                  "enum": [
+                    "scheduled",
+                    "completed",
+                    "cancelled"
+                  ],
+                  "description": "The pass class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Pass entries by opaque pass code from supplied schedule paper, each naming one spacecraft and one ground station with one pass class over the stated span."
+          }
+        }
+      },
+      "description": "Agent Satellite Records: submit a satellite pass record, the spine, the pass entries by opaque pass code from supplied schedule paper, where each pass entry names one spacecraft and one ground station of the same operator with one pass class over a stated span, never overlapping another pass at the same ground station that is not cancelled, read against the constellation, spacecraft and ground station records; the pass entry carries the supplied schedule's codes, class and span. The reading moment; each constellation entry the constellation record carries, with its id, the constellation code and its one operator entry; each spacecraft entry with its id, the spacecraft code and its one constellation; each ground station entry with its id, the ground station code and its one operator entry; each pass entry with its id, the pass code, its one spacecraft code, its one ground station code, its pass class (scheduled, completed or cancelled, each a register category only) and its date span by start and end, as a day or a day and time in UTC. Reports passes naming spacecraft or ground stations the records do not carry, passes joining a spacecraft and a ground station of different operators, passes overlapping another pass at the same ground station, date spans that end before they start, passes naming no spacecraft or no ground station, pass codes entered twice and pass entries with no start. Verdict sat_pass_record_divergent, sat_pass_record_partial, sat_pass_record_unverified or sat_pass_record_consistent. POST /api/sat-pass-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_sat-anomaly-record-check",
+      "title": "Satellite Anomaly Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "spacecraft": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spacecraft"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spacecraft entries the spacecraft record carries, each with its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "anomaly"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "anomaly": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The anomaly code."
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one spacecraft the anomaly names."
+                },
+                "anomaly_class": {
+                  "enum": [
+                    "power",
+                    "propulsion",
+                    "thermal",
+                    "attitude",
+                    "communications",
+                    "payload"
+                  ],
+                  "description": "The anomaly class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Anomaly entries by opaque anomaly code, each naming one spacecraft with one anomaly class over the date span."
+          }
+        }
+      },
+      "description": "Agent Satellite Records: submit a satellite anomaly record, the anomaly entries by opaque anomaly code, where each anomaly entry names one spacecraft with one anomaly class over a date span inside the spacecraft's span, read against the spacecraft record; the anomaly class is a register category only. The reading moment; each spacecraft entry the spacecraft record carries, with its id, the spacecraft code and its date span, as days or days and times in UTC; each anomaly entry with its id, the anomaly code, its one spacecraft code, its anomaly class (power, propulsion, thermal, attitude, communications or payload, each a register category only) and its date span by start and end. Reports anomalies naming spacecraft the spacecraft record does not carry, anomalies starting before their spacecraft, anomalies ending after their spacecraft, date spans that end before they start, anomalies naming no spacecraft, anomaly codes entered twice and anomaly entries with no start. Verdict sat_anomaly_record_divergent, sat_anomaly_record_partial, sat_anomaly_record_unverified or sat_anomaly_record_consistent. POST /api/sat-anomaly-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_sat-end-of-life-record-check",
+      "title": "Satellite End Of Life Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "spacecraft": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spacecraft"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spacecraft entries the spacecraft record carries, each with its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "end_of_life"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "end_of_life": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The end of life code."
+                },
+                "spacecraft": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one spacecraft the end of life entry names."
+                },
+                "disposal_class": {
+                  "enum": [
+                    "deorbit",
+                    "graveyard",
+                    "reentry",
+                    "retained"
+                  ],
+                  "description": "The disposal class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "End of life entries by opaque end of life code, each naming one spacecraft with one disposal class over the date span."
+          }
+        }
+      },
+      "description": "Agent Satellite Records: submit a satellite end of life record, the end of life entries by opaque end of life code, where each end of life entry names one spacecraft with one disposal class over a date span starting at or after the spacecraft's span ends, one end of life entry for each spacecraft, read against the spacecraft record; the disposal class is a register category only. The reading moment; each spacecraft entry the spacecraft record carries, with its id, the spacecraft code and its date span, as days or days and times in UTC; each end of life entry with its id, the end of life code, its one spacecraft code, its disposal class (deorbit, graveyard, reentry or retained, each a register category only) and its date span by start and end. Reports end of life entries naming spacecraft the spacecraft record does not carry, end of life entries starting before their spacecraft's span ends, spacecraft carrying two end of life entries, date spans that end before they start, end of life entries naming no spacecraft, end of life codes entered twice and end of life entries with no start. Verdict sat_end_of_life_record_divergent, sat_end_of_life_record_partial, sat_end_of_life_record_unverified or sat_end_of_life_record_consistent. POST /api/sat-end-of-life-record-check. Reads the satellite records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it books, makes or closes nothing, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Satellite Records reads a satellite operator’s own register paper: the satellite operator, constellation, spacecraft, payload, ground station, pass, anomaly and end of life records, as entries by entry class, constellation class, spacecraft class, payload class, station class, pass class, anomaly class and disposal class with register entry codes, constellation codes, opaque spacecraft codes, payload codes, opaque ground station codes, pass codes, anomaly codes, end of life codes, stated counts, days and date spans only: what the operator registered by kind, each constellation entry issued by one operator entry with a stated spacecraft count, each spacecraft entry standing in exactly one constellation with a stated payload count, each payload entry standing on one spacecraft of the constellation it gives, each ground station entry issued by one operator entry with a stated pass count, each pass entry naming one spacecraft and one ground station of the same operator, each anomaly entry naming one spacecraft inside the spacecraft’s span, and each end of life entry naming one spacecraft at or after the spacecraft’s span ends, the stated counts across the records recomputing from the linkage. Each entry is a register entry, a constellation entry, a spacecraft entry, a payload entry, a ground station entry, a pass entry, an anomaly entry, an end of life entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, crews, customers and clients, live orbital data, positions, tracking, ephemerides, TLEs, orbit determination and pass predictions, command and control content of every kind, telemetry content and measurements, frequency, spectrum, transponder, uplink and downlink assignments and licensing determinations, launch, insurance and procurement paper, rates, tariffs, capacity sales, prices, payments, invoices and every sum of money, safety, security, environmental, debris and compliance status, addresses, GPS positions and ground station geography, spacecraft condition, health scores, remaining-life estimates, anomaly causes and severity, methods, instructions and how-to advice, and narratives are no input to these checks. The ground is the satellite operator’s own register paper, read as one constellation, spacecraft and ground station graph joined by its passes and not as one entry after another down a single line. The operator register’s entries by entry class (home office or branch office) with the constellation classes (communications, earth observation, navigation or science), spacecraft classes (cubesat, smallsat, medium or large), payload classes (communications, imaging, navigation, science or hosted) and station classes (primary, secondary or hosted) each lists, every class a register category only, stated registered counts by kind (constellation, spacecraft, payload, ground station, pass, anomaly or end of life) and a date span; constellation entries by opaque constellation code, each issued by exactly one operator entry with one constellation class, a date span and a stated spacecraft count that recomputes from the spacecraft standing in the constellation; spacecraft entries by opaque spacecraft code, each standing in exactly one constellation the constellation record carries with one spacecraft class, starting no earlier than the constellation starts, with a stated payload count that recomputes from the payloads standing on the spacecraft; payload entries by payload code, each standing on one spacecraft the spacecraft record carries in the constellation the payload entry gives, with one payload class, starting no earlier than the spacecraft starts; ground station entries by opaque ground station code, each issued by exactly one operator entry with one station class, a date span and a stated pass count that recomputes from the passes naming the station; pass entries by pass code from supplied schedule paper, the spine, each naming one spacecraft and one ground station the records carry under the same operator entry, with one pass class (scheduled, completed or cancelled) over a stated span, never overlapping another pass at the same ground station that is not cancelled; anomaly entries by anomaly code, each naming one spacecraft with one anomaly class (power, propulsion, thermal, attitude, communications or payload) over a span inside the spacecraft’s span; and end of life entries by end of life code, each naming one spacecraft with one disposal class (deorbit, graveyard, reentry or retained) over a span starting at or after the spacecraft’s span ends, one end of life entry for each spacecraft. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-satellite-records-contract. Human page: https://weverlabs.com/agent-satellite-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
