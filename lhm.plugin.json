@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.109",
+  "version": "0.8.2-registry.110",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1095 main tools, including 1078 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 248 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1103 main tools, including 1086 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 250 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -204124,6 +204124,1317 @@
         }
       },
       "description": "Agent Prompt Records: submit an agent prompt task binding record, the task binding entries by opaque task binding code, where each task binding entry names one version with one task class over a date span inside a release span of that version, read against the version and release records; the task class is a register category only. The reading moment; each version entry the version record carries, with its id and the version code; each release entry with its id, the release code, its one version code and its date span, as days or days and times in UTC; each task binding entry with its id, the task binding code, its one version code, its task class (drafting, classification, extraction, summarization, routing or review, each a register category only) and its date span by start and end. Reports task bindings naming versions the version record does not carry, task bindings naming versions the release record gives no release, task binding spans outside every release span of their version, date spans that end before they start, task bindings naming no version, task binding codes entered twice and task binding entries with no start. Verdict prompt_task_binding_record_divergent, prompt_task_binding_record_partial, prompt_task_binding_record_unverified or prompt_task_binding_record_consistent. POST /api/prompt-task-binding-record-check. Reads the agent prompt records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it runs, changes or publishes no prompt, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Prompt Records reads an operator’s own prompt register paper: the agent prompt operator, register, version, variable, test case, release, deprecation and task binding records, as entries by entry class, prompt class, version class, variable class, requirement class, test case class, channel class, deprecation class and task class with operator entry codes, opaque register codes, opaque version codes, opaque content digest references, opaque variable codes, opaque test case codes, release codes, deprecation codes, task binding codes, stated counts, days and date spans only: what the operator registered by kind, each register entry issued by one operator entry with one prompt class and a stated version count, each version entry standing in exactly one register with a stated variable count and a stated test case count, each variable entry standing in one version of the register it gives, each test case entry standing in one version and naming variable codes of that version only, each release entry naming one version from the version’s start, each deprecation entry naming one version at or after the version’s first release starts, and each task binding entry naming one version inside a release span of that version, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a register entry, a version entry, a variable entry, a test case entry, a release entry, a deprecation entry, a task binding entry, a class, a date span, a day, an opaque content digest reference or a stated count, and no entry holds a person’s name, a named party, an address or a place. Prompt text and prompt content in any form, system prompt content, instructions and embedded examples, variable names and default values, test case inputs, expected outputs, results, pass or fail marks and scores, model outputs, completions and transcripts, secrets, credentials, keys and tokens, evaluation scoring and quality findings, learning and lesson records, knowledge entries and sources, control, approval, firewall and limit policy, people of every kind, authors, reviewers and customers, rates, prices, payments, invoices and every sum of money, safety, security and compliance status, and narratives are no input to these checks. The ground is the operator’s own prompt register paper, read as one register, version and release graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the prompt classes (system, task, workflow or support), version classes (draft, candidate or stable), channel classes (internal, staged or general) and task classes (drafting, classification, extraction, summarization, routing or review) each lists, every class a register category only, stated registered counts by kind (register, version, variable, test case, release, deprecation or task binding) and a date span; register entries by opaque register code, each issued by exactly one operator entry with one prompt class, a date span and a stated version count that recomputes from the versions standing in the register; version entries by opaque version code, the spine, each standing in exactly one register the register record carries with one version class and an opaque content digest reference, starting no earlier than the register starts, with a stated variable count and a stated test case count that recompute from the variables and test cases standing in the version; variable entries by opaque variable code, each standing in one version the version record carries in the register the variable entry gives, with one variable class (text, number, boolean, list or record) and one requirement class (required or optional); test case entries by opaque test case code, each standing in one version the version record carries with one test case class (standard, boundary, missing variable or long input), naming variable codes of that same version only; release entries by release code, each naming one version with one channel class over a stated span starting no earlier than the version starts, never overlapping another release of that version on the same channel; deprecation entries by deprecation code, each naming one version with one deprecation class (superseded, retired or withdrawn) over a span starting at or after the version’s first release starts, one deprecation entry for each version; and task binding entries by task binding code, each naming one version with one task class over a span inside a release span of that version. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count is a whole number of entries and never a sum of money or a reading. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-prompt-records-contract. Human page: https://weverlabs.com/agent-prompt-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_flooring-operator-record-check",
+      "title": "Flooring Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "home_office",
+                    "branch_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "covering_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "hardwood",
+                      "laminate",
+                      "vinyl",
+                      "tile",
+                      "stone",
+                      "carpet"
+                    ]
+                  }
+                },
+                "underlay_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "foam",
+                      "cork",
+                      "felt",
+                      "rubber",
+                      "combined"
+                    ]
+                  }
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "cleaning",
+                      "polishing",
+                      "resealing",
+                      "recoating",
+                      "patching"
+                    ]
+                  }
+                },
+                "visit_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "zone",
+                      "covering",
+                      "underlay",
+                      "installation",
+                      "maintenance"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "visit",
+                          "site",
+                          "zone",
+                          "covering",
+                          "underlay",
+                          "installation",
+                          "maintenance"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "visit",
+                    "site",
+                    "zone",
+                    "covering",
+                    "underlay",
+                    "installation",
+                    "maintenance"
+                  ]
+                },
+                "covering_class": {
+                  "enum": [
+                    "hardwood",
+                    "laminate",
+                    "vinyl",
+                    "tile",
+                    "stone",
+                    "carpet"
+                  ]
+                },
+                "underlay_class": {
+                  "enum": [
+                    "foam",
+                    "cork",
+                    "felt",
+                    "rubber",
+                    "combined"
+                  ]
+                },
+                "service_class": {
+                  "enum": [
+                    "cleaning",
+                    "polishing",
+                    "resealing",
+                    "recoating",
+                    "patching"
+                  ]
+                },
+                "visit_class": {
+                  "enum": [
+                    "zone",
+                    "covering",
+                    "underlay",
+                    "installation",
+                    "maintenance"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other flooring records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Flooring Records: submit a flooring operator record, the operator's own list of operator entries by entry class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the entry class (home office or branch office), the covering classes (hardwood, laminate, vinyl, tile, stone or carpet, each a register category only), underlay classes (foam, cork, felt, rubber or combined, each a register category only), service classes (cleaning, polishing, resealing, recoating or patching, each a register category only) and visit classes (zone, covering, underlay, installation or maintenance, each a register category only) it lists, the stated registered count for each kind (visit, site, zone, covering, underlay, installation or maintenance) and the date span by start and end day; each entry in the other flooring records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no day. Verdict flooring_operator_record_divergent, flooring_operator_record_partial, flooring_operator_record_unverified or flooring_operator_record_consistent. POST /api/flooring-operator-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_flooring-visit-record-check",
+      "title": "Flooring Visit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Site entries the site record carries."
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Zone entries the zone record carries, each with its one site."
+          },
+          "coverings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "covering"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "covering": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Covering entries the covering record carries, each with its one zone."
+          },
+          "underlays": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "underlay"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "underlay": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Underlay entries the underlay record carries, each with its one zone."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one site the visit names."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The zone the visit names, where it names one."
+                },
+                "covering": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The covering the visit names, where it names one."
+                },
+                "underlay": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The underlay the visit names, where it names one."
+                },
+                "visit_class": {
+                  "enum": [
+                    "zone",
+                    "covering",
+                    "underlay",
+                    "installation",
+                    "maintenance"
+                  ],
+                  "description": "The visit class, a register category only, one of the kinds a visit serves."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 25,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Visit entries by visit code, each naming one site, at most one zone and at most one covering or underlay, with one visit class and the span."
+          }
+        }
+      },
+      "description": "Agent Flooring Records: submit a flooring visit record, the spine, the visit entries by visit code, where each visit names one site, at most one zone of that site and at most one covering or underlay of that zone, with one visit class that agrees with what it names, read against the site, zone, covering and underlay records: a zone visit names no covering or underlay, a covering or underlay visit names the zone it stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering. The reading moment; each site entry the site record carries, with its id and the site code; each zone entry with its id, the zone code and its one site; each covering and underlay entry with its id, its code and its one zone; each visit entry with its id, the visit code, its site, its zone, its covering or underlay, its visit class (zone, covering, underlay, installation or maintenance, each a register category only) and its span by start and end, as a day or a day and time in UTC. Reports visits at sites the site record does not carry, zones the zone record does not carry at the visit's site, coverings or underlays the records do not carry in the visit's zone, visit classes that disagree with what the visit names, spans that end before they start, visit codes entered twice, visits with no start and visits naming a covering or underlay with no zone. Verdict flooring_visit_record_divergent, flooring_visit_record_partial, flooring_visit_record_unverified or flooring_visit_record_consistent. POST /api/flooring-visit-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_flooring-site-record-check",
+      "title": "Flooring Site Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries."
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "covering_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "underlay_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Zone entries the zone record carries, each with its one site and its stated covering and underlay counts."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the site stands under."
+                },
+                "zone_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of zone entries registered at the site."
+                },
+                "covering_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of covering entries registered in the site’s zones."
+                },
+                "underlay_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of underlay entries registered in the site’s zones."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Site entries by opaque site code, each under one operator entry with stated registered zone, covering and underlay totals and the date span."
+          }
+        }
+      },
+      "description": "Agent Flooring Records: submit a flooring site record, the site entries by opaque site code, where each site entry stands under exactly one operator entry with stated registered zone, covering and underlay totals, read against the operator record and the zone record; the totals are registered entry counts. The reading moment; each operator entry the operator record carries, with its id and the operator entry code; each zone entry with its id, the zone code, its one site and its stated covering and underlay counts; each site entry with its id, the site code, its one operator entry, its stated zone, covering and underlay totals and its date span by start and end day. Reports site entries under operator entries the operator record does not carry, stated zone totals the zones standing at the site do not answer to, stated covering or underlay totals the counts of the site's zones do not answer to, date spans that end before they start, site codes entered twice and site entries with no start. Verdict flooring_site_record_divergent, flooring_site_record_partial, flooring_site_record_unverified or flooring_site_record_consistent. POST /api/flooring-site-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_flooring-zone-record-check",
+      "title": "Flooring Zone Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sites": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Site entries the site record carries, each with its start."
+          },
+          "coverings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "covering"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "covering": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Covering entries the covering record carries, each with its one zone."
+          },
+          "underlays": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "underlay"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "underlay": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Underlay entries the underlay record carries, each with its one zone."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The zone code."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one site the zone stands in."
+                },
+                "covering_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of covering entries stated for the zone."
+                },
+                "underlay_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of underlay entries stated for the zone."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Zone entries by opaque zone code, each in one site with stated covering and underlay counts and the date span."
+          }
+        }
+      },
+      "description": "Agent Flooring Records: submit a flooring zone record, the zone entries by opaque zone code, where each zone stands in exactly one site from the site's start with no class and holds coverings and underlays only, with stated covering and underlay counts, read against the site, covering and underlay records; the zone code is a register identity. The reading moment; each site entry the site record carries, with its id, the site code and its start day; each covering and underlay entry with its id, its code and its one zone; each zone entry with its id, the zone code, its one site, its stated covering and underlay counts and its date span by start and end day. Reports zones in sites the site record does not carry, zones starting before their site, stated covering or underlay counts the covering and underlay records do not answer to, date spans that end before they start, zone codes entered twice and zone entries with no start. Verdict flooring_zone_record_divergent, flooring_zone_record_partial, flooring_zone_record_unverified or flooring_zone_record_consistent. POST /api/flooring-zone-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_flooring-covering-record-check",
+      "title": "Flooring Covering Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Zone entries the zone record carries, each with its one site and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "covering"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "covering": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The covering code."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one zone the covering stands in."
+                },
+                "covering_class": {
+                  "enum": [
+                    "hardwood",
+                    "laminate",
+                    "vinyl",
+                    "tile",
+                    "stone",
+                    "carpet"
+                  ],
+                  "description": "The covering class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Covering entries by opaque covering code, each in one zone with one covering class and the date span."
+          }
+        }
+      },
+      "description": "Agent Flooring Records: submit a flooring covering record, the covering entries by opaque covering code, where each covering stands in exactly one zone from the zone's start with one covering class, read against the zone record; the covering class is a register category only. The reading moment; each zone entry the zone record carries, with its id, the zone code, its one site and its start day; each covering entry with its id, the covering code, its one zone, its covering class (hardwood, laminate, vinyl, tile, stone or carpet, each a register category only) and its date span by start and end day. Reports coverings in zones the zone record does not carry, covering codes claimed in more than one zone, coverings starting before their zone, date spans that end before they start, covering codes entered twice and covering entries with no start. Verdict flooring_covering_record_divergent, flooring_covering_record_partial, flooring_covering_record_unverified or flooring_covering_record_consistent. POST /api/flooring-covering-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_flooring-underlay-record-check",
+      "title": "Flooring Underlay Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Zone entries the zone record carries, each with its one site and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "underlay"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "underlay": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The underlay code."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one zone the underlay stands in."
+                },
+                "underlay_class": {
+                  "enum": [
+                    "foam",
+                    "cork",
+                    "felt",
+                    "rubber",
+                    "combined"
+                  ],
+                  "description": "The underlay class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Underlay entries by opaque underlay code, each in one zone with one underlay class and the date span."
+          }
+        }
+      },
+      "description": "Agent Flooring Records: submit a flooring underlay record, the underlay entries by opaque underlay code, where each underlay stands in exactly one zone from the zone's start with one underlay class, read against the zone record; the underlay class is a register category only. The reading moment; each zone entry the zone record carries, with its id, the zone code, its one site and its start day; each underlay entry with its id, the underlay code, its one zone, its underlay class (foam, cork, felt, rubber or combined, each a register category only) and its date span by start and end day. Reports underlays in zones the zone record does not carry, underlay codes claimed in more than one zone, underlays starting before their zone, date spans that end before they start, underlay codes entered twice and underlay entries with no start. Verdict flooring_underlay_record_divergent, flooring_underlay_record_partial, flooring_underlay_record_unverified or flooring_underlay_record_consistent. POST /api/flooring-underlay-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_flooring-installation-record-check",
+      "title": "Flooring Installation Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "coverings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "covering"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "covering": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Covering entries the covering record carries, each with its one zone."
+          },
+          "underlays": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "underlay"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "underlay": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Underlay entries the underlay record carries, each with its one zone."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "installation"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "installation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The installation code."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one zone the installation names."
+                },
+                "kind": {
+                  "enum": [
+                    "covering",
+                    "underlay"
+                  ],
+                  "description": "The kind the installation names: a covering or an underlay."
+                },
+                "code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one covering or underlay code the installation names."
+                },
+                "replaced_code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The code of the same kind in the same zone the installation replaces, where it states one."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Installation entries by installation code, each naming one covering or underlay code and its zone, the replaced code where stated and the date span."
+          }
+        }
+      },
+      "description": "Agent Flooring Records: submit a flooring installation record, the installation entries by installation code, where each installation names exactly one covering or underlay code by its kind and the zone that code stands in, and a replaced code where stated is of the same kind in the same zone, read against the covering and underlay records; the entry is register paper only. The reading moment; each covering and underlay entry the covering and underlay records carry, with its id, its code and its one zone; each installation entry with its id, the installation code, its zone, its kind (covering or underlay), the code it names, the replaced code where it states one and its date span by start and end day. Reports installations naming codes the record of their kind does not carry, installations naming a zone other than the one their code stands in, replaced codes of another kind or in another zone, date spans that end before they start, installation codes entered twice, installation entries with no start and installations naming their own code as the replaced code. Verdict flooring_installation_record_divergent, flooring_installation_record_partial, flooring_installation_record_unverified or flooring_installation_record_consistent. POST /api/flooring-installation-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_flooring-maintenance-record-check",
+      "title": "Flooring Maintenance Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "zones": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "zone"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Zone entries the zone record carries, each with its one site."
+          },
+          "coverings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "covering"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "covering": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Covering entries the covering record carries, each with its one zone."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "maintenance"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "maintenance": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The maintenance code."
+                },
+                "zone": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one zone the maintenance entry names, or the zone of its covering."
+                },
+                "covering": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one covering the maintenance entry names, where it names one."
+                },
+                "service_class": {
+                  "enum": [
+                    "cleaning",
+                    "polishing",
+                    "resealing",
+                    "recoating",
+                    "patching"
+                  ],
+                  "description": "The service class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance entries by maintenance code, each naming one zone or one covering with one service class over the stated span."
+          }
+        }
+      },
+      "description": "Agent Flooring Records: submit a flooring maintenance record, the maintenance entries by maintenance code, where each entry names exactly one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class, read against the zone and covering records; the service class is a register category only. The reading moment; each zone entry the zone record carries, with its id, the zone code and its one site; each covering entry with its id, the covering code and its one zone; each maintenance entry with its id, the maintenance code, its zone, its covering where it names one, its service class (cleaning, polishing, resealing, recoating or patching, each a register category only) and its date span by start and end day. Reports entries naming zones the zone record does not carry, coverings the covering record does not carry in the named zone, entries for one zone or covering and one service class with overlapping spans, date spans that end before they start, maintenance codes entered twice, entries with no start and entries naming no zone. Verdict flooring_maintenance_record_divergent, flooring_maintenance_record_partial, flooring_maintenance_record_unverified or flooring_maintenance_record_consistent. POST /api/flooring-maintenance-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
