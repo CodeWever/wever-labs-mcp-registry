@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.110",
+  "version": "0.8.2-registry.111",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1103 main tools, including 1086 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 250 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1111 main tools, including 1094 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 252 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -205435,6 +205435,1262 @@
         }
       },
       "description": "Agent Flooring Records: submit a flooring maintenance record, the maintenance entries by maintenance code, where each entry names exactly one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class, read against the zone and covering records; the service class is a register category only. The reading moment; each zone entry the zone record carries, with its id, the zone code and its one site; each covering entry with its id, the covering code and its one zone; each maintenance entry with its id, the maintenance code, its zone, its covering where it names one, its service class (cleaning, polishing, resealing, recoating or patching, each a register category only) and its date span by start and end day. Reports entries naming zones the zone record does not carry, coverings the covering record does not carry in the named zone, entries for one zone or covering and one service class with overlapping spans, date spans that end before they start, maintenance codes entered twice, entries with no start and entries naming no zone. Verdict flooring_maintenance_record_divergent, flooring_maintenance_record_partial, flooring_maintenance_record_unverified or flooring_maintenance_record_consistent. POST /api/flooring-maintenance-record-check. Reads the flooring records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules, inspects or directs no work, moves no money and contacts no agency, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Flooring Records reads a flooring operator’s own register paper: the flooring operator, visit, site, zone, covering, underlay, installation and maintenance records, as entries by entry class, covering class, underlay class, service class and visit class with operator entry codes, opaque site, zone, covering and underlay codes, visit, installation and maintenance codes, stated counts and totals, days and date spans only: what the operator registered by kind, each site under one operator entry with stated zone, covering and underlay totals, each zone standing in exactly one site with stated covering and underlay counts and holding coverings and underlays only, each covering and each underlay standing in exactly one zone with one class, each installation naming one covering or underlay code and its zone and replacing only a code of the same kind in the same zone, each maintenance entry naming one zone or one covering of that zone with one service class over a stated span, and each visit naming one site, at most one zone and at most one covering or underlay of that zone with a visit class that agrees with what it names, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a visit entry, a site entry, a zone entry, a covering entry, an underlay entry, an installation entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. People of every kind, customers, licenses, permits and credentials, addresses, room names and premises descriptions, dimensions, measurements, square footage, takeoffs and quantities of material, moisture, condition, damage and inspection findings, product brands, species, grades and material specifications beyond the class labels, methods, how-to steps and installation instructions, quotes, prices, payments, invoices, warranty paper and every sum of money, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own flooring register paper, read as one site, zone, covering and underlay graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the covering classes (hardwood, laminate, vinyl, tile, stone or carpet), underlay classes (foam, cork, felt, rubber or combined), service classes (cleaning, polishing, resealing, recoating or patching) and visit classes (zone, covering, underlay, installation or maintenance) each lists, every class a register category only, stated registered counts by kind (visit, site, zone, covering, underlay, installation or maintenance) and a date span; visit entries by visit code, the spine, each naming one site the site record carries, at most one zone of that site, and at most one covering or underlay of that zone, with one visit class that agrees with what the visit names: a zone visit names a zone and no covering or underlay, a covering visit names the zone its covering stands in, an underlay visit names the zone its underlay stands in, an installation visit names one covering or underlay, and a maintenance visit names a zone or a covering; site entries by opaque site code, each under exactly one operator entry with stated registered zone, covering and underlay totals that recompute from the zones standing at the site; zone entries by opaque zone code, each standing in exactly one site from the site’s start with no class, holding coverings and underlays only, with stated covering and underlay counts that recompute from the coverings and underlays standing in the zone; covering entries by opaque covering code and underlay entries by opaque underlay code, each standing in exactly one zone from the zone’s start with one class; installation entries by installation code, each naming one covering or underlay code and the zone it stands in, and a replaced code where stated of the same kind in the same zone; and maintenance entries by maintenance code, each naming one zone, or one covering and the zone it stands in, with one service class over a stated span, never overlapping another entry for the same zone or covering and service class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-flooring-records-contract. Human page: https://weverlabs.com/agent-flooring-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_library-operator-record-check",
+      "title": "Library Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "home_office",
+                    "branch_office"
+                  ],
+                  "description": "The entry class."
+                },
+                "collection_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "general",
+                      "reference",
+                      "children",
+                      "local_history",
+                      "media"
+                    ]
+                  }
+                },
+                "format_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "book",
+                      "serial",
+                      "media",
+                      "map",
+                      "score"
+                    ]
+                  }
+                },
+                "status_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "active",
+                      "withdrawn",
+                      "transferred"
+                    ]
+                  }
+                },
+                "scheme_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "dewey",
+                      "library_of_congress",
+                      "local"
+                    ]
+                  }
+                },
+                "preservation_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "binding",
+                      "enclosure",
+                      "storage",
+                      "digitization"
+                    ]
+                  }
+                },
+                "program_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "reading",
+                      "lecture",
+                      "workshop",
+                      "exhibition",
+                      "meeting"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "branch",
+                          "collection",
+                          "catalog",
+                          "holding",
+                          "circulation",
+                          "preservation",
+                          "program"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by entry class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "branch",
+                    "collection",
+                    "catalog",
+                    "holding",
+                    "circulation",
+                    "preservation",
+                    "program"
+                  ]
+                },
+                "collection_class": {
+                  "enum": [
+                    "general",
+                    "reference",
+                    "children",
+                    "local_history",
+                    "media"
+                  ]
+                },
+                "format_class": {
+                  "enum": [
+                    "book",
+                    "serial",
+                    "media",
+                    "map",
+                    "score"
+                  ]
+                },
+                "status_class": {
+                  "enum": [
+                    "active",
+                    "withdrawn",
+                    "transferred"
+                  ]
+                },
+                "scheme_class": {
+                  "enum": [
+                    "dewey",
+                    "library_of_congress",
+                    "local"
+                  ]
+                },
+                "preservation_class": {
+                  "enum": [
+                    "binding",
+                    "enclosure",
+                    "storage",
+                    "digitization"
+                  ]
+                },
+                "program_class": {
+                  "enum": [
+                    "reading",
+                    "lecture",
+                    "workshop",
+                    "exhibition",
+                    "meeting"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other library records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Library System Records: submit a library operator record, the operator's own list of operator entries by entry class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the entry class (home office or branch office), the collection classes (general, reference, children, local history or media, each a register category only), format classes (book, serial, media, map or score, each a register category only), status classes (active, withdrawn or transferred, each a register category only), scheme classes (dewey, library of congress or local, each a register category only), preservation classes (binding, enclosure, storage or digitization, each a register category only) and program classes (reading, lecture, workshop, exhibition or meeting, each a register category only) it lists, the stated registered count for each kind (branch, collection, catalog, holding, circulation, preservation or program) and the date span by start and end day; each entry in the other library records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no day. Verdict library_operator_record_divergent, library_operator_record_partial, library_operator_record_unverified or library_operator_record_consistent. POST /api/library-operator-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_library-branch-record-check",
+      "title": "Library Branch Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries."
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "holding_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its one branch and its stated holding count."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "branch"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The branch code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the branch stands under."
+                },
+                "collection_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of collection entries registered at the branch."
+                },
+                "holding_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of holding entries registered in the branch’s collections."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Branch entries by opaque branch code, the spine, each under one operator entry with stated registered collection and holding totals and the date span."
+          }
+        }
+      },
+      "description": "Agent Library System Records: submit a library branch record, the spine, the branch entries by opaque branch code, where each branch entry stands under exactly one operator entry with stated registered collection and holding totals, read against the operator record and the collection record; the totals are registered entry counts. The reading moment; each operator entry the operator record carries, with its id and the operator entry code; each collection entry with its id, the collection code, its one branch and its stated holding count; each branch entry with its id, the branch code, its one operator entry, its stated collection and holding totals and its date span by start and end day. Reports branch entries under operator entries the operator record does not carry, stated collection totals the collections standing in the branch do not answer to, stated holding totals the holding counts of the branch's collections do not answer to, date spans that end before they start, branch codes entered twice and branch entries with no start. Verdict library_branch_record_divergent, library_branch_record_partial, library_branch_record_unverified or library_branch_record_consistent. POST /api/library-branch-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_library-collection-record-check",
+      "title": "Library Collection Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "branches": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "branch"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Branch entries the branch record carries, each with its start."
+          },
+          "holdings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "holding"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "holding": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Holding entries the holding record carries, each with its one collection."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The collection code."
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one branch the collection stands in."
+                },
+                "collection_class": {
+                  "enum": [
+                    "general",
+                    "reference",
+                    "children",
+                    "local_history",
+                    "media"
+                  ],
+                  "description": "The collection class, a register category only."
+                },
+                "holding_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of holding entries stated for the collection."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries by opaque collection code, each in one branch with one collection class, a stated holding count and the date span."
+          }
+        }
+      },
+      "description": "Agent Library System Records: submit a library collection record, the collection entries by opaque collection code, where each collection stands in exactly one branch from the branch's start with one collection class and a stated holding count, read against the branch and holding records; the collection class is a register category only. The reading moment; each branch entry the branch record carries, with its id, the branch code and its start day; each holding entry with its id, the holding code and its one collection; each collection entry with its id, the collection code, its one branch, its collection class (general, reference, children, local history or media, each a register category only), its stated holding count and its date span by start and end day. Reports collections in branches the branch record does not carry, collection codes claimed in more than one branch, collections starting before their branch, stated holding counts the holding record does not answer to, date spans that end before they start, collection codes entered twice and collection entries with no start. Verdict library_collection_record_divergent, library_collection_record_partial, library_collection_record_unverified or library_collection_record_consistent. POST /api/library-collection-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_library-catalog-record-check",
+      "title": "Library Catalog Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "holdings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "holding"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "holding": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Holding entries the holding record carries, each with its one collection."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "catalog"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "catalog": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The catalog code."
+                },
+                "holding": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one holding the catalog entry names."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The collection the catalog entry names for its holding, where it names one."
+                },
+                "scheme_class": {
+                  "enum": [
+                    "dewey",
+                    "library_of_congress",
+                    "local"
+                  ],
+                  "description": "The classification scheme class, a register category only."
+                },
+                "call_code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque call code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Catalog entries by catalog code, each naming one holding and the collection it stands in, one classification scheme class, an opaque call code and the date span."
+          }
+        }
+      },
+      "description": "Agent Library System Records: submit a library catalog record, the catalog entries by catalog code, where each catalog entry names exactly one holding and the collection that holding stands in, with one classification scheme class and an opaque call code, and never overlaps another entry for the same holding and scheme class, read against the holding record; the entry is register paper only. The reading moment; each holding entry the holding record carries, with its id, the holding code and its one collection; each catalog entry with its id, the catalog code, its holding, its collection, its scheme class (dewey, library of congress or local, each a register category only), its opaque call code and its date span by start and end day. Reports catalog entries naming holdings the holding record does not carry, catalog entries naming a collection other than the one their holding stands in, entries for one holding and one scheme class with overlapping spans, date spans that end before they start, catalog codes entered twice and catalog entries with no start. Verdict library_catalog_record_divergent, library_catalog_record_partial, library_catalog_record_unverified or library_catalog_record_consistent. POST /api/library-catalog-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_library-holding-record-check",
+      "title": "Library Holding Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its one branch and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "holding"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "holding": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The holding code."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the holding stands in."
+                },
+                "format_class": {
+                  "enum": [
+                    "book",
+                    "serial",
+                    "media",
+                    "map",
+                    "score"
+                  ],
+                  "description": "The format class, a register category only."
+                },
+                "shelving_code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque shelving location code."
+                },
+                "status_class": {
+                  "enum": [
+                    "active",
+                    "withdrawn",
+                    "transferred"
+                  ],
+                  "description": "The holding status class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Holding entries by opaque holding code, each in one collection with one format class, one opaque shelving location code, one status class and the date span."
+          }
+        }
+      },
+      "description": "Agent Library System Records: submit a library holding record, the holding entries by opaque holding code, where each holding stands in exactly one collection from the collection's start with one format class, one opaque shelving location code and one status class, read against the collection record; each class is a register category only. The reading moment; each collection entry the collection record carries, with its id, the collection code, its one branch and its start day; each holding entry with its id, the holding code, its one collection, its format class (book, serial, media, map or score, each a register category only), its opaque shelving location code, its status class (active, withdrawn or transferred, each a register category only) and its date span by start and end day. Reports holdings in collections the collection record does not carry, holding codes claimed in more than one collection, holdings starting before their collection, date spans that end before they start, holding codes entered twice, holding entries with no start and withdrawn or transferred holdings with no end. Verdict library_holding_record_divergent, library_holding_record_partial, library_holding_record_unverified or library_holding_record_consistent. POST /api/library-holding-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_library-circulation-record-check",
+      "title": "Library Circulation Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "branches": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "branch"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Branch entries the branch record carries."
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its one branch."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "circulation"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "circulation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The circulation code."
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one branch the circulation entry names, or the branch its collection stands in, where it names one."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the circulation entry names, where it names one."
+                },
+                "loan_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of loans stated over the span, an aggregate only."
+                },
+                "return_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of returns stated over the span, an aggregate only."
+                },
+                "renewal_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of renewals stated over the span, an aggregate only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Circulation entries by circulation code, each naming exactly one branch or exactly one collection, with the branch a collection stands in where stated, and stated loan, return and renewal counts as aggregates over the stated span."
+          }
+        }
+      },
+      "description": "Agent Library System Records: submit a library circulation record, the circulation entries by circulation code, where each entry names exactly one branch or exactly one collection, with the branch a collection stands in where stated, and stated loan, return and renewal counts as aggregates over a stated span, and never overlaps another entry for the same branch or collection, read against the branch and collection records; the entry names no holding and no person. The reading moment; each branch entry the branch record carries, with its id and the branch code; each collection entry with its id, the collection code and its one branch; each circulation entry with its id, the circulation code, its branch, its collection where it names one, its stated loan, return and renewal counts and its date span by start and end day. Reports entries naming branches the branch record does not carry, collections the collection record does not carry in the named branch, entries for one branch or collection with overlapping spans, date spans that end before they start, circulation codes entered twice, entries with no start and entries naming neither a branch nor a collection. Verdict library_circulation_record_divergent, library_circulation_record_partial, library_circulation_record_unverified or library_circulation_record_consistent. POST /api/library-circulation-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_library-preservation-record-check",
+      "title": "Library Preservation Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its one branch."
+          },
+          "holdings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "holding"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "holding": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Holding entries the holding record carries, each with its one collection."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "preservation"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "preservation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The preservation code."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the preservation entry names, or the collection its holding stands in, where it names one."
+                },
+                "holding": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one holding the preservation entry names, where it names one."
+                },
+                "preservation_class": {
+                  "enum": [
+                    "binding",
+                    "enclosure",
+                    "storage",
+                    "digitization"
+                  ],
+                  "description": "The preservation class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Preservation entries by preservation code, each naming exactly one collection or exactly one holding, with the collection a holding stands in where stated, and one preservation class over the stated span."
+          }
+        }
+      },
+      "description": "Agent Library System Records: submit a library preservation record, the preservation entries by preservation code, where each entry names exactly one collection or exactly one holding, with the collection a holding stands in where stated, and one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class, read against the collection and holding records; the preservation class is a register category only. The reading moment; each collection entry the collection record carries, with its id, the collection code and its one branch; each holding entry with its id, the holding code and its one collection; each preservation entry with its id, the preservation code, its collection where it names one, its holding where it names one, its preservation class (binding, enclosure, storage or digitization, each a register category only) and its date span by start and end day. Reports entries naming collections the collection record does not carry, holdings the holding record does not carry in the named collection, entries for one collection or holding and one preservation class with overlapping spans, date spans that end before they start, preservation codes entered twice, entries with no start and entries naming neither a collection nor a holding. Verdict library_preservation_record_divergent, library_preservation_record_partial, library_preservation_record_unverified or library_preservation_record_consistent. POST /api/library-preservation-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_library-program-record-check",
+      "title": "Library Program Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "branches": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "branch"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Branch entries the branch record carries, each with its start."
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its one branch."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "program"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "program": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The program code."
+                },
+                "branch": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one branch the program names."
+                },
+                "program_class": {
+                  "enum": [
+                    "reading",
+                    "lecture",
+                    "workshop",
+                    "exhibition",
+                    "meeting"
+                  ],
+                  "description": "The program class, a register category only."
+                },
+                "attendance_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of attendances stated for the program, an aggregate only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Program entries by program code, each naming one branch with one program class, a stated aggregate attendance count and the date span."
+          }
+        }
+      },
+      "description": "Agent Library System Records: submit a library program record, the program entries by program code, where each program names exactly one branch from the branch's start with one program class and a stated aggregate attendance count over a stated span, read against the branch and collection records; the program class is a register category only. The reading moment; each branch entry the branch record carries, with its id, the branch code and its start day; each collection entry with its id, the collection code and its one branch; each program entry with its id, the program code, its one branch, its program class (reading, lecture, workshop, exhibition or meeting, each a register category only), its stated attendance count and its date span by start and end day. Reports programs at branches the branch record does not carry, attendance stated for a collection instead of a branch, programs starting before their branch, date spans that end before they start, program codes entered twice and program entries with no start. Verdict library_program_record_divergent, library_program_record_partial, library_program_record_unverified or library_program_record_consistent. POST /api/library-program-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
