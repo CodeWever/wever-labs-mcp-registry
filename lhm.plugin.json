@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.111",
+  "version": "0.8.2-registry.112",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1111 main tools, including 1094 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 252 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1119 main tools, including 1102 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 254 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -206691,6 +206691,1314 @@
         }
       },
       "description": "Agent Library System Records: submit a library program record, the program entries by program code, where each program names exactly one branch from the branch's start with one program class and a stated aggregate attendance count over a stated span, read against the branch and collection records; the program class is a register category only. The reading moment; each branch entry the branch record carries, with its id, the branch code and its start day; each collection entry with its id, the collection code and its one branch; each program entry with its id, the program code, its one branch, its program class (reading, lecture, workshop, exhibition or meeting, each a register category only), its stated attendance count and its date span by start and end day. Reports programs at branches the branch record does not carry, attendance stated for a collection instead of a branch, programs starting before their branch, date spans that end before they start, program codes entered twice and program entries with no start. Verdict library_program_record_divergent, library_program_record_partial, library_program_record_unverified or library_program_record_consistent. POST /api/library-program-record-check. Reads the library records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, lends nothing, moves no money and contacts no agency, library, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Library System Records reads a library operator’s own register paper: the library operator, branch, collection, catalog, holding, circulation, preservation and program records, as entries by entry class, collection class, format class, status class, scheme class, preservation class and program class with operator entry codes, opaque branch, collection, holding and shelving location codes, catalog, call, circulation, preservation and program codes, stated counts and totals, days and date spans only: what the operator registered by kind, each branch under one operator entry with stated collection and holding totals, each collection standing in exactly one branch with one collection class and a stated holding count, each holding standing in exactly one collection with one format class, one opaque shelving location code and one status class, each catalog entry naming one holding and the collection it stands in with one scheme class and an opaque call code, each circulation entry naming exactly one branch or exactly one collection with stated loan, return and renewal counts as aggregates over a stated span, each preservation entry naming exactly one collection or exactly one holding with one preservation class over a stated span, and each program entry naming one branch with one program class and a stated aggregate attendance count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a branch entry, a collection entry, a catalog entry, a holding entry, a circulation entry, a preservation entry, a program entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Patrons, borrowers, members and cardholders of every kind, any checkout, loan, hold, renewal or return tied to a person or to a named holding, reading history, reading preferences and personal data of every kind, authors, staff, presenters and attendees, the title, author, subject or content of any holding and every bibliographic text, acquisitions, orders and vendors, interlibrary loan paper, addresses and premises descriptions beyond opaque branch and shelving location codes, fines, fees, charges, prices, invoices and every sum of money, condition findings, quality, safety and compliance status, and narratives are no input to these checks. The ground is the operator’s own library register paper, read as one branch, collection and holding graph and not as one entry after another down a single line. The operator record’s entries by entry class (home office or branch office) with the collection classes (general, reference, children, local history or media), format classes (book, serial, media, map or score), status classes (active, withdrawn or transferred), scheme classes (dewey, library of congress or local), preservation classes (binding, enclosure, storage or digitization) and program classes (reading, lecture, workshop, exhibition or meeting) each lists, every class a register category only, stated registered counts by kind (branch, collection, catalog, holding, circulation, preservation or program) and a date span; branch entries by opaque branch code, the spine, each under exactly one operator entry with stated registered collection and holding totals that recompute from the collections standing in the branch and the holding counts they state; collection entries by opaque collection code, each standing in exactly one branch from the branch’s start with one collection class and a stated holding count that recomputes from the holdings standing in the collection; holding entries by opaque holding code, each standing in exactly one collection from the collection’s start with one format class, one opaque shelving location code and one status class; catalog entries by catalog code, each naming one holding and the collection that holding stands in, with one scheme class and an opaque call code, never two entries for one holding and one scheme class over overlapping spans; circulation entries by circulation code, each naming exactly one branch or exactly one collection, with stated loan, return and renewal counts as aggregates over a stated span, naming no holding and no person, never overlapping another entry for the same branch or collection; preservation entries by preservation code, each naming exactly one collection or exactly one holding, with one preservation class over a stated span, never overlapping another entry for the same collection or holding and preservation class; and program entries by program code, each naming one branch from the branch’s start with one program class and a stated aggregate attendance count over a stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-library-system-records-contract. Human page: https://weverlabs.com/agent-library-system-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_laundry-operator-record-check",
+      "title": "Laundry Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "central",
+                    "branch",
+                    "on_site"
+                  ],
+                  "description": "The plant class."
+                },
+                "machine_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "washer",
+                      "dryer",
+                      "ironer",
+                      "folder",
+                      "press"
+                    ]
+                  }
+                },
+                "load_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "linen",
+                      "towel",
+                      "uniform",
+                      "garment",
+                      "mat"
+                    ]
+                  }
+                },
+                "program_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "wash",
+                      "rinse",
+                      "extract",
+                      "dry",
+                      "finish"
+                    ]
+                  }
+                },
+                "sorting_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "white",
+                      "color",
+                      "delicate",
+                      "heavy"
+                    ]
+                  }
+                },
+                "finishing_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "fold",
+                      "hang",
+                      "press",
+                      "pack"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "plant",
+                          "machine",
+                          "load",
+                          "program",
+                          "sorting",
+                          "finishing",
+                          "turnaround"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by plant class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "plant",
+                    "machine",
+                    "load",
+                    "program",
+                    "sorting",
+                    "finishing",
+                    "turnaround"
+                  ]
+                },
+                "machine_class": {
+                  "enum": [
+                    "washer",
+                    "dryer",
+                    "ironer",
+                    "folder",
+                    "press"
+                  ]
+                },
+                "load_class": {
+                  "enum": [
+                    "linen",
+                    "towel",
+                    "uniform",
+                    "garment",
+                    "mat"
+                  ]
+                },
+                "program_class": {
+                  "enum": [
+                    "wash",
+                    "rinse",
+                    "extract",
+                    "dry",
+                    "finish"
+                  ]
+                },
+                "sorting_class": {
+                  "enum": [
+                    "white",
+                    "color",
+                    "delicate",
+                    "heavy"
+                  ]
+                },
+                "finishing_class": {
+                  "enum": [
+                    "fold",
+                    "hang",
+                    "press",
+                    "pack"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other laundry records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Commercial Laundry Records: submit a laundry operator record, the operator's own list of operator entries by plant class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the plant class (central, branch or on site), the machine classes (washer, dryer, ironer, folder or press, each a register category only), load classes (linen, towel, uniform, garment or mat, each a register category only), program classes (wash, rinse, extract, dry or finish, each a register category only), sorting classes (white, color, delicate or heavy, each a register category only) and finishing classes (fold, hang, press or pack, each a register category only) it lists, the stated registered count for each kind (plant, machine, load, program, sorting, finishing or turnaround) and the date span by start and end day; each entry in the other laundry records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no day. Verdict laundry_operator_record_divergent, laundry_operator_record_partial, laundry_operator_record_unverified or laundry_operator_record_consistent. POST /api/laundry-operator-record-check. Reads the laundry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no machine, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Commercial Laundry Records reads a commercial laundry operator’s own register paper: the laundry operator, plant, machine, load, program, sorting, finishing and turnaround records, as entries by plant class, machine class, load class, program class, sorting class and finishing class with operator entry codes, opaque plant, machine, load and station codes, program, sorting, finishing and turnaround codes, stated counts, totals and weights, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated machine and load totals, each machine standing in exactly one plant with one machine class and one opaque station code, each load standing in exactly one plant with one load class, one sorting class and a stated piece count and weight, each program entry at one plant naming one load class and one machine class with one program class over a stated span, each sorting entry naming one plant and one sorting class with stated load and piece counts as aggregates over a stated span, each finishing entry at one plant naming exactly one load or exactly one load class with one finishing class over a stated span, and each turnaround entry naming one plant and one load class with stated received, finished and pending load counts as aggregates over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a machine entry, a load entry, a program entry, a sorting entry, a finishing entry, a turnaround entry, a class, a date span, a day or a stated count or weight, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, clients, hotels, hospitals and garment owners of every kind, staff, drivers, attendees and personal data of every kind, addresses, routes, deliveries, pickups and premises descriptions beyond opaque plant and station codes, garment, item and contents identities beyond load classes and stated aggregate counts and weights, prices, invoices, contracts and every sum of money, chemical, detergent and safety data paper and hygiene determinations, water use, outflow, energy and waste records, machine maintenance, repair and condition findings, cleanliness, sanitation and quality findings, machine settings, temperatures and narratives are no input to these checks. The ground is the operator’s own laundry register paper, read as one plant, machine and load graph and not as one entry after another down a single line. The operator record’s entries by plant class (central, branch or on site) with the machine classes (washer, dryer, ironer, folder or press), load classes (linen, towel, uniform, garment or mat), program classes (wash, rinse, extract, dry or finish), sorting classes (white, color, delicate or heavy) and finishing classes (fold, hang, press or pack) each lists, every class a register category only, stated registered counts by kind (plant, machine, load, program, sorting, finishing or turnaround) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered machine and load totals that recompute from the machines and loads standing in the plant; machine entries by opaque machine code, each standing in exactly one plant from the plant’s start with one machine class and one opaque station code; load entries by opaque load code, each standing in exactly one plant from the plant’s start with one load class, one sorting class and a stated piece count and weight; program entries by program code, each at one plant naming one load class and one machine class the plant’s own loads and machines carry, with one program class over a stated span, never overlapping another entry for the same plant and classes; sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over a stated span that recompute from the loads of that class starting in the span, never overlapping another entry for the same plant and sorting class; finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over a stated span, a named load standing in the named plant, never overlapping another entry for the same load or load class and finishing class; and turnaround entries by turnaround code, each naming one plant from the plant’s start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, the finished and pending counts together recomputing to the received count, never overlapping another entry for the same plant and load class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a total or a weight is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-commercial-laundry-records-contract. Human page: https://weverlabs.com/agent-commercial-laundry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_laundry-plant-record-check",
+      "title": "Laundry Plant Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries."
+          },
+          "machines": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Machine entries the machine record carries, each with its one plant."
+          },
+          "loads": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "load"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "load": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Load entries the load record carries, each with its one plant."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The plant code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the plant stands under."
+                },
+                "machine_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of machine entries registered at the plant."
+                },
+                "load_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of load entries registered at the plant."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Plant entries by opaque plant code, the spine, each under one operator entry with stated registered machine and load totals and the date span."
+          }
+        }
+      },
+      "description": "Agent Commercial Laundry Records: submit a laundry plant record, the spine, the plant entries by opaque plant code, where each plant entry stands under exactly one operator entry with stated registered machine and load totals, read against the operator, machine and load records; the totals are registered entry counts. The reading moment; each operator entry the operator record carries, with its id and the operator entry code; each machine entry with its id, the machine code and its one plant; each load entry with its id, the load code and its one plant; each plant entry with its id, the plant code, its one operator entry, its stated machine and load totals and its date span by start and end day. Reports plant entries under operator entries the operator record does not carry, stated machine totals the machines standing in the plant do not answer to, stated load totals the loads standing in the plant do not answer to, date spans that end before they start, plant codes entered twice and plant entries with no start. Verdict laundry_plant_record_divergent, laundry_plant_record_partial, laundry_plant_record_unverified or laundry_plant_record_consistent. POST /api/laundry-plant-record-check. Reads the laundry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no machine, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Commercial Laundry Records reads a commercial laundry operator’s own register paper: the laundry operator, plant, machine, load, program, sorting, finishing and turnaround records, as entries by plant class, machine class, load class, program class, sorting class and finishing class with operator entry codes, opaque plant, machine, load and station codes, program, sorting, finishing and turnaround codes, stated counts, totals and weights, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated machine and load totals, each machine standing in exactly one plant with one machine class and one opaque station code, each load standing in exactly one plant with one load class, one sorting class and a stated piece count and weight, each program entry at one plant naming one load class and one machine class with one program class over a stated span, each sorting entry naming one plant and one sorting class with stated load and piece counts as aggregates over a stated span, each finishing entry at one plant naming exactly one load or exactly one load class with one finishing class over a stated span, and each turnaround entry naming one plant and one load class with stated received, finished and pending load counts as aggregates over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a machine entry, a load entry, a program entry, a sorting entry, a finishing entry, a turnaround entry, a class, a date span, a day or a stated count or weight, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, clients, hotels, hospitals and garment owners of every kind, staff, drivers, attendees and personal data of every kind, addresses, routes, deliveries, pickups and premises descriptions beyond opaque plant and station codes, garment, item and contents identities beyond load classes and stated aggregate counts and weights, prices, invoices, contracts and every sum of money, chemical, detergent and safety data paper and hygiene determinations, water use, outflow, energy and waste records, machine maintenance, repair and condition findings, cleanliness, sanitation and quality findings, machine settings, temperatures and narratives are no input to these checks. The ground is the operator’s own laundry register paper, read as one plant, machine and load graph and not as one entry after another down a single line. The operator record’s entries by plant class (central, branch or on site) with the machine classes (washer, dryer, ironer, folder or press), load classes (linen, towel, uniform, garment or mat), program classes (wash, rinse, extract, dry or finish), sorting classes (white, color, delicate or heavy) and finishing classes (fold, hang, press or pack) each lists, every class a register category only, stated registered counts by kind (plant, machine, load, program, sorting, finishing or turnaround) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered machine and load totals that recompute from the machines and loads standing in the plant; machine entries by opaque machine code, each standing in exactly one plant from the plant’s start with one machine class and one opaque station code; load entries by opaque load code, each standing in exactly one plant from the plant’s start with one load class, one sorting class and a stated piece count and weight; program entries by program code, each at one plant naming one load class and one machine class the plant’s own loads and machines carry, with one program class over a stated span, never overlapping another entry for the same plant and classes; sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over a stated span that recompute from the loads of that class starting in the span, never overlapping another entry for the same plant and sorting class; finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over a stated span, a named load standing in the named plant, never overlapping another entry for the same load or load class and finishing class; and turnaround entries by turnaround code, each naming one plant from the plant’s start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, the finished and pending counts together recomputing to the received count, never overlapping another entry for the same plant and load class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a total or a weight is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-commercial-laundry-records-contract. Human page: https://weverlabs.com/agent-commercial-laundry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_laundry-machine-record-check",
+      "title": "Laundry Machine Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "plants": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Plant entries the plant record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The machine code."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one plant the machine stands in."
+                },
+                "machine_class": {
+                  "enum": [
+                    "washer",
+                    "dryer",
+                    "ironer",
+                    "folder",
+                    "press"
+                  ],
+                  "description": "The machine class, a register category only."
+                },
+                "station_code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The opaque station code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Machine entries by opaque machine code, each in one plant with one machine class, one opaque station code and the date span."
+          }
+        }
+      },
+      "description": "Agent Commercial Laundry Records: submit a laundry machine record, the machine entries by opaque machine code, where each machine stands in exactly one plant from the plant's start with one machine class and one opaque station code, read against the plant record; the machine class is a register category only. The reading moment; each plant entry the plant record carries, with its id, the plant code and its start day; each machine entry with its id, the machine code, its one plant, its machine class (washer, dryer, ironer, folder or press, each a register category only), its opaque station code and its date span by start and end day. Reports machines in plants the plant record does not carry, machine codes claimed in more than one plant, machines starting before their plant, date spans that end before they start, machine codes entered twice, machine entries with no start and machine entries with no station code. Verdict laundry_machine_record_divergent, laundry_machine_record_partial, laundry_machine_record_unverified or laundry_machine_record_consistent. POST /api/laundry-machine-record-check. Reads the laundry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no machine, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Commercial Laundry Records reads a commercial laundry operator’s own register paper: the laundry operator, plant, machine, load, program, sorting, finishing and turnaround records, as entries by plant class, machine class, load class, program class, sorting class and finishing class with operator entry codes, opaque plant, machine, load and station codes, program, sorting, finishing and turnaround codes, stated counts, totals and weights, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated machine and load totals, each machine standing in exactly one plant with one machine class and one opaque station code, each load standing in exactly one plant with one load class, one sorting class and a stated piece count and weight, each program entry at one plant naming one load class and one machine class with one program class over a stated span, each sorting entry naming one plant and one sorting class with stated load and piece counts as aggregates over a stated span, each finishing entry at one plant naming exactly one load or exactly one load class with one finishing class over a stated span, and each turnaround entry naming one plant and one load class with stated received, finished and pending load counts as aggregates over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a machine entry, a load entry, a program entry, a sorting entry, a finishing entry, a turnaround entry, a class, a date span, a day or a stated count or weight, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, clients, hotels, hospitals and garment owners of every kind, staff, drivers, attendees and personal data of every kind, addresses, routes, deliveries, pickups and premises descriptions beyond opaque plant and station codes, garment, item and contents identities beyond load classes and stated aggregate counts and weights, prices, invoices, contracts and every sum of money, chemical, detergent and safety data paper and hygiene determinations, water use, outflow, energy and waste records, machine maintenance, repair and condition findings, cleanliness, sanitation and quality findings, machine settings, temperatures and narratives are no input to these checks. The ground is the operator’s own laundry register paper, read as one plant, machine and load graph and not as one entry after another down a single line. The operator record’s entries by plant class (central, branch or on site) with the machine classes (washer, dryer, ironer, folder or press), load classes (linen, towel, uniform, garment or mat), program classes (wash, rinse, extract, dry or finish), sorting classes (white, color, delicate or heavy) and finishing classes (fold, hang, press or pack) each lists, every class a register category only, stated registered counts by kind (plant, machine, load, program, sorting, finishing or turnaround) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered machine and load totals that recompute from the machines and loads standing in the plant; machine entries by opaque machine code, each standing in exactly one plant from the plant’s start with one machine class and one opaque station code; load entries by opaque load code, each standing in exactly one plant from the plant’s start with one load class, one sorting class and a stated piece count and weight; program entries by program code, each at one plant naming one load class and one machine class the plant’s own loads and machines carry, with one program class over a stated span, never overlapping another entry for the same plant and classes; sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over a stated span that recompute from the loads of that class starting in the span, never overlapping another entry for the same plant and sorting class; finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over a stated span, a named load standing in the named plant, never overlapping another entry for the same load or load class and finishing class; and turnaround entries by turnaround code, each naming one plant from the plant’s start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, the finished and pending counts together recomputing to the received count, never overlapping another entry for the same plant and load class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a total or a weight is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-commercial-laundry-records-contract. Human page: https://weverlabs.com/agent-commercial-laundry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_laundry-load-record-check",
+      "title": "Laundry Load Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "plants": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Plant entries the plant record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "load"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "load": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The load code."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one plant the load stands in."
+                },
+                "load_class": {
+                  "enum": [
+                    "linen",
+                    "towel",
+                    "uniform",
+                    "garment",
+                    "mat"
+                  ],
+                  "description": "The load class, a register category only."
+                },
+                "sorting_class": {
+                  "enum": [
+                    "white",
+                    "color",
+                    "delicate",
+                    "heavy"
+                  ],
+                  "description": "The sorting class, a register category only."
+                },
+                "piece_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of pieces stated for the load, an aggregate only."
+                },
+                "weight_kg": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of whole kilograms stated for the load, an aggregate only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Load entries by opaque load code, each in one plant with one load class, one sorting class, a stated piece count and weight and the date span."
+          }
+        }
+      },
+      "description": "Agent Commercial Laundry Records: submit a laundry load record, the load entries by opaque load code, where each load stands in exactly one plant from the plant's start with one load class, one sorting class and a stated piece count and weight, read against the plant record; each class is a register category only and the figures are aggregates only. The reading moment; each plant entry the plant record carries, with its id, the plant code and its start day; each load entry with its id, the load code, its one plant, its load class (linen, towel, uniform, garment or mat, each a register category only), its sorting class (white, color, delicate or heavy, each a register category only), its stated piece count, its stated weight in whole kilograms and its date span by start and end day. Reports loads in plants the plant record does not carry, load codes claimed in more than one plant, loads starting before their plant, date spans that end before they start, load codes entered twice, load entries with no start and load entries with no stated piece count or weight. Verdict laundry_load_record_divergent, laundry_load_record_partial, laundry_load_record_unverified or laundry_load_record_consistent. POST /api/laundry-load-record-check. Reads the laundry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no machine, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Commercial Laundry Records reads a commercial laundry operator’s own register paper: the laundry operator, plant, machine, load, program, sorting, finishing and turnaround records, as entries by plant class, machine class, load class, program class, sorting class and finishing class with operator entry codes, opaque plant, machine, load and station codes, program, sorting, finishing and turnaround codes, stated counts, totals and weights, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated machine and load totals, each machine standing in exactly one plant with one machine class and one opaque station code, each load standing in exactly one plant with one load class, one sorting class and a stated piece count and weight, each program entry at one plant naming one load class and one machine class with one program class over a stated span, each sorting entry naming one plant and one sorting class with stated load and piece counts as aggregates over a stated span, each finishing entry at one plant naming exactly one load or exactly one load class with one finishing class over a stated span, and each turnaround entry naming one plant and one load class with stated received, finished and pending load counts as aggregates over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a machine entry, a load entry, a program entry, a sorting entry, a finishing entry, a turnaround entry, a class, a date span, a day or a stated count or weight, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, clients, hotels, hospitals and garment owners of every kind, staff, drivers, attendees and personal data of every kind, addresses, routes, deliveries, pickups and premises descriptions beyond opaque plant and station codes, garment, item and contents identities beyond load classes and stated aggregate counts and weights, prices, invoices, contracts and every sum of money, chemical, detergent and safety data paper and hygiene determinations, water use, outflow, energy and waste records, machine maintenance, repair and condition findings, cleanliness, sanitation and quality findings, machine settings, temperatures and narratives are no input to these checks. The ground is the operator’s own laundry register paper, read as one plant, machine and load graph and not as one entry after another down a single line. The operator record’s entries by plant class (central, branch or on site) with the machine classes (washer, dryer, ironer, folder or press), load classes (linen, towel, uniform, garment or mat), program classes (wash, rinse, extract, dry or finish), sorting classes (white, color, delicate or heavy) and finishing classes (fold, hang, press or pack) each lists, every class a register category only, stated registered counts by kind (plant, machine, load, program, sorting, finishing or turnaround) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered machine and load totals that recompute from the machines and loads standing in the plant; machine entries by opaque machine code, each standing in exactly one plant from the plant’s start with one machine class and one opaque station code; load entries by opaque load code, each standing in exactly one plant from the plant’s start with one load class, one sorting class and a stated piece count and weight; program entries by program code, each at one plant naming one load class and one machine class the plant’s own loads and machines carry, with one program class over a stated span, never overlapping another entry for the same plant and classes; sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over a stated span that recompute from the loads of that class starting in the span, never overlapping another entry for the same plant and sorting class; finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over a stated span, a named load standing in the named plant, never overlapping another entry for the same load or load class and finishing class; and turnaround entries by turnaround code, each naming one plant from the plant’s start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, the finished and pending counts together recomputing to the received count, never overlapping another entry for the same plant and load class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a total or a weight is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-commercial-laundry-records-contract. Human page: https://weverlabs.com/agent-commercial-laundry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_laundry-program-record-check",
+      "title": "Laundry Program Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "machines": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "machine"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "machine": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "machine_class": {
+                  "enum": [
+                    "washer",
+                    "dryer",
+                    "ironer",
+                    "folder",
+                    "press"
+                  ]
+                }
+              }
+            },
+            "description": "Machine entries the machine record carries, each with its one plant and machine class."
+          },
+          "loads": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "load"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "load": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "load_class": {
+                  "enum": [
+                    "linen",
+                    "towel",
+                    "uniform",
+                    "garment",
+                    "mat"
+                  ]
+                }
+              }
+            },
+            "description": "Load entries the load record carries, each with its one plant and load class."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "program"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "program": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The program code."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one plant the program is registered at."
+                },
+                "load_class": {
+                  "enum": [
+                    "linen",
+                    "towel",
+                    "uniform",
+                    "garment",
+                    "mat"
+                  ],
+                  "description": "The one load class the program names."
+                },
+                "machine_class": {
+                  "enum": [
+                    "washer",
+                    "dryer",
+                    "ironer",
+                    "folder",
+                    "press"
+                  ],
+                  "description": "The one machine class the program names."
+                },
+                "program_class": {
+                  "enum": [
+                    "wash",
+                    "rinse",
+                    "extract",
+                    "dry",
+                    "finish"
+                  ],
+                  "description": "The program class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Program entries by program code, each at one plant naming one load class and one machine class, with one program class and the date span."
+          }
+        }
+      },
+      "description": "Agent Commercial Laundry Records: submit a laundry program record, the program entries by program code, where each program stands at one plant and names exactly one load class and exactly one machine class, with one program class over a stated span, and never overlaps another entry for the same plant and set of classes, read against the machine and load records; the program class is a register category only. The reading moment; each machine entry the machine record carries, with its id, the machine code, its one plant and its machine class; each load entry with its id, the load code, its one plant and its load class; each program entry with its id, the program code, its plant, its load class, its machine class, its program class (wash, rinse, extract, dry or finish, each a register category only) and its date span by start and end day. Reports programs naming a machine class the machines in their plant do not carry, a load class the loads in their plant do not carry, entries for one plant and one set of classes with overlapping spans, date spans that end before they start, program codes entered twice and program entries with no start. Verdict laundry_program_record_divergent, laundry_program_record_partial, laundry_program_record_unverified or laundry_program_record_consistent. POST /api/laundry-program-record-check. Reads the laundry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no machine, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Commercial Laundry Records reads a commercial laundry operator’s own register paper: the laundry operator, plant, machine, load, program, sorting, finishing and turnaround records, as entries by plant class, machine class, load class, program class, sorting class and finishing class with operator entry codes, opaque plant, machine, load and station codes, program, sorting, finishing and turnaround codes, stated counts, totals and weights, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated machine and load totals, each machine standing in exactly one plant with one machine class and one opaque station code, each load standing in exactly one plant with one load class, one sorting class and a stated piece count and weight, each program entry at one plant naming one load class and one machine class with one program class over a stated span, each sorting entry naming one plant and one sorting class with stated load and piece counts as aggregates over a stated span, each finishing entry at one plant naming exactly one load or exactly one load class with one finishing class over a stated span, and each turnaround entry naming one plant and one load class with stated received, finished and pending load counts as aggregates over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a machine entry, a load entry, a program entry, a sorting entry, a finishing entry, a turnaround entry, a class, a date span, a day or a stated count or weight, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, clients, hotels, hospitals and garment owners of every kind, staff, drivers, attendees and personal data of every kind, addresses, routes, deliveries, pickups and premises descriptions beyond opaque plant and station codes, garment, item and contents identities beyond load classes and stated aggregate counts and weights, prices, invoices, contracts and every sum of money, chemical, detergent and safety data paper and hygiene determinations, water use, outflow, energy and waste records, machine maintenance, repair and condition findings, cleanliness, sanitation and quality findings, machine settings, temperatures and narratives are no input to these checks. The ground is the operator’s own laundry register paper, read as one plant, machine and load graph and not as one entry after another down a single line. The operator record’s entries by plant class (central, branch or on site) with the machine classes (washer, dryer, ironer, folder or press), load classes (linen, towel, uniform, garment or mat), program classes (wash, rinse, extract, dry or finish), sorting classes (white, color, delicate or heavy) and finishing classes (fold, hang, press or pack) each lists, every class a register category only, stated registered counts by kind (plant, machine, load, program, sorting, finishing or turnaround) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered machine and load totals that recompute from the machines and loads standing in the plant; machine entries by opaque machine code, each standing in exactly one plant from the plant’s start with one machine class and one opaque station code; load entries by opaque load code, each standing in exactly one plant from the plant’s start with one load class, one sorting class and a stated piece count and weight; program entries by program code, each at one plant naming one load class and one machine class the plant’s own loads and machines carry, with one program class over a stated span, never overlapping another entry for the same plant and classes; sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over a stated span that recompute from the loads of that class starting in the span, never overlapping another entry for the same plant and sorting class; finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over a stated span, a named load standing in the named plant, never overlapping another entry for the same load or load class and finishing class; and turnaround entries by turnaround code, each naming one plant from the plant’s start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, the finished and pending counts together recomputing to the received count, never overlapping another entry for the same plant and load class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a total or a weight is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-commercial-laundry-records-contract. Human page: https://weverlabs.com/agent-commercial-laundry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_laundry-sorting-record-check",
+      "title": "Laundry Sorting Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "plants": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Plant entries the plant record carries."
+          },
+          "loads": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "load"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "load": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "sorting_class": {
+                  "enum": [
+                    "white",
+                    "color",
+                    "delicate",
+                    "heavy"
+                  ]
+                },
+                "piece_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Load entries the load record carries, each with its one plant, its sorting class, its stated piece count and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "sorting"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "sorting": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The sorting code."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one plant the sorting entry names."
+                },
+                "sorting_class": {
+                  "enum": [
+                    "white",
+                    "color",
+                    "delicate",
+                    "heavy"
+                  ],
+                  "description": "The sorting class, a register category only."
+                },
+                "load_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of loads stated for the span, an aggregate only."
+                },
+                "piece_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of pieces stated for the span, an aggregate only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over the stated span."
+          }
+        }
+      },
+      "description": "Agent Commercial Laundry Records: submit a laundry sorting record, the sorting entries by sorting code, where each entry names exactly one plant and one sorting class, with stated load and piece counts as aggregates over a stated span, and never overlaps another entry for the same plant and sorting class, read against the plant and load records; the sorting class is a register category only. The reading moment; each plant entry the plant record carries, with its id and the plant code; each load entry with its id, the load code, its one plant, its sorting class, its stated piece count and its start day; each sorting entry with its id, the sorting code, its plant, its sorting class (white, color, delicate or heavy, each a register category only), its stated load and piece counts and its date span by start and end day. Reports entries naming plants the plant record does not carry, stated load counts the loads of the class standing in the plant and starting in the span do not answer to, stated piece counts those loads do not answer to, entries for one plant and one sorting class with overlapping spans, date spans that end before they start, sorting codes entered twice and sorting entries with no start. Verdict laundry_sorting_record_divergent, laundry_sorting_record_partial, laundry_sorting_record_unverified or laundry_sorting_record_consistent. POST /api/laundry-sorting-record-check. Reads the laundry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no machine, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Commercial Laundry Records reads a commercial laundry operator’s own register paper: the laundry operator, plant, machine, load, program, sorting, finishing and turnaround records, as entries by plant class, machine class, load class, program class, sorting class and finishing class with operator entry codes, opaque plant, machine, load and station codes, program, sorting, finishing and turnaround codes, stated counts, totals and weights, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated machine and load totals, each machine standing in exactly one plant with one machine class and one opaque station code, each load standing in exactly one plant with one load class, one sorting class and a stated piece count and weight, each program entry at one plant naming one load class and one machine class with one program class over a stated span, each sorting entry naming one plant and one sorting class with stated load and piece counts as aggregates over a stated span, each finishing entry at one plant naming exactly one load or exactly one load class with one finishing class over a stated span, and each turnaround entry naming one plant and one load class with stated received, finished and pending load counts as aggregates over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a machine entry, a load entry, a program entry, a sorting entry, a finishing entry, a turnaround entry, a class, a date span, a day or a stated count or weight, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, clients, hotels, hospitals and garment owners of every kind, staff, drivers, attendees and personal data of every kind, addresses, routes, deliveries, pickups and premises descriptions beyond opaque plant and station codes, garment, item and contents identities beyond load classes and stated aggregate counts and weights, prices, invoices, contracts and every sum of money, chemical, detergent and safety data paper and hygiene determinations, water use, outflow, energy and waste records, machine maintenance, repair and condition findings, cleanliness, sanitation and quality findings, machine settings, temperatures and narratives are no input to these checks. The ground is the operator’s own laundry register paper, read as one plant, machine and load graph and not as one entry after another down a single line. The operator record’s entries by plant class (central, branch or on site) with the machine classes (washer, dryer, ironer, folder or press), load classes (linen, towel, uniform, garment or mat), program classes (wash, rinse, extract, dry or finish), sorting classes (white, color, delicate or heavy) and finishing classes (fold, hang, press or pack) each lists, every class a register category only, stated registered counts by kind (plant, machine, load, program, sorting, finishing or turnaround) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered machine and load totals that recompute from the machines and loads standing in the plant; machine entries by opaque machine code, each standing in exactly one plant from the plant’s start with one machine class and one opaque station code; load entries by opaque load code, each standing in exactly one plant from the plant’s start with one load class, one sorting class and a stated piece count and weight; program entries by program code, each at one plant naming one load class and one machine class the plant’s own loads and machines carry, with one program class over a stated span, never overlapping another entry for the same plant and classes; sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over a stated span that recompute from the loads of that class starting in the span, never overlapping another entry for the same plant and sorting class; finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over a stated span, a named load standing in the named plant, never overlapping another entry for the same load or load class and finishing class; and turnaround entries by turnaround code, each naming one plant from the plant’s start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, the finished and pending counts together recomputing to the received count, never overlapping another entry for the same plant and load class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a total or a weight is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-commercial-laundry-records-contract. Human page: https://weverlabs.com/agent-commercial-laundry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_laundry-finishing-record-check",
+      "title": "Laundry Finishing Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "plants": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Plant entries the plant record carries."
+          },
+          "loads": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "load"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "load": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "load_class": {
+                  "enum": [
+                    "linen",
+                    "towel",
+                    "uniform",
+                    "garment",
+                    "mat"
+                  ]
+                }
+              }
+            },
+            "description": "Load entries the load record carries, each with its one plant and load class."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "finishing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "finishing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The finishing code."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one plant the finishing entry stands at."
+                },
+                "load": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one load the finishing entry names, where it names one."
+                },
+                "load_class": {
+                  "enum": [
+                    "linen",
+                    "towel",
+                    "uniform",
+                    "garment",
+                    "mat"
+                  ],
+                  "description": "The one load class the finishing entry names, where it names no load."
+                },
+                "finishing_class": {
+                  "enum": [
+                    "fold",
+                    "hang",
+                    "press",
+                    "pack"
+                  ],
+                  "description": "The finishing class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over the stated span."
+          }
+        }
+      },
+      "description": "Agent Commercial Laundry Records: submit a laundry finishing record, the finishing entries by finishing code, where each entry stands at one plant and names exactly one load or exactly one load class, with one finishing class over a stated span, never overlapping another entry for the same load or load class and finishing class, read against the plant and load records; the finishing class is a register category only. The reading moment; each plant entry the plant record carries, with its id and the plant code; each load entry with its id, the load code, its one plant and its load class; each finishing entry with its id, the finishing code, its plant, its load where it names one, its load class where it names no load, its finishing class (fold, hang, press or pack, each a register category only) and its date span by start and end day. Reports entries naming plants the plant record does not carry, loads the load record does not carry at the named plant, entries for one load or load class and one finishing class with overlapping spans, date spans that end before they start, finishing codes entered twice, entries with no start and entries naming neither a load nor a load class. Verdict laundry_finishing_record_divergent, laundry_finishing_record_partial, laundry_finishing_record_unverified or laundry_finishing_record_consistent. POST /api/laundry-finishing-record-check. Reads the laundry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no machine, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Commercial Laundry Records reads a commercial laundry operator’s own register paper: the laundry operator, plant, machine, load, program, sorting, finishing and turnaround records, as entries by plant class, machine class, load class, program class, sorting class and finishing class with operator entry codes, opaque plant, machine, load and station codes, program, sorting, finishing and turnaround codes, stated counts, totals and weights, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated machine and load totals, each machine standing in exactly one plant with one machine class and one opaque station code, each load standing in exactly one plant with one load class, one sorting class and a stated piece count and weight, each program entry at one plant naming one load class and one machine class with one program class over a stated span, each sorting entry naming one plant and one sorting class with stated load and piece counts as aggregates over a stated span, each finishing entry at one plant naming exactly one load or exactly one load class with one finishing class over a stated span, and each turnaround entry naming one plant and one load class with stated received, finished and pending load counts as aggregates over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a machine entry, a load entry, a program entry, a sorting entry, a finishing entry, a turnaround entry, a class, a date span, a day or a stated count or weight, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, clients, hotels, hospitals and garment owners of every kind, staff, drivers, attendees and personal data of every kind, addresses, routes, deliveries, pickups and premises descriptions beyond opaque plant and station codes, garment, item and contents identities beyond load classes and stated aggregate counts and weights, prices, invoices, contracts and every sum of money, chemical, detergent and safety data paper and hygiene determinations, water use, outflow, energy and waste records, machine maintenance, repair and condition findings, cleanliness, sanitation and quality findings, machine settings, temperatures and narratives are no input to these checks. The ground is the operator’s own laundry register paper, read as one plant, machine and load graph and not as one entry after another down a single line. The operator record’s entries by plant class (central, branch or on site) with the machine classes (washer, dryer, ironer, folder or press), load classes (linen, towel, uniform, garment or mat), program classes (wash, rinse, extract, dry or finish), sorting classes (white, color, delicate or heavy) and finishing classes (fold, hang, press or pack) each lists, every class a register category only, stated registered counts by kind (plant, machine, load, program, sorting, finishing or turnaround) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered machine and load totals that recompute from the machines and loads standing in the plant; machine entries by opaque machine code, each standing in exactly one plant from the plant’s start with one machine class and one opaque station code; load entries by opaque load code, each standing in exactly one plant from the plant’s start with one load class, one sorting class and a stated piece count and weight; program entries by program code, each at one plant naming one load class and one machine class the plant’s own loads and machines carry, with one program class over a stated span, never overlapping another entry for the same plant and classes; sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over a stated span that recompute from the loads of that class starting in the span, never overlapping another entry for the same plant and sorting class; finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over a stated span, a named load standing in the named plant, never overlapping another entry for the same load or load class and finishing class; and turnaround entries by turnaround code, each naming one plant from the plant’s start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, the finished and pending counts together recomputing to the received count, never overlapping another entry for the same plant and load class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a total or a weight is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-commercial-laundry-records-contract. Human page: https://weverlabs.com/agent-commercial-laundry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_laundry-turnaround-record-check",
+      "title": "Laundry Turnaround Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "plants": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "plant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Plant entries the plant record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "turnaround"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "turnaround": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The turnaround code."
+                },
+                "plant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one plant the turnaround entry names."
+                },
+                "load_class": {
+                  "enum": [
+                    "linen",
+                    "towel",
+                    "uniform",
+                    "garment",
+                    "mat"
+                  ],
+                  "description": "The one load class the turnaround entry names."
+                },
+                "received_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of loads stated as received over the span, an aggregate only."
+                },
+                "finished_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of received loads stated as finished over the span, an aggregate only."
+                },
+                "pending_count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of received loads stated as pending at the end of the span, an aggregate only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Turnaround entries by turnaround code, each naming one plant and one load class, with stated received, finished and pending load counts as aggregates over the stated span."
+          }
+        }
+      },
+      "description": "Agent Commercial Laundry Records: submit a laundry turnaround record, the turnaround entries by turnaround code, where each entry names exactly one plant from the plant's start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, and never overlaps another entry for the same plant and load class, read against the plant record; the counts are aggregates only. The reading moment; each plant entry the plant record carries, with its id, the plant code and its start day; each turnaround entry with its id, the turnaround code, its plant, its load class (linen, towel, uniform, garment or mat, each a register category only), its stated received, finished and pending load counts and its date span by start and end day. Reports entries naming plants the plant record does not carry, stated received counts the finished and pending counts together do not recompute to, entries starting before their plant, entries for one plant and one load class with overlapping spans, date spans that end before they start, turnaround codes entered twice and turnaround entries with no start. Verdict laundry_turnaround_record_divergent, laundry_turnaround_record_partial, laundry_turnaround_record_unverified or laundry_turnaround_record_consistent. POST /api/laundry-turnaround-record-check. Reads the laundry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no machine, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Commercial Laundry Records reads a commercial laundry operator’s own register paper: the laundry operator, plant, machine, load, program, sorting, finishing and turnaround records, as entries by plant class, machine class, load class, program class, sorting class and finishing class with operator entry codes, opaque plant, machine, load and station codes, program, sorting, finishing and turnaround codes, stated counts, totals and weights, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated machine and load totals, each machine standing in exactly one plant with one machine class and one opaque station code, each load standing in exactly one plant with one load class, one sorting class and a stated piece count and weight, each program entry at one plant naming one load class and one machine class with one program class over a stated span, each sorting entry naming one plant and one sorting class with stated load and piece counts as aggregates over a stated span, each finishing entry at one plant naming exactly one load or exactly one load class with one finishing class over a stated span, and each turnaround entry naming one plant and one load class with stated received, finished and pending load counts as aggregates over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a machine entry, a load entry, a program entry, a sorting entry, a finishing entry, a turnaround entry, a class, a date span, a day or a stated count or weight, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, clients, hotels, hospitals and garment owners of every kind, staff, drivers, attendees and personal data of every kind, addresses, routes, deliveries, pickups and premises descriptions beyond opaque plant and station codes, garment, item and contents identities beyond load classes and stated aggregate counts and weights, prices, invoices, contracts and every sum of money, chemical, detergent and safety data paper and hygiene determinations, water use, outflow, energy and waste records, machine maintenance, repair and condition findings, cleanliness, sanitation and quality findings, machine settings, temperatures and narratives are no input to these checks. The ground is the operator’s own laundry register paper, read as one plant, machine and load graph and not as one entry after another down a single line. The operator record’s entries by plant class (central, branch or on site) with the machine classes (washer, dryer, ironer, folder or press), load classes (linen, towel, uniform, garment or mat), program classes (wash, rinse, extract, dry or finish), sorting classes (white, color, delicate or heavy) and finishing classes (fold, hang, press or pack) each lists, every class a register category only, stated registered counts by kind (plant, machine, load, program, sorting, finishing or turnaround) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered machine and load totals that recompute from the machines and loads standing in the plant; machine entries by opaque machine code, each standing in exactly one plant from the plant’s start with one machine class and one opaque station code; load entries by opaque load code, each standing in exactly one plant from the plant’s start with one load class, one sorting class and a stated piece count and weight; program entries by program code, each at one plant naming one load class and one machine class the plant’s own loads and machines carry, with one program class over a stated span, never overlapping another entry for the same plant and classes; sorting entries by sorting code, each naming one plant and one sorting class, with stated load and piece counts as aggregates over a stated span that recompute from the loads of that class starting in the span, never overlapping another entry for the same plant and sorting class; finishing entries by finishing code, each at one plant naming exactly one load or exactly one load class, with one finishing class over a stated span, a named load standing in the named plant, never overlapping another entry for the same load or load class and finishing class; and turnaround entries by turnaround code, each naming one plant from the plant’s start and one load class, with stated received, finished and pending load counts as aggregates over a stated span, the finished and pending counts together recomputing to the received count, never overlapping another entry for the same plant and load class. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count, a total or a weight is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-commercial-laundry-records-contract. Human page: https://weverlabs.com/agent-commercial-laundry-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
