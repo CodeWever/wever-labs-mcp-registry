@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.113",
+  "version": "0.8.2-registry.114",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1135 main tools, including 1118 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 258 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1143 main tools, including 1126 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 260 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -210768,6 +210768,1286 @@
         }
       },
       "description": "Agent Cheesemaking Records: submit a cheese packaging record, the packaging entries by packaging code, where each entry stands at one plant and names exactly one aged lot or exactly one curd lot, with one package class and a stated packaged count over a stated span, read against the plant, curd and aging records; the package class is a register category only and the packaged count an aggregate only. The reading moment; each plant entry the plant record carries, with its id and the plant code; each curd entry with its id, the curd lot code, its stated formed count and its end day; each aging entry with its id, the aging code, its one curd lot and its end day; each packaging entry with its id, the packaging code, its plant, its aged lot where it names one, its curd lot where it names no aged lot, its package class (wheel, block, wedge, portion or tub, each a register category only), its stated packaged count and its date span by start and end day. Reports entries naming plants the plant record does not carry, lots the aging and curd records do not carry, packaged counts for one curd lot above its stated formed count, entries starting before their lot's aging or curd span ends, date spans that end before they start, packaging codes entered twice, entries with no start, entries naming no lot and entries with no stated packaged count. Verdict cheese_packaging_record_divergent, cheese_packaging_record_partial, cheese_packaging_record_unverified or cheese_packaging_record_consistent. POST /api/cheese-packaging-record-check. Reads the cheese records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, runs no vat, moves no money and contacts no agency, plant, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Cheesemaking Records reads a cheesemaking operator’s own register paper: the cheese operator, plant, milk lot, culture, vat, curd, aging and packaging records, as entries by plant class, milk class, culture class, vat class, curd class, aging class and package class with operator entry codes, opaque plant, milk lot, vat and aging space codes, culture, curd, aging and packaging codes, stated counts and totals, days and date spans only: what the operator registered by kind, each plant under one operator entry with stated vat and aging space totals, each milk lot standing in exactly one plant with one milk class and a stated volume, each culture entry naming one plant and one culture class with the milk lots it was applied to by code over a stated span, each vat entry naming one plant and one vat class with the milk lots it holds by code over a stated span, each curd entry naming exactly one vat entry with one curd class and a stated formed count over a stated span, each aging entry naming exactly one curd lot with one aging class and one aging space by code over a stated span, and each packaging entry at one plant naming exactly one aged lot or exactly one curd lot with one package class and a stated packaged count over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a plant entry, a milk lot entry, a culture entry, a vat entry, a curd entry, an aging entry, a packaging entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, accounts, buyers, orders and clients of every kind, staff, attendees and personal data of every kind, addresses, farms, herds, animals and premises descriptions beyond opaque plant, lot, vat and aging space codes, recipes, ingredients, culture strains and composition paper, prices, invoices, contracts and every sum of money, temperatures, acidity, moisture and setting paper, inspection, sanitation, allergen, recall and corrective action records, safety, freshness, quality and compliance findings, labels, and narratives are no input to these checks. The ground is the operator’s own cheesemaking register paper, read as one milk lot to package graph and not as one entry after another down a single line: one milk lot cultured in one vat, cut as curd, aged and packaged at one plant. The operator record’s entries by plant class (central, branch or on site) with the milk classes (cow, goat, sheep, buffalo or mixed), culture classes (mesophilic, thermophilic, adjunct or ripening), vat classes (open, closed or jacketed), curd classes (fresh, pressed, stretched or brined), aging classes (cave, cellar, room or brine) and package classes (wheel, block, wedge, portion or tub) each lists, every class a register category only, stated registered counts by kind (plant, milk lot, culture, vat, curd, aging or packaging) and a date span; plant entries by opaque plant code, the spine, each under exactly one operator entry with stated registered vat and aging space totals that recompute from the vats and aging spaces standing in the plant; milk lot entries by opaque lot code, each standing in exactly one plant from the plant’s start with one milk class and a stated volume; culture entries by culture code, each naming one plant and one culture class with the milk lots it was applied to by code, every applied lot a milk lot the milk lot record carries at that plant, starting no earlier than the lot; vat entries by opaque vat code, each naming one plant and one vat class with the milk lots it holds by code over a stated span, every held lot a milk lot the milk lot record carries at that plant with a culture entry at that plant applied to it; curd entries by curd lot code, each naming exactly one vat entry the vat record carries with one curd class and a stated formed count over a stated span that starts no earlier than the vat entry ends, never overlapping another entry for the same vat entry; aging entries by aging code, each naming exactly one curd lot the curd record carries, one aging class and one aging space by code over a stated span that starts no earlier than the curd lot’s span ends, never overlapping another entry for the same curd lot; and packaging entries by packaging code, each at one plant naming exactly one aged lot the aging record carries or exactly one curd lot the curd record carries, with one package class and a stated packaged count over a stated span that starts no earlier than the lot’s aging or curd span ends, the packaged counts naming one curd lot together staying within its stated formed count. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or an aggregate the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-cheesemaking-records-contract. Human page: https://weverlabs.com/agent-cheesemaking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_architect-operator-record-check",
+      "title": "Architect Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "central",
+                    "branch",
+                    "on_site"
+                  ],
+                  "description": "The studio class."
+                },
+                "project_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "civic",
+                      "commercial",
+                      "residential",
+                      "institutional",
+                      "industrial"
+                    ]
+                  }
+                },
+                "drawing_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "plan",
+                      "elevation",
+                      "section",
+                      "detail",
+                      "schedule"
+                    ]
+                  }
+                },
+                "revision_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "concept",
+                      "schematic",
+                      "issued",
+                      "superseded"
+                    ]
+                  }
+                },
+                "consultant_classes": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "enum": [
+                      "structural",
+                      "mechanical",
+                      "electrical",
+                      "civil",
+                      "landscape"
+                    ]
+                  }
+                },
+                "submittal_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "product",
+                      "sample",
+                      "shop_drawing",
+                      "closeout"
+                    ]
+                  }
+                },
+                "archive_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "active",
+                      "closed",
+                      "retained"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "studio",
+                          "project",
+                          "drawing",
+                          "revision",
+                          "consultant",
+                          "submittal",
+                          "archive"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by studio class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "studio",
+                    "project",
+                    "drawing",
+                    "revision",
+                    "consultant",
+                    "submittal",
+                    "archive"
+                  ]
+                },
+                "project_class": {
+                  "enum": [
+                    "civic",
+                    "commercial",
+                    "residential",
+                    "institutional",
+                    "industrial"
+                  ]
+                },
+                "drawing_class": {
+                  "enum": [
+                    "plan",
+                    "elevation",
+                    "section",
+                    "detail",
+                    "schedule"
+                  ]
+                },
+                "revision_class": {
+                  "enum": [
+                    "concept",
+                    "schematic",
+                    "issued",
+                    "superseded"
+                  ]
+                },
+                "consultant_class": {
+                  "enum": [
+                    "structural",
+                    "mechanical",
+                    "electrical",
+                    "civil",
+                    "landscape"
+                  ]
+                },
+                "submittal_class": {
+                  "enum": [
+                    "product",
+                    "sample",
+                    "shop_drawing",
+                    "closeout"
+                  ]
+                },
+                "archive_class": {
+                  "enum": [
+                    "active",
+                    "closed",
+                    "retained"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other architect records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Architecture Records: submit an architect operator record, the operator's own list of operator entries by studio class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the studio class (central, branch or on site), the project classes (civic, commercial, residential, institutional or industrial, each a register category only), drawing classes (plan, elevation, section, detail or schedule, each a register category only), revision classes (concept, schematic, issued or superseded, each a register category only), consultant classes (structural, mechanical, electrical, civil or landscape, each a register category only), submittal classes (product, sample, shop drawing or closeout, each a register category only) and archive classes (active, closed or retained, each a register category only) it lists, the stated registered count for each kind (studio, project, drawing, revision, consultant, submittal or archive) and the date span by start and end day; each entry in the other architect records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no day. Verdict architect_operator_record_divergent, architect_operator_record_partial, architect_operator_record_unverified or architect_operator_record_consistent. POST /api/architect-operator-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_architect-studio-record-check",
+      "title": "Architect Studio Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries."
+          },
+          "projects": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "project"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "studio": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Project entries the project record carries, each with its one studio."
+          },
+          "archives": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "archive"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "archive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "studio": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Archive entries the archive record carries, each with its one studio."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "studio"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "studio": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The studio code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the studio stands under."
+                },
+                "project_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of project entries registered at the studio."
+                },
+                "archive_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of archive entries registered at the studio."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Studio entries by opaque studio code, the spine, each under one operator entry with stated registered project and archive totals and the date span."
+          }
+        }
+      },
+      "description": "Agent Architecture Records: submit an architect studio record, the spine, the studio entries by opaque studio code, where each studio entry stands under exactly one operator entry with stated registered project and archive totals, read against the operator, project and archive records; the totals are registered entry counts. The reading moment; each operator entry the operator record carries, with its id and the operator entry code; each project entry with its id, the project code and its one studio; each archive entry with its id, the archive code and its one studio; each studio entry with its id, the studio code, its one operator entry, its stated project and archive totals and its date span by start and end day. Reports studio entries under operator entries the operator record does not carry, stated project totals the projects naming the studio do not answer to, stated archive totals the archives naming the studio do not answer to, date spans that end before they start, studio codes entered twice and studio entries with no start. Verdict architect_studio_record_divergent, architect_studio_record_partial, architect_studio_record_unverified or architect_studio_record_consistent. POST /api/architect-studio-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_architect-project-record-check",
+      "title": "Architect Project Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "studios": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "studio"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "studio": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Studio entries the studio record carries, each with its start."
+          },
+          "drawings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "drawing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "drawing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Drawing entries the drawing record carries, each with its one project."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "project"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The project code."
+                },
+                "studio": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one studio the project stands in."
+                },
+                "project_class": {
+                  "enum": [
+                    "civic",
+                    "commercial",
+                    "residential",
+                    "institutional",
+                    "industrial"
+                  ],
+                  "description": "The project class, a register category only."
+                },
+                "drawing_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of drawing entries stated for the project, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Project entries by opaque project code, each in one studio with one project class, a stated drawing total and the date span."
+          }
+        }
+      },
+      "description": "Agent Architecture Records: submit an architect project record, the project entries by opaque project code, where each project stands in exactly one studio from the studio's start with one project class and a stated drawing total, read against the studio and drawing records; the project class is a register category only and the drawing total a registered total only. The reading moment; each studio entry the studio record carries, with its id, the studio code and its start day; each drawing entry with its id, the drawing code and its one project; each project entry with its id, the project code, its studio, its project class (civic, commercial, residential, institutional or industrial, each a register category only), its stated drawing total and its date span by start and end day. Reports projects in studios the studio record does not carry, project codes claimed in two studios, stated drawing totals the drawings naming the project do not answer to, projects starting before their studio, date spans that end before they start, project codes entered twice in one studio, project entries with no start and project entries with no stated drawing total. Verdict architect_project_record_divergent, architect_project_record_partial, architect_project_record_unverified or architect_project_record_consistent. POST /api/architect-project-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_architect-drawing-record-check",
+      "title": "Architect Drawing Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "projects": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "project"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Project entries the project record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "drawing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "drawing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The drawing code."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one project the drawing names."
+                },
+                "drawing_class": {
+                  "enum": [
+                    "plan",
+                    "elevation",
+                    "section",
+                    "detail",
+                    "schedule"
+                  ],
+                  "description": "The drawing class, a register category only."
+                },
+                "sheet_code": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one opaque sheet code the drawing carries."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Drawing entries by opaque drawing code, each naming one project, one drawing class and one opaque sheet code over the stated span."
+          }
+        }
+      },
+      "description": "Agent Architecture Records: submit an architect drawing record, the drawing entries by opaque drawing code, where each drawing names exactly one project, one drawing class and one opaque sheet code over a stated span, read against the project record; the drawing class is a register category only. The reading moment; each project entry the project record carries, with its id, the project code and its start day; each drawing entry with its id, the drawing code, its project, its drawing class (plan, elevation, section, detail or schedule, each a register category only), its sheet code and its date span by start and end day. Reports drawings naming projects the project record does not carry, drawing codes claimed on two projects, sheet codes two drawings on one project both carry, drawings starting before their project, date spans that end before they start, drawing codes entered twice on one project, drawing entries with no start and drawing entries with no sheet code. Verdict architect_drawing_record_divergent, architect_drawing_record_partial, architect_drawing_record_unverified or architect_drawing_record_consistent. POST /api/architect-drawing-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_architect-revision-record-check",
+      "title": "Architect Revision Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "drawings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "drawing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "drawing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Drawing entries the drawing record carries, each with its one project and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "revision"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "revision": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The revision code."
+                },
+                "drawing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one drawing entry the revision names, by drawing code."
+                },
+                "revision_class": {
+                  "enum": [
+                    "concept",
+                    "schematic",
+                    "issued",
+                    "superseded"
+                  ],
+                  "description": "The revision class, a register category only."
+                },
+                "supersedes": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The revision code this revision supersedes, or none."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Revision entries by revision code, each naming one drawing entry, one revision class and the revision it supersedes by code or none over the stated span."
+          }
+        }
+      },
+      "description": "Agent Architecture Records: submit an architect revision record, the revision entries by revision code, where each revision names exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, read against the drawing record; the revision class is a register category only. The reading moment; each drawing entry the drawing record carries, with its id, the drawing code, its one project and its start day; each revision entry with its id, the revision code, its drawing entry by drawing code, its revision class (concept, schematic, issued or superseded, each a register category only), the revision it supersedes by code or none and its date span by start and end day. Reports revisions naming drawing entries the drawing record does not carry, superseded revisions the revision record does not carry or that stand on another drawing, revisions superseding a revision that starts after them, revisions starting before their drawing, date spans that end before they start, revision codes entered twice, revision entries with no start and revision entries stating neither a superseded revision nor none. Verdict architect_revision_record_divergent, architect_revision_record_partial, architect_revision_record_unverified or architect_revision_record_consistent. POST /api/architect-revision-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_architect-consultant-record-check",
+      "title": "Architect Consultant Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "projects": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "project"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Project entries the project record carries."
+          },
+          "drawings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "drawing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "drawing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Drawing entries the drawing record carries, each with its one project."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "consultant"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "consultant": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The consultant code."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one project the consultant entry names."
+                },
+                "consultant_class": {
+                  "enum": [
+                    "structural",
+                    "mechanical",
+                    "electrical",
+                    "civil",
+                    "landscape"
+                  ],
+                  "description": "The consultant class, a register category only."
+                },
+                "touched_drawings": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The drawings the consultant entry touches, by drawing code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Consultant entries by consultant code, each naming one project and one consultant class with the drawings it touches by code over the stated span."
+          }
+        }
+      },
+      "description": "Agent Architecture Records: submit an architect consultant record, the consultant entries by consultant code, where each entry names exactly one project and one consultant class with the drawings it touches by code over a stated span, read against the project and drawing records; the consultant class is a register category only, never a firm or a person. The reading moment; each project entry the project record carries, with its id and the project code; each drawing entry with its id, the drawing code and its one project; each consultant entry with its id, the consultant code, its project, its consultant class (structural, mechanical, electrical, civil or landscape, each a register category only), the drawings it touches by code and its date span by start and end day. Reports entries naming projects the project record does not carry, touched drawings the drawing record does not carry, touched drawings on another project, date spans that end before they start, consultant codes entered twice, entries with no start and entries touching no drawing. Verdict architect_consultant_record_divergent, architect_consultant_record_partial, architect_consultant_record_unverified or architect_consultant_record_consistent. POST /api/architect-consultant-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_architect-submittal-record-check",
+      "title": "Architect Submittal Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "projects": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "project"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Project entries the project record carries."
+          },
+          "drawings": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "drawing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "drawing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Drawing entries the drawing record carries, each with its one project and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "submittal"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "submittal": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The submittal code."
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one project the submittal names."
+                },
+                "submittal_class": {
+                  "enum": [
+                    "product",
+                    "sample",
+                    "shop_drawing",
+                    "closeout"
+                  ],
+                  "description": "The submittal class, a register category only."
+                },
+                "answered_drawings": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The drawings the submittal answers, by drawing code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Submittal entries by submittal code, each naming one project and one submittal class with the drawings it answers by code over the stated span."
+          }
+        }
+      },
+      "description": "Agent Architecture Records: submit an architect submittal record, the submittal entries by submittal code, where each entry names exactly one project and one submittal class with the drawings it answers by code over a stated span, read against the project and drawing records; the submittal class is a register category only. The reading moment; each project entry the project record carries, with its id and the project code; each drawing entry with its id, the drawing code, its one project and its start day; each submittal entry with its id, the submittal code, its project, its submittal class (product, sample, shop drawing or closeout, each a register category only), the drawings it answers by code and its date span by start and end day. Reports entries naming projects the project record does not carry, answered drawings the drawing record does not carry, answered drawings on another project, entries starting before a drawing they answer starts, date spans that end before they start, submittal codes entered twice, entries with no start and entries answering no drawing. Verdict architect_submittal_record_divergent, architect_submittal_record_partial, architect_submittal_record_unverified or architect_submittal_record_consistent. POST /api/architect-submittal-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_architect-archive-record-check",
+      "title": "Architect Archive Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "studios": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "studio"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "studio": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Studio entries the studio record carries."
+          },
+          "projects": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "project"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "project": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "studio": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "drawing_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Project entries the project record carries, each with its one studio and its stated drawing total."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "archive"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "archive": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The archive code."
+                },
+                "studio": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one studio the archive names."
+                },
+                "archive_class": {
+                  "enum": [
+                    "active",
+                    "closed",
+                    "retained"
+                  ],
+                  "description": "The archive class, a register category only."
+                },
+                "closed_projects": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The projects the archive closes, by project code."
+                },
+                "drawing_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of drawing entries stated for the archive, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Archive entries by archive code, each naming one studio and one archive class with the projects it closes by code, a stated drawing total and the date span."
+          }
+        }
+      },
+      "description": "Agent Architecture Records: submit an architect archive record, the archive entries by archive code, where each entry names exactly one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, read against the studio and project records; the archive class is a register category only and the drawing total a registered total only. The reading moment; each studio entry the studio record carries, with its id and the studio code; each project entry with its id, the project code, its one studio and its stated drawing total; each archive entry with its id, the archive code, its studio, its archive class (active, closed or retained, each a register category only), the projects it closes by code, its stated drawing total and its date span by start and end day. Reports entries naming studios the studio record does not carry, closed projects the project record does not carry, closed projects standing in another studio, stated drawing totals that do not recompute from the projects closed, date spans that end before they start, archive codes entered twice, entries with no start and entries closing no project. Verdict architect_archive_record_divergent, architect_archive_record_partial, architect_archive_record_unverified or architect_archive_record_consistent. POST /api/architect-archive-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
