@@ -31,9 +31,9 @@ print(json.dumps(result["serverInfo"], indent=2))
 ' "$endpoint"
 
   mcp_post "$endpoint" '{"jsonrpc":"2.0","method":"notifications/initialized"}' > /dev/null
-  expected_count=1159
+  expected_count=1167
   if [[ "$endpoint" == 'https://weverlabs.com/mcp-free' ]]; then
-    expected_count=264
+    expected_count=266
   fi
 
   echo "Checking advertised tools: $endpoint"

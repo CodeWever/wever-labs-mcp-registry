@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.116",
+  "version": "0.8.2-registry.117",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1159 main tools, including 1142 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 264 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1167 main tools, including 1150 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 266 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -214774,6 +214774,1212 @@
         }
       },
       "description": "Agent Mushroom Farm Records: submit a mushroom farm drying record, the drying entries by drying code, where each drying names exactly one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, read against the operator and harvest records; the drying class is a register category only and the quantity total a registered total only. The reading moment; each operator entry the operator record carries, with its id and the operator entry code; each harvest lot entry with its id, the lot code and its stated quantity total; each drying entry with its id, the drying code, its operator entry, its drying class (air, heated or vacuum, each a register category only), the harvest lots it closes by code, its stated quantity total and its date span by start and end day. Reports dryings naming operator entries the operator record does not carry, closed harvest lots the harvest record does not carry, harvest lots closed by more than one drying, stated quantity totals above the units the closed lots state, date spans that end before they start, drying codes entered twice, drying entries with no start and dryings closing no harvest lot. Verdict mushroom_drying_record_divergent, mushroom_drying_record_partial, mushroom_drying_record_unverified or mushroom_drying_record_consistent. POST /api/mushroom-drying-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cowork-operator-record-check",
+      "title": "Coworking Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "open",
+                    "dedicated",
+                    "mixed",
+                    "event"
+                  ],
+                  "description": "The floor class."
+                },
+                "desk_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "hot",
+                      "dedicated",
+                      "standing",
+                      "bench"
+                    ]
+                  }
+                },
+                "office_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "private",
+                      "suite",
+                      "team",
+                      "focus"
+                    ]
+                  }
+                },
+                "occupancy_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "daily",
+                      "weekly",
+                      "monthly",
+                      "term"
+                    ]
+                  }
+                },
+                "turnover_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "standard",
+                      "deep",
+                      "reset",
+                      "repair"
+                    ]
+                  }
+                },
+                "amenity_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "meeting",
+                      "phone",
+                      "kitchen",
+                      "lounge"
+                    ]
+                  }
+                },
+                "access_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "card",
+                      "code",
+                      "staffed",
+                      "remote"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "floor",
+                          "desk",
+                          "office",
+                          "occupancy",
+                          "turnover",
+                          "amenity",
+                          "access"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by floor class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "floor",
+                    "desk",
+                    "office",
+                    "occupancy",
+                    "turnover",
+                    "amenity",
+                    "access"
+                  ]
+                },
+                "desk_class": {
+                  "enum": [
+                    "hot",
+                    "dedicated",
+                    "standing",
+                    "bench"
+                  ]
+                },
+                "office_class": {
+                  "enum": [
+                    "private",
+                    "suite",
+                    "team",
+                    "focus"
+                  ]
+                },
+                "occupancy_class": {
+                  "enum": [
+                    "daily",
+                    "weekly",
+                    "monthly",
+                    "term"
+                  ]
+                },
+                "turnover_class": {
+                  "enum": [
+                    "standard",
+                    "deep",
+                    "reset",
+                    "repair"
+                  ]
+                },
+                "amenity_class": {
+                  "enum": [
+                    "meeting",
+                    "phone",
+                    "kitchen",
+                    "lounge"
+                  ]
+                },
+                "access_class": {
+                  "enum": [
+                    "card",
+                    "code",
+                    "staffed",
+                    "remote"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other coworking records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Coworking Records: submit a coworking operator record, the operator's own list of operator entries by floor class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the floor class (open, dedicated, mixed or event), the desk classes (hot, dedicated, standing or bench, each a register category only), office classes (private, suite, team or focus, each a register category only), occupancy classes (daily, weekly, monthly or term, each a register category only), turnover classes (standard, deep, reset or repair, each a register category only), amenity classes (meeting, phone, kitchen or lounge, each a register category only) and access classes (card, code, staffed or remote, each a register category only) it lists, the stated registered count for each kind (floor, desk, office, occupancy, turnover, amenity or access) and the date span by start and end day; each entry in the other coworking records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no date. Verdict cowork_operator_record_divergent, cowork_operator_record_partial, cowork_operator_record_unverified or cowork_operator_record_consistent. POST /api/cowork-operator-record-check. Reads the coworking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no occupancy, turnover or access, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Coworking Records reads a coworking operator’s own register paper: the coworking operator, floor, desk, office, occupancy, turnover, amenity and access records, as entries by floor class, desk class, office class, occupancy class, turnover class, amenity class and access class with operator entry codes, opaque floor, desk, office, occupancy, turnover, amenity and access entry codes, stated counts, desk totals, office totals, occupancy totals, unit totals and entry totals, days and date spans only: what the operator registered by kind, each floor under one operator entry with one floor class and stated desk and office totals, each desk and each office naming exactly one floor with one class and a stated occupancy total over a stated span, each occupancy standing against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, each turnover closing exactly one occupancy with one turnover class and a stated unit total over a stated span, each amenity naming exactly one floor with one amenity class and a stated unit total over a stated span, and each access entry naming exactly one floor with one access class and a stated entry total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a floor entry, a desk entry, an office entry, an occupancy entry, a turnover entry, an amenity entry, an access entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Members, companies, tenants, staff and personal data of every kind, leases, rents, prices, sales, revenue, invoices, deposits and every sum of money, bookings and reservations, premises and addresses beyond opaque floor codes, credentials and identities, safety, inspection, permit and compliance records, condition findings and narratives are no input to these checks. The ground is the operator’s own coworking register paper, read as one joined floor to turnover graph: one operator’s floors carrying coded desks and offices, occupancy spans standing against those coded units, turnovers closing the occupancy spans, and amenities and access entries answering to a floor. The operator record’s entries by floor class (open, dedicated, mixed or event) with the desk classes (hot, dedicated, standing or bench), office classes (private, suite, team or focus), occupancy classes (daily, weekly, monthly or term), turnover classes (standard, deep, reset or repair), amenity classes (meeting, phone, kitchen or lounge) and access classes (card, code, staffed or remote) each lists, every class a register category only, stated registered counts by kind (floor, desk, office, occupancy, turnover, amenity or access) and a date span; floor entries, each under exactly one operator entry the operator record carries from its start, with a stated desk total and a stated office total that recompute from the desks and offices naming the floor; desk entries and office entries, each naming exactly one floor the floor record carries from its start with a stated occupancy total; occupancy entries, the spine, each standing against exactly one coded unit carried as a desk or an office alone from that unit’s start, the unit totals standing against a unit staying within its stated occupancy total; turnover entries, each closing exactly one occupancy the occupancy record carries, starting no earlier than that occupancy span ends and stating no more units than it states; and amenity entries and access entries, each naming exactly one floor the floor record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-coworking-records-contract. Human page: https://weverlabs.com/agent-coworking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cowork-floor-record-check",
+      "title": "Coworking Floor Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "desks": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "desk"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "desk": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Desk entries the desk record carries, each with its one floor."
+          },
+          "offices": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "office"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "office": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Office entries the office record carries, each with its one floor."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "floor"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The floor code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the floor stands under."
+                },
+                "floor_class": {
+                  "enum": [
+                    "open",
+                    "dedicated",
+                    "mixed",
+                    "event"
+                  ],
+                  "description": "The floor class, a register category only."
+                },
+                "desk_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of desk entries registered on the floor, a registered total only."
+                },
+                "office_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of office entries registered on the floor, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Floor entries by opaque floor code, each under one operator entry with one floor class, a stated desk total, a stated office total and the date span."
+          }
+        }
+      },
+      "description": "Agent Coworking Records: submit a coworking floor record, the floor entries by opaque floor code, where each floor entry stands under exactly one operator entry with one floor class, a stated desk total and a stated office total, read against the operator, desk and office records; both totals are registered entry counts, never premises totals. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each desk entry with its id, the desk code and its one floor; each office entry with its id, the office code and its one floor; each floor entry with its id, the floor code, its one operator entry, its floor class (open, dedicated, mixed or event), its stated desk total, its stated office total and its date span by start and end day. Reports floor entries under operator entries the operator record does not carry, floor codes claimed under two operator entries, stated desk totals the desks naming the floor do not answer to, stated office totals the offices naming the floor do not answer to, floors starting before their operator entry, date spans that end before they start, floor codes entered twice, floor entries with no start and floor entries with no stated desk or office total. Verdict cowork_floor_record_divergent, cowork_floor_record_partial, cowork_floor_record_unverified or cowork_floor_record_consistent. POST /api/cowork-floor-record-check. Reads the coworking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no occupancy, turnover or access, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Coworking Records reads a coworking operator’s own register paper: the coworking operator, floor, desk, office, occupancy, turnover, amenity and access records, as entries by floor class, desk class, office class, occupancy class, turnover class, amenity class and access class with operator entry codes, opaque floor, desk, office, occupancy, turnover, amenity and access entry codes, stated counts, desk totals, office totals, occupancy totals, unit totals and entry totals, days and date spans only: what the operator registered by kind, each floor under one operator entry with one floor class and stated desk and office totals, each desk and each office naming exactly one floor with one class and a stated occupancy total over a stated span, each occupancy standing against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, each turnover closing exactly one occupancy with one turnover class and a stated unit total over a stated span, each amenity naming exactly one floor with one amenity class and a stated unit total over a stated span, and each access entry naming exactly one floor with one access class and a stated entry total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a floor entry, a desk entry, an office entry, an occupancy entry, a turnover entry, an amenity entry, an access entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Members, companies, tenants, staff and personal data of every kind, leases, rents, prices, sales, revenue, invoices, deposits and every sum of money, bookings and reservations, premises and addresses beyond opaque floor codes, credentials and identities, safety, inspection, permit and compliance records, condition findings and narratives are no input to these checks. The ground is the operator’s own coworking register paper, read as one joined floor to turnover graph: one operator’s floors carrying coded desks and offices, occupancy spans standing against those coded units, turnovers closing the occupancy spans, and amenities and access entries answering to a floor. The operator record’s entries by floor class (open, dedicated, mixed or event) with the desk classes (hot, dedicated, standing or bench), office classes (private, suite, team or focus), occupancy classes (daily, weekly, monthly or term), turnover classes (standard, deep, reset or repair), amenity classes (meeting, phone, kitchen or lounge) and access classes (card, code, staffed or remote) each lists, every class a register category only, stated registered counts by kind (floor, desk, office, occupancy, turnover, amenity or access) and a date span; floor entries, each under exactly one operator entry the operator record carries from its start, with a stated desk total and a stated office total that recompute from the desks and offices naming the floor; desk entries and office entries, each naming exactly one floor the floor record carries from its start with a stated occupancy total; occupancy entries, the spine, each standing against exactly one coded unit carried as a desk or an office alone from that unit’s start, the unit totals standing against a unit staying within its stated occupancy total; turnover entries, each closing exactly one occupancy the occupancy record carries, starting no earlier than that occupancy span ends and stating no more units than it states; and amenity entries and access entries, each naming exactly one floor the floor record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-coworking-records-contract. Human page: https://weverlabs.com/agent-coworking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cowork-desk-record-check",
+      "title": "Coworking Desk Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "floors": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "floor"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Floor entries the floor record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "desk"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "desk": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The desk code."
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one floor the desk names."
+                },
+                "desk_class": {
+                  "enum": [
+                    "hot",
+                    "dedicated",
+                    "standing",
+                    "bench"
+                  ],
+                  "description": "The desk class, a register category only."
+                },
+                "occupancy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of occupancy units stated for the desk over its span, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Desk entries by opaque desk code, each naming one floor with one desk class and a stated occupancy total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Coworking Records: submit a coworking desk record, the desk entries by opaque code, where each desk entry names exactly one floor with one desk class and a stated occupancy total over a stated span, read against the floor record; the desk code is an opaque coded unit and the occupancy total a registered total only. The reading moment; each floor entry the floor record carries, with its id, the floor code and its start; each desk entry with its id, its code, its one floor, its desk class (hot, dedicated, standing or bench, each a register category only), its stated occupancy total and its date span by start and end day. Reports desk entries naming floors the floor record does not carry, codes claimed on two floors, desk entries starting before their floor, date spans that end before they start, codes entered twice, entries with no start and entries with no stated occupancy total. Verdict cowork_desk_record_divergent, cowork_desk_record_partial, cowork_desk_record_unverified or cowork_desk_record_consistent. POST /api/cowork-desk-record-check. Reads the coworking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no occupancy, turnover or access, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Coworking Records reads a coworking operator’s own register paper: the coworking operator, floor, desk, office, occupancy, turnover, amenity and access records, as entries by floor class, desk class, office class, occupancy class, turnover class, amenity class and access class with operator entry codes, opaque floor, desk, office, occupancy, turnover, amenity and access entry codes, stated counts, desk totals, office totals, occupancy totals, unit totals and entry totals, days and date spans only: what the operator registered by kind, each floor under one operator entry with one floor class and stated desk and office totals, each desk and each office naming exactly one floor with one class and a stated occupancy total over a stated span, each occupancy standing against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, each turnover closing exactly one occupancy with one turnover class and a stated unit total over a stated span, each amenity naming exactly one floor with one amenity class and a stated unit total over a stated span, and each access entry naming exactly one floor with one access class and a stated entry total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a floor entry, a desk entry, an office entry, an occupancy entry, a turnover entry, an amenity entry, an access entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Members, companies, tenants, staff and personal data of every kind, leases, rents, prices, sales, revenue, invoices, deposits and every sum of money, bookings and reservations, premises and addresses beyond opaque floor codes, credentials and identities, safety, inspection, permit and compliance records, condition findings and narratives are no input to these checks. The ground is the operator’s own coworking register paper, read as one joined floor to turnover graph: one operator’s floors carrying coded desks and offices, occupancy spans standing against those coded units, turnovers closing the occupancy spans, and amenities and access entries answering to a floor. The operator record’s entries by floor class (open, dedicated, mixed or event) with the desk classes (hot, dedicated, standing or bench), office classes (private, suite, team or focus), occupancy classes (daily, weekly, monthly or term), turnover classes (standard, deep, reset or repair), amenity classes (meeting, phone, kitchen or lounge) and access classes (card, code, staffed or remote) each lists, every class a register category only, stated registered counts by kind (floor, desk, office, occupancy, turnover, amenity or access) and a date span; floor entries, each under exactly one operator entry the operator record carries from its start, with a stated desk total and a stated office total that recompute from the desks and offices naming the floor; desk entries and office entries, each naming exactly one floor the floor record carries from its start with a stated occupancy total; occupancy entries, the spine, each standing against exactly one coded unit carried as a desk or an office alone from that unit’s start, the unit totals standing against a unit staying within its stated occupancy total; turnover entries, each closing exactly one occupancy the occupancy record carries, starting no earlier than that occupancy span ends and stating no more units than it states; and amenity entries and access entries, each naming exactly one floor the floor record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-coworking-records-contract. Human page: https://weverlabs.com/agent-coworking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cowork-office-record-check",
+      "title": "Coworking Office Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "floors": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "floor"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Floor entries the floor record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "office"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "office": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The office code."
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one floor the office names."
+                },
+                "office_class": {
+                  "enum": [
+                    "private",
+                    "suite",
+                    "team",
+                    "focus"
+                  ],
+                  "description": "The office class, a register category only."
+                },
+                "occupancy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of occupancy units stated for the office over its span, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Office entries by opaque office code, each naming one floor with one office class and a stated occupancy total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Coworking Records: submit a coworking office record, the office entries by opaque code, where each office entry names exactly one floor with one office class and a stated occupancy total over a stated span, read against the floor record; the office code is an opaque coded unit and the occupancy total a registered total only. The reading moment; each floor entry the floor record carries, with its id, the floor code and its start; each office entry with its id, its code, its one floor, its office class (private, suite, team or focus, each a register category only), its stated occupancy total and its date span by start and end day. Reports office entries naming floors the floor record does not carry, codes claimed on two floors, office entries starting before their floor, date spans that end before they start, codes entered twice, entries with no start and entries with no stated occupancy total. Verdict cowork_office_record_divergent, cowork_office_record_partial, cowork_office_record_unverified or cowork_office_record_consistent. POST /api/cowork-office-record-check. Reads the coworking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no occupancy, turnover or access, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Coworking Records reads a coworking operator’s own register paper: the coworking operator, floor, desk, office, occupancy, turnover, amenity and access records, as entries by floor class, desk class, office class, occupancy class, turnover class, amenity class and access class with operator entry codes, opaque floor, desk, office, occupancy, turnover, amenity and access entry codes, stated counts, desk totals, office totals, occupancy totals, unit totals and entry totals, days and date spans only: what the operator registered by kind, each floor under one operator entry with one floor class and stated desk and office totals, each desk and each office naming exactly one floor with one class and a stated occupancy total over a stated span, each occupancy standing against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, each turnover closing exactly one occupancy with one turnover class and a stated unit total over a stated span, each amenity naming exactly one floor with one amenity class and a stated unit total over a stated span, and each access entry naming exactly one floor with one access class and a stated entry total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a floor entry, a desk entry, an office entry, an occupancy entry, a turnover entry, an amenity entry, an access entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Members, companies, tenants, staff and personal data of every kind, leases, rents, prices, sales, revenue, invoices, deposits and every sum of money, bookings and reservations, premises and addresses beyond opaque floor codes, credentials and identities, safety, inspection, permit and compliance records, condition findings and narratives are no input to these checks. The ground is the operator’s own coworking register paper, read as one joined floor to turnover graph: one operator’s floors carrying coded desks and offices, occupancy spans standing against those coded units, turnovers closing the occupancy spans, and amenities and access entries answering to a floor. The operator record’s entries by floor class (open, dedicated, mixed or event) with the desk classes (hot, dedicated, standing or bench), office classes (private, suite, team or focus), occupancy classes (daily, weekly, monthly or term), turnover classes (standard, deep, reset or repair), amenity classes (meeting, phone, kitchen or lounge) and access classes (card, code, staffed or remote) each lists, every class a register category only, stated registered counts by kind (floor, desk, office, occupancy, turnover, amenity or access) and a date span; floor entries, each under exactly one operator entry the operator record carries from its start, with a stated desk total and a stated office total that recompute from the desks and offices naming the floor; desk entries and office entries, each naming exactly one floor the floor record carries from its start with a stated occupancy total; occupancy entries, the spine, each standing against exactly one coded unit carried as a desk or an office alone from that unit’s start, the unit totals standing against a unit staying within its stated occupancy total; turnover entries, each closing exactly one occupancy the occupancy record carries, starting no earlier than that occupancy span ends and stating no more units than it states; and amenity entries and access entries, each naming exactly one floor the floor record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-coworking-records-contract. Human page: https://weverlabs.com/agent-coworking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cowork-occupancy-record-check",
+      "title": "Coworking Occupancy Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "desks": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "desk"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "desk": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "occupancy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Desk entries the desk record carries, each with its stated occupancy total and its start; an empty list states that the register carries none."
+          },
+          "offices": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "office"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "office": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "occupancy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Office entries the office record carries, each with its stated occupancy total and its start; an empty list states that the register carries none."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "occupancy"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "occupancy": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The occupancy code."
+                },
+                "coded_unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one coded unit the occupancy stands against, a desk code or an office code."
+                },
+                "occupancy_class": {
+                  "enum": [
+                    "daily",
+                    "weekly",
+                    "monthly",
+                    "term"
+                  ],
+                  "description": "The occupancy class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the occupancy, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Occupancy entries by occupancy code, each standing against one coded unit, a desk or an office, with one occupancy class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Coworking Records: submit a coworking occupancy record, the spine, the occupancy entries by occupancy code, where each occupancy stands against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, read against the desk and office records; the occupancy class is a register span class only and the unit total a registered total only. The reading moment; each desk entry the desk record carries, with its id, the desk code, its stated occupancy total and its start; each office entry the office record carries, with its id, the office code, its stated occupancy total and its start; each occupancy entry with its id, the occupancy code, its one coded unit, its occupancy class (daily, weekly, monthly or term, each a register category only), its stated unit total and its date span by start and end day. Reports occupancies naming a coded unit neither record carries, coded units both records carry, occupancy codes claimed against two coded units, occupancies whose stated unit totals run above their coded unit's stated occupancy total, occupancies starting before their coded unit, date spans that end before they start, occupancy codes entered twice, occupancy entries with no start and occupancy entries with no stated unit total. Verdict cowork_occupancy_record_divergent, cowork_occupancy_record_partial, cowork_occupancy_record_unverified or cowork_occupancy_record_consistent. POST /api/cowork-occupancy-record-check. Reads the coworking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no occupancy, turnover or access, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Coworking Records reads a coworking operator’s own register paper: the coworking operator, floor, desk, office, occupancy, turnover, amenity and access records, as entries by floor class, desk class, office class, occupancy class, turnover class, amenity class and access class with operator entry codes, opaque floor, desk, office, occupancy, turnover, amenity and access entry codes, stated counts, desk totals, office totals, occupancy totals, unit totals and entry totals, days and date spans only: what the operator registered by kind, each floor under one operator entry with one floor class and stated desk and office totals, each desk and each office naming exactly one floor with one class and a stated occupancy total over a stated span, each occupancy standing against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, each turnover closing exactly one occupancy with one turnover class and a stated unit total over a stated span, each amenity naming exactly one floor with one amenity class and a stated unit total over a stated span, and each access entry naming exactly one floor with one access class and a stated entry total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a floor entry, a desk entry, an office entry, an occupancy entry, a turnover entry, an amenity entry, an access entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Members, companies, tenants, staff and personal data of every kind, leases, rents, prices, sales, revenue, invoices, deposits and every sum of money, bookings and reservations, premises and addresses beyond opaque floor codes, credentials and identities, safety, inspection, permit and compliance records, condition findings and narratives are no input to these checks. The ground is the operator’s own coworking register paper, read as one joined floor to turnover graph: one operator’s floors carrying coded desks and offices, occupancy spans standing against those coded units, turnovers closing the occupancy spans, and amenities and access entries answering to a floor. The operator record’s entries by floor class (open, dedicated, mixed or event) with the desk classes (hot, dedicated, standing or bench), office classes (private, suite, team or focus), occupancy classes (daily, weekly, monthly or term), turnover classes (standard, deep, reset or repair), amenity classes (meeting, phone, kitchen or lounge) and access classes (card, code, staffed or remote) each lists, every class a register category only, stated registered counts by kind (floor, desk, office, occupancy, turnover, amenity or access) and a date span; floor entries, each under exactly one operator entry the operator record carries from its start, with a stated desk total and a stated office total that recompute from the desks and offices naming the floor; desk entries and office entries, each naming exactly one floor the floor record carries from its start with a stated occupancy total; occupancy entries, the spine, each standing against exactly one coded unit carried as a desk or an office alone from that unit’s start, the unit totals standing against a unit staying within its stated occupancy total; turnover entries, each closing exactly one occupancy the occupancy record carries, starting no earlier than that occupancy span ends and stating no more units than it states; and amenity entries and access entries, each naming exactly one floor the floor record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-coworking-records-contract. Human page: https://weverlabs.com/agent-coworking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cowork-turnover-record-check",
+      "title": "Coworking Turnover Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "occupancies": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "occupancy"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "occupancy": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Occupancy entries the occupancy record carries, each with its stated unit total and date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "turnover"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "turnover": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The turnover code."
+                },
+                "occupancy": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one occupancy the turnover closes."
+                },
+                "turnover_class": {
+                  "enum": [
+                    "standard",
+                    "deep",
+                    "reset",
+                    "repair"
+                  ],
+                  "description": "The turnover class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the turnover, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Turnover entries by turnover code, each closing one occupancy with one turnover class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Coworking Records: submit a coworking turnover record, the turnover entries by turnover code, where each turnover closes exactly one occupancy with one turnover class and a stated unit total over a stated span, read against the occupancy record; the turnover class is a register category only and the entry closing paper only. The reading moment; each occupancy entry the occupancy record carries, with its id, the occupancy code, its stated unit total and its date span; each turnover entry with its id, the turnover code, its one occupancy, its turnover class (standard, deep, reset or repair, each a register category only), its stated unit total and its date span by start and end day. Reports turnovers answering to occupancies the occupancy record does not carry, turnover codes claimed under two occupancies, stated unit totals above the unit total the occupancy states, turnovers starting before the occupancy span they close ends, date spans that end before they start, turnover codes entered twice, turnover entries with no start and turnover entries with no stated unit total. Verdict cowork_turnover_record_divergent, cowork_turnover_record_partial, cowork_turnover_record_unverified or cowork_turnover_record_consistent. POST /api/cowork-turnover-record-check. Reads the coworking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no occupancy, turnover or access, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Coworking Records reads a coworking operator’s own register paper: the coworking operator, floor, desk, office, occupancy, turnover, amenity and access records, as entries by floor class, desk class, office class, occupancy class, turnover class, amenity class and access class with operator entry codes, opaque floor, desk, office, occupancy, turnover, amenity and access entry codes, stated counts, desk totals, office totals, occupancy totals, unit totals and entry totals, days and date spans only: what the operator registered by kind, each floor under one operator entry with one floor class and stated desk and office totals, each desk and each office naming exactly one floor with one class and a stated occupancy total over a stated span, each occupancy standing against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, each turnover closing exactly one occupancy with one turnover class and a stated unit total over a stated span, each amenity naming exactly one floor with one amenity class and a stated unit total over a stated span, and each access entry naming exactly one floor with one access class and a stated entry total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a floor entry, a desk entry, an office entry, an occupancy entry, a turnover entry, an amenity entry, an access entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Members, companies, tenants, staff and personal data of every kind, leases, rents, prices, sales, revenue, invoices, deposits and every sum of money, bookings and reservations, premises and addresses beyond opaque floor codes, credentials and identities, safety, inspection, permit and compliance records, condition findings and narratives are no input to these checks. The ground is the operator’s own coworking register paper, read as one joined floor to turnover graph: one operator’s floors carrying coded desks and offices, occupancy spans standing against those coded units, turnovers closing the occupancy spans, and amenities and access entries answering to a floor. The operator record’s entries by floor class (open, dedicated, mixed or event) with the desk classes (hot, dedicated, standing or bench), office classes (private, suite, team or focus), occupancy classes (daily, weekly, monthly or term), turnover classes (standard, deep, reset or repair), amenity classes (meeting, phone, kitchen or lounge) and access classes (card, code, staffed or remote) each lists, every class a register category only, stated registered counts by kind (floor, desk, office, occupancy, turnover, amenity or access) and a date span; floor entries, each under exactly one operator entry the operator record carries from its start, with a stated desk total and a stated office total that recompute from the desks and offices naming the floor; desk entries and office entries, each naming exactly one floor the floor record carries from its start with a stated occupancy total; occupancy entries, the spine, each standing against exactly one coded unit carried as a desk or an office alone from that unit’s start, the unit totals standing against a unit staying within its stated occupancy total; turnover entries, each closing exactly one occupancy the occupancy record carries, starting no earlier than that occupancy span ends and stating no more units than it states; and amenity entries and access entries, each naming exactly one floor the floor record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-coworking-records-contract. Human page: https://weverlabs.com/agent-coworking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cowork-amenity-record-check",
+      "title": "Coworking Amenity Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "floors": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "floor"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Floor entries the floor record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "amenity"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "amenity": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The amenity code."
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one floor the amenity names."
+                },
+                "amenity_class": {
+                  "enum": [
+                    "meeting",
+                    "phone",
+                    "kitchen",
+                    "lounge"
+                  ],
+                  "description": "The amenity class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the amenity, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Amenity entries by opaque amenity code, each naming one floor with one amenity class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Coworking Records: submit a coworking amenity record, the amenity entries by opaque code, where each amenity entry names exactly one floor with one amenity class and a stated unit total over a stated span, read against the floor record; the amenity class is a register category only and the unit total a registered total only. The reading moment; each floor entry the floor record carries, with its id, the floor code and its start; each amenity entry with its id, its code, its one floor, its amenity class (meeting, phone, kitchen or lounge, each a register category only), its stated unit total and its date span by start and end day. Reports amenity entries naming floors the floor record does not carry, codes claimed on two floors, amenity entries starting before their floor, date spans that end before they start, codes entered twice, entries with no start and entries with no stated unit total. Verdict cowork_amenity_record_divergent, cowork_amenity_record_partial, cowork_amenity_record_unverified or cowork_amenity_record_consistent. POST /api/cowork-amenity-record-check. Reads the coworking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no occupancy, turnover or access, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Coworking Records reads a coworking operator’s own register paper: the coworking operator, floor, desk, office, occupancy, turnover, amenity and access records, as entries by floor class, desk class, office class, occupancy class, turnover class, amenity class and access class with operator entry codes, opaque floor, desk, office, occupancy, turnover, amenity and access entry codes, stated counts, desk totals, office totals, occupancy totals, unit totals and entry totals, days and date spans only: what the operator registered by kind, each floor under one operator entry with one floor class and stated desk and office totals, each desk and each office naming exactly one floor with one class and a stated occupancy total over a stated span, each occupancy standing against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, each turnover closing exactly one occupancy with one turnover class and a stated unit total over a stated span, each amenity naming exactly one floor with one amenity class and a stated unit total over a stated span, and each access entry naming exactly one floor with one access class and a stated entry total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a floor entry, a desk entry, an office entry, an occupancy entry, a turnover entry, an amenity entry, an access entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Members, companies, tenants, staff and personal data of every kind, leases, rents, prices, sales, revenue, invoices, deposits and every sum of money, bookings and reservations, premises and addresses beyond opaque floor codes, credentials and identities, safety, inspection, permit and compliance records, condition findings and narratives are no input to these checks. The ground is the operator’s own coworking register paper, read as one joined floor to turnover graph: one operator’s floors carrying coded desks and offices, occupancy spans standing against those coded units, turnovers closing the occupancy spans, and amenities and access entries answering to a floor. The operator record’s entries by floor class (open, dedicated, mixed or event) with the desk classes (hot, dedicated, standing or bench), office classes (private, suite, team or focus), occupancy classes (daily, weekly, monthly or term), turnover classes (standard, deep, reset or repair), amenity classes (meeting, phone, kitchen or lounge) and access classes (card, code, staffed or remote) each lists, every class a register category only, stated registered counts by kind (floor, desk, office, occupancy, turnover, amenity or access) and a date span; floor entries, each under exactly one operator entry the operator record carries from its start, with a stated desk total and a stated office total that recompute from the desks and offices naming the floor; desk entries and office entries, each naming exactly one floor the floor record carries from its start with a stated occupancy total; occupancy entries, the spine, each standing against exactly one coded unit carried as a desk or an office alone from that unit’s start, the unit totals standing against a unit staying within its stated occupancy total; turnover entries, each closing exactly one occupancy the occupancy record carries, starting no earlier than that occupancy span ends and stating no more units than it states; and amenity entries and access entries, each naming exactly one floor the floor record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-coworking-records-contract. Human page: https://weverlabs.com/agent-coworking-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_cowork-access-record-check",
+      "title": "Coworking Access Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "floors": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "floor"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Floor entries the floor record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "access"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "access": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The access entry code."
+                },
+                "floor": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one floor the access entry names."
+                },
+                "access_class": {
+                  "enum": [
+                    "card",
+                    "code",
+                    "staffed",
+                    "remote"
+                  ],
+                  "description": "The access class, a register category only."
+                },
+                "stated_entry_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register entries stated for the access entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Access entries by opaque access entry code, each naming one floor with one access class and a stated entry total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Coworking Records: submit a coworking access record, the access entries by opaque code, where each access entry names exactly one floor with one access class and a stated entry total over a stated span, read against the floor record; the access class is a register category only and the entry total a registered total only. The reading moment; each floor entry the floor record carries, with its id, the floor code and its start; each access entry with its id, its code, its one floor, its access class (card, code, staffed or remote, each a register category only), its stated entry total and its date span by start and end day. Reports access entries naming floors the floor record does not carry, codes claimed on two floors, access entries starting before their floor, date spans that end before they start, codes entered twice, entries with no start and entries with no stated entry total. Verdict cowork_access_record_divergent, cowork_access_record_partial, cowork_access_record_unverified or cowork_access_record_consistent. POST /api/cowork-access-record-check. Reads the coworking records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no occupancy, turnover or access, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Coworking Records reads a coworking operator’s own register paper: the coworking operator, floor, desk, office, occupancy, turnover, amenity and access records, as entries by floor class, desk class, office class, occupancy class, turnover class, amenity class and access class with operator entry codes, opaque floor, desk, office, occupancy, turnover, amenity and access entry codes, stated counts, desk totals, office totals, occupancy totals, unit totals and entry totals, days and date spans only: what the operator registered by kind, each floor under one operator entry with one floor class and stated desk and office totals, each desk and each office naming exactly one floor with one class and a stated occupancy total over a stated span, each occupancy standing against exactly one coded unit, a desk or an office the register carries, with one occupancy class and a stated unit total over a stated span, each turnover closing exactly one occupancy with one turnover class and a stated unit total over a stated span, each amenity naming exactly one floor with one amenity class and a stated unit total over a stated span, and each access entry naming exactly one floor with one access class and a stated entry total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a floor entry, a desk entry, an office entry, an occupancy entry, a turnover entry, an amenity entry, an access entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Members, companies, tenants, staff and personal data of every kind, leases, rents, prices, sales, revenue, invoices, deposits and every sum of money, bookings and reservations, premises and addresses beyond opaque floor codes, credentials and identities, safety, inspection, permit and compliance records, condition findings and narratives are no input to these checks. The ground is the operator’s own coworking register paper, read as one joined floor to turnover graph: one operator’s floors carrying coded desks and offices, occupancy spans standing against those coded units, turnovers closing the occupancy spans, and amenities and access entries answering to a floor. The operator record’s entries by floor class (open, dedicated, mixed or event) with the desk classes (hot, dedicated, standing or bench), office classes (private, suite, team or focus), occupancy classes (daily, weekly, monthly or term), turnover classes (standard, deep, reset or repair), amenity classes (meeting, phone, kitchen or lounge) and access classes (card, code, staffed or remote) each lists, every class a register category only, stated registered counts by kind (floor, desk, office, occupancy, turnover, amenity or access) and a date span; floor entries, each under exactly one operator entry the operator record carries from its start, with a stated desk total and a stated office total that recompute from the desks and offices naming the floor; desk entries and office entries, each naming exactly one floor the floor record carries from its start with a stated occupancy total; occupancy entries, the spine, each standing against exactly one coded unit carried as a desk or an office alone from that unit’s start, the unit totals standing against a unit staying within its stated occupancy total; turnover entries, each closing exactly one occupancy the occupancy record carries, starting no earlier than that occupancy span ends and stating no more units than it states; and amenity entries and access entries, each naming exactly one floor the floor record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-coworking-records-contract. Human page: https://weverlabs.com/agent-coworking-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
