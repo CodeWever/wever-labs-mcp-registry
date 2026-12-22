@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.115",
+  "version": "0.8.2-registry.116",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1151 main tools, including 1134 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 262 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1159 main tools, including 1142 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 264 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -213534,6 +213534,1246 @@
         }
       },
       "description": "Agent Bookstore Records: submit a bookstore remainder record, the remainder entries by remainder code, where each remainder names exactly one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, read against the store, section, lot and return records; the remainder class is a register category only and the copy total a registered total only. The reading moment; each store entry the store record carries, with its id and the store code; each section entry with its id, the section code and its one store; each lot entry with its id, the lot code, its one section and its stated copy total; each return entry with its id, the return code, the lots it sends back by code and its stated copy total; each remainder entry with its id, the remainder code, its store, its remainder class (markdown, clearance, bargain or closeout, each a register category only), the lots it closes by code, its stated copy total and its date span by start and end day. Reports remainders naming stores the store record does not carry, closed lots the lot record does not carry, closed lots standing in another store, closed lots a return already sent back in full, stated copy totals above the copies the lots state, date spans that end before they start, remainder codes entered twice, remainder entries with no start and remainders closing no lot. Verdict bookstore_remainder_record_divergent, bookstore_remainder_record_partial, bookstore_remainder_record_unverified or bookstore_remainder_record_consistent. POST /api/bookstore-remainder-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_mushroom-operator-record-check",
+      "title": "Mushroom Farm Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "incubation",
+                    "fruiting",
+                    "storage",
+                    "packing"
+                  ],
+                  "description": "The room class."
+                },
+                "substrate_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "compost",
+                      "straw",
+                      "wood",
+                      "grain"
+                    ]
+                  }
+                },
+                "spawn_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "grain",
+                      "sawdust",
+                      "plug",
+                      "liquid"
+                    ]
+                  }
+                },
+                "cycle_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "standard",
+                      "extended",
+                      "trial"
+                    ]
+                  }
+                },
+                "flush_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "first",
+                      "second",
+                      "third",
+                      "later"
+                    ]
+                  }
+                },
+                "harvest_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "fresh",
+                      "dried",
+                      "whole",
+                      "trimmed"
+                    ]
+                  }
+                },
+                "drying_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "air",
+                      "heated",
+                      "vacuum"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "room",
+                          "substrate",
+                          "spawn",
+                          "cycle",
+                          "flush",
+                          "harvest",
+                          "drying"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by room class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "room",
+                    "substrate",
+                    "spawn",
+                    "cycle",
+                    "flush",
+                    "harvest",
+                    "drying"
+                  ]
+                },
+                "substrate_class": {
+                  "enum": [
+                    "compost",
+                    "straw",
+                    "wood",
+                    "grain"
+                  ]
+                },
+                "spawn_class": {
+                  "enum": [
+                    "grain",
+                    "sawdust",
+                    "plug",
+                    "liquid"
+                  ]
+                },
+                "cycle_class": {
+                  "enum": [
+                    "standard",
+                    "extended",
+                    "trial"
+                  ]
+                },
+                "flush_class": {
+                  "enum": [
+                    "first",
+                    "second",
+                    "third",
+                    "later"
+                  ]
+                },
+                "harvest_class": {
+                  "enum": [
+                    "fresh",
+                    "dried",
+                    "whole",
+                    "trimmed"
+                  ]
+                },
+                "drying_class": {
+                  "enum": [
+                    "air",
+                    "heated",
+                    "vacuum"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other mushroom farm records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Mushroom Farm Records: submit a mushroom farm operator record, the operator's own list of operator entries by room class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the room class (incubation, fruiting, storage or packing), the substrate classes (compost, straw, wood or grain, each a register category only), spawn classes (grain, sawdust, plug or liquid, each a register category only), cycle classes (standard, extended or trial, each a register category only), flush classes (first, second, third or later, each an ordinal register category only), harvest classes (fresh, dried, whole or trimmed, each a register category only) and drying classes (air, heated or vacuum, each a register category only) it lists, the stated registered count for each kind (room, substrate, spawn, cycle, flush, harvest or drying) and the date span by start and end day; each entry in the other mushroom farm records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no date. Verdict mushroom_operator_record_divergent, mushroom_operator_record_partial, mushroom_operator_record_unverified or mushroom_operator_record_consistent. POST /api/mushroom-operator-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_mushroom-room-record-check",
+      "title": "Mushroom Farm Room Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "cycles": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cycle"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "cycle": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "room": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Cycle entries the cycle record carries, each with its one room."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "room"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "room": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The room code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the room stands under."
+                },
+                "room_class": {
+                  "enum": [
+                    "incubation",
+                    "fruiting",
+                    "storage",
+                    "packing"
+                  ],
+                  "description": "The room class, a register category only."
+                },
+                "cycle_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of cycle entries registered in the room, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Room entries by opaque room code, each under one operator entry with one room class, a stated cycle total and the date span."
+          }
+        }
+      },
+      "description": "Agent Mushroom Farm Records: submit a mushroom farm room record, the room entries by opaque room code, where each room entry stands under exactly one operator entry with one room class and a stated registered cycle total, read against the operator and cycle records; the cycle total is a registered entry count, never a premises total. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each cycle entry with its id, the cycle code and its one room; each room entry with its id, the room code, its one operator entry, its room class (incubation, fruiting, storage or packing), its stated cycle total and its date span by start and end day. Reports room entries under operator entries the operator record does not carry, room codes claimed under two operator entries, stated cycle totals the cycles naming the room do not answer to, rooms starting before their operator entry, date spans that end before they start, room codes entered twice, room entries with no start and room entries with no stated cycle total. Verdict mushroom_room_record_divergent, mushroom_room_record_partial, mushroom_room_record_unverified or mushroom_room_record_consistent. POST /api/mushroom-room-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_mushroom-substrate-record-check",
+      "title": "Mushroom Farm Substrate Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "substrate"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "substrate": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The substrate lot code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the substrate lot stands under."
+                },
+                "substrate_class": {
+                  "enum": [
+                    "compost",
+                    "straw",
+                    "wood",
+                    "grain"
+                  ],
+                  "description": "The substrate class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the substrate lot, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Substrate lot entries by opaque lot code, each under one operator entry with one substrate class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Mushroom Farm Records: submit a mushroom farm substrate record, the substrate lot entries by opaque lot code, where each substrate lot stands under exactly one operator entry with one substrate class and a stated unit total over a stated span, read against the operator record; the substrate class is a register category only and the lot code an opaque register identity. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each substrate lot entry with its id, the lot code, its one operator entry, its substrate class (compost, straw, wood or grain, each a register category only), its stated unit total and its date span by start and end day. Reports substrate lots under operator entries the operator record does not carry, lot codes claimed under two operator entries, lots starting before their operator entry, date spans that end before they start, lot codes entered twice, lot entries with no start and lot entries with no stated unit total. Verdict mushroom_substrate_record_divergent, mushroom_substrate_record_partial, mushroom_substrate_record_unverified or mushroom_substrate_record_consistent. POST /api/mushroom-substrate-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_mushroom-spawn-record-check",
+      "title": "Mushroom Farm Spawn Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spawn"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "spawn": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The spawn lot code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the spawn lot stands under."
+                },
+                "spawn_class": {
+                  "enum": [
+                    "grain",
+                    "sawdust",
+                    "plug",
+                    "liquid"
+                  ],
+                  "description": "The spawn class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the spawn lot, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Spawn lot entries by opaque lot code, each under one operator entry with one spawn class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Mushroom Farm Records: submit a mushroom farm spawn record, the spawn lot entries by opaque lot code, where each spawn lot stands under exactly one operator entry with one spawn class and a stated unit total over a stated span, read against the operator record; the spawn class is a register category only and the lot code an opaque register identity. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each spawn lot entry with its id, the lot code, its one operator entry, its spawn class (grain, sawdust, plug or liquid, each a register category only), its stated unit total and its date span by start and end day. Reports spawn lots under operator entries the operator record does not carry, lot codes claimed under two operator entries, lots starting before their operator entry, date spans that end before they start, lot codes entered twice, lot entries with no start and lot entries with no stated unit total. Verdict mushroom_spawn_record_divergent, mushroom_spawn_record_partial, mushroom_spawn_record_unverified or mushroom_spawn_record_consistent. POST /api/mushroom-spawn-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_mushroom-cycle-record-check",
+      "title": "Mushroom Farm Cycle Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "rooms": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "room"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "room": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "room_class": {
+                  "enum": [
+                    "incubation",
+                    "fruiting",
+                    "storage",
+                    "packing"
+                  ]
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Room entries the room record carries, each with its room class and date span."
+          },
+          "substrates": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "substrate"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "substrate": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Substrate lot entries the substrate record carries, each with its stated unit total."
+          },
+          "spawns": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "spawn"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "spawn": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Spawn lot entries the spawn record carries."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cycle"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "cycle": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The cycle code."
+                },
+                "room": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one room the cycle stands in."
+                },
+                "cycle_class": {
+                  "enum": [
+                    "standard",
+                    "extended",
+                    "trial"
+                  ],
+                  "description": "The cycle class, a register category only."
+                },
+                "substrate_lots": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The substrate lots the cycle joins, by lot code."
+                },
+                "spawn_lots": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The spawn lots the cycle joins, by lot code."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the cycle, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Cycle entries by cycle code, each standing in one room with one cycle class, the substrate lots and spawn lots it joins by code, a stated unit total and the date span."
+          }
+        }
+      },
+      "description": "Agent Mushroom Farm Records: submit a mushroom farm cycle record, the spine, the cycle entries by cycle code, where each cycle stands in exactly one room with one cycle class, joins the substrate lots and spawn lots it runs on by code and states a unit total over a stated span, read against the room, substrate and spawn records; the cycle class is a register category only and the unit total a registered total only. The reading moment; each room entry the room record carries, with its id, the room code, its room class (incubation, fruiting, storage or packing) and its date span; each substrate lot entry with its id, the lot code and its stated unit total; each spawn lot entry with its id and the lot code; each cycle entry with its id, the cycle code, its room, its cycle class (standard, extended or trial, each a register category only), the substrate lots and spawn lots it joins by code, its stated unit total and its date span by start and end day. Reports cycles standing in rooms the room record does not carry, cycles standing in a room registered as a storage or packing room over the cycle's span, joined substrate lots the substrate record does not carry, joined spawn lots the spawn record does not carry, stated unit totals above the units the substrate lots state, date spans that end before they start, cycle codes entered twice, cycle entries with no start and cycles joining no substrate lot or no spawn lot. Verdict mushroom_cycle_record_divergent, mushroom_cycle_record_partial, mushroom_cycle_record_unverified or mushroom_cycle_record_consistent. POST /api/mushroom-cycle-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_mushroom-flush-record-check",
+      "title": "Mushroom Farm Flush Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "cycles": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "cycle"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "cycle": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Cycle entries the cycle record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "flush"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "flush": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The flush code."
+                },
+                "cycle": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one cycle the flush stands inside."
+                },
+                "flush_class": {
+                  "enum": [
+                    "first",
+                    "second",
+                    "third",
+                    "later"
+                  ],
+                  "description": "The flush class, an ordinal register category only."
+                },
+                "harvest_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of harvest units stated for the flush, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Flush entries by flush code, each standing inside one cycle with one flush class and a stated harvest total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Mushroom Farm Records: submit a mushroom farm flush record, the flush entries by flush code, where each flush stands inside exactly one cycle with one flush class and a stated harvest total over a stated span, read against the cycle record; the flush class is an ordinal register category only and the harvest total a registered total only. The reading moment; each cycle entry the cycle record carries, with its id, the cycle code and its start; each flush entry with its id, the flush code, its one cycle, its flush class (first, second, third or later, each an ordinal register category only), its stated harvest total and its date span by start and end day. Reports flushes inside cycles the cycle record does not carry, flush codes claimed inside two cycles, flushes starting before their cycle, date spans that end before they start, flush codes entered twice, flush entries with no start and flush entries with no stated harvest total. Verdict mushroom_flush_record_divergent, mushroom_flush_record_partial, mushroom_flush_record_unverified or mushroom_flush_record_consistent. POST /api/mushroom-flush-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_mushroom-harvest-record-check",
+      "title": "Mushroom Farm Harvest Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "flushes": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "flush"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "flush": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "harvest_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Flush entries the flush record carries, each with its stated harvest total and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "harvest"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "harvest": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The harvest lot code."
+                },
+                "flush": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one flush the harvest lot answers to."
+                },
+                "harvest_class": {
+                  "enum": [
+                    "fresh",
+                    "dried",
+                    "whole",
+                    "trimmed"
+                  ],
+                  "description": "The harvest class, a register category only."
+                },
+                "quantity_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the harvest lot, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Harvest lot entries by opaque lot code, each answering to one flush with one harvest class and a stated quantity total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Mushroom Farm Records: submit a mushroom farm harvest record, the harvest lot entries by opaque lot code, where each harvest lot answers to exactly one flush with one harvest class and a stated quantity total over a stated span, read against the flush record; the harvest class is a register category only and the quantity total a registered total only. The reading moment; each flush entry the flush record carries, with its id, the flush code, its stated harvest total and its start; each harvest lot entry with its id, the lot code, its one flush, its harvest class (fresh, dried, whole or trimmed, each a register category only), its stated quantity total and its date span by start and end day. Reports harvest lots answering to flushes the flush record does not carry, lot codes claimed under two flushes, harvest lots whose stated quantity totals run above their flush's stated harvest total, harvest lots starting before their flush, date spans that end before they start, lot codes entered twice, lot entries with no start and lot entries with no stated quantity total. Verdict mushroom_harvest_record_divergent, mushroom_harvest_record_partial, mushroom_harvest_record_unverified or mushroom_harvest_record_consistent. POST /api/mushroom-harvest-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_mushroom-drying-record-check",
+      "title": "Mushroom Farm Drying Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries."
+          },
+          "harvests": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "harvest"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "harvest": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "quantity_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Harvest lot entries the harvest record carries, each with its stated quantity total."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "drying"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "drying": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The drying code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the drying names."
+                },
+                "drying_class": {
+                  "enum": [
+                    "air",
+                    "heated",
+                    "vacuum"
+                  ],
+                  "description": "The drying class, a register category only."
+                },
+                "closed_lots": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The harvest lots the drying closes, by lot code."
+                },
+                "quantity_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the drying, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, a stated quantity total and the date span."
+          }
+        }
+      },
+      "description": "Agent Mushroom Farm Records: submit a mushroom farm drying record, the drying entries by drying code, where each drying names exactly one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, read against the operator and harvest records; the drying class is a register category only and the quantity total a registered total only. The reading moment; each operator entry the operator record carries, with its id and the operator entry code; each harvest lot entry with its id, the lot code and its stated quantity total; each drying entry with its id, the drying code, its operator entry, its drying class (air, heated or vacuum, each a register category only), the harvest lots it closes by code, its stated quantity total and its date span by start and end day. Reports dryings naming operator entries the operator record does not carry, closed harvest lots the harvest record does not carry, harvest lots closed by more than one drying, stated quantity totals above the units the closed lots state, date spans that end before they start, drying codes entered twice, drying entries with no start and dryings closing no harvest lot. Verdict mushroom_drying_record_divergent, mushroom_drying_record_partial, mushroom_drying_record_unverified or mushroom_drying_record_consistent. POST /api/mushroom-drying-record-check. Reads the mushroom farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no cycle, harvest or drying, moves no product or money and contacts no farm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Mushroom Farm Records reads a mushroom farm operator’s own register paper: the mushroom farm operator, room, substrate, spawn, cycle, flush, harvest and drying records, as entries by room class, substrate class, spawn class, cycle class, flush class, harvest class and drying class with operator entry codes, opaque room, substrate lot, spawn lot and harvest lot codes, cycle, flush and drying codes, stated counts, unit totals, harvest totals and quantity totals, days and date spans only: what the operator registered by kind, each room under one operator entry with one room class and a stated cycle total, each substrate lot under one operator entry with one substrate class and a stated unit total over a stated span, each spawn lot under one operator entry with one spawn class and a stated unit total over a stated span, each cycle standing in exactly one room with one cycle class, the substrate lots and spawn lots it joins by code and a stated unit total over a stated span, each flush standing inside exactly one cycle with one flush class and a stated harvest total over a stated span, each harvest lot answering to exactly one flush with one harvest class and a stated quantity total over a stated span, and each drying naming one operator entry and one drying class with the harvest lots it closes by code and a stated quantity total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a room entry, a substrate lot entry, a spawn lot entry, a cycle entry, a flush entry, a harvest lot entry, a drying entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Species, strains, varieties and cultivars of every kind beyond opaque lot codes, psychoactive, controlled-substance and legality paper, edibility, toxicity, food-safety, pesticide, chemical, sterilization and certification records, buyers, customers and parties of every kind, growers, pickers, staff and personal data of every kind, premises and addresses beyond opaque room codes, yield and quality findings, prices, sales, revenue, invoices and every sum of money, and narratives are no input to these checks. The ground is the operator’s own mushroom farm register paper, read as one room to drying graph and not as one entry after another down a single line: one operator’s rooms running cycles that join coded substrate lots to coded spawn lots, the flushes standing inside those cycles, the harvest lots answering to each flush, and the dryings closing harvest lots. The operator record’s entries by room class (incubation, fruiting, storage or packing) with the substrate classes (compost, straw, wood or grain), spawn classes (grain, sawdust, plug or liquid), cycle classes (standard, extended or trial), flush classes (first, second, third or later), harvest classes (fresh, dried, whole or trimmed) and drying classes (air, heated or vacuum) each lists, every class a register category only, stated registered counts by kind (room, substrate, spawn, cycle, flush, harvest or drying) and a date span; room entries by opaque room code, each under exactly one operator entry the operator record carries from its start with one room class and a stated registered cycle total that recomputes from the cycles naming the room; substrate lot entries by opaque lot code, each under exactly one operator entry from its start with one substrate class and a stated unit total; spawn lot entries by opaque lot code, each under exactly one operator entry from its start with one spawn class and a stated unit total; cycle entries by cycle code, the spine, each standing in one room the room record carries and registers as an incubation or fruiting room over the cycle’s span, with one cycle class, the substrate lots and spawn lots it joins by code, every joined lot one its own record carries, and a stated unit total no greater than the units its substrate lots state; flush entries by flush code, each standing inside exactly one cycle the cycle record carries from the cycle’s start with one flush class and a stated harvest total; harvest lot entries by opaque lot code, each answering to exactly one flush the flush record carries from the flush’s start with one harvest class and a stated quantity total, the quantity totals answering to a flush staying within its stated harvest total; and drying entries by drying code, each naming one operator entry and one drying class with the harvest lots it closes by code, every closed lot one the harvest record carries and closed by that drying alone, and a stated quantity total no greater than the units those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries, cycles or units the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-mushroom-farm-records-contract. Human page: https://weverlabs.com/agent-mushroom-farm-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
