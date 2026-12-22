@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.114",
+  "version": "0.8.2-registry.115",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1143 main tools, including 1126 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 260 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1151 main tools, including 1134 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 262 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -212048,6 +212048,1492 @@
         }
       },
       "description": "Agent Architecture Records: submit an architect archive record, the archive entries by archive code, where each entry names exactly one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, read against the studio and project records; the archive class is a register category only and the drawing total a registered total only. The reading moment; each studio entry the studio record carries, with its id and the studio code; each project entry with its id, the project code, its one studio and its stated drawing total; each archive entry with its id, the archive code, its studio, its archive class (active, closed or retained, each a register category only), the projects it closes by code, its stated drawing total and its date span by start and end day. Reports entries naming studios the studio record does not carry, closed projects the project record does not carry, closed projects standing in another studio, stated drawing totals that do not recompute from the projects closed, date spans that end before they start, archive codes entered twice, entries with no start and entries closing no project. Verdict architect_archive_record_divergent, architect_archive_record_partial, architect_archive_record_unverified or architect_archive_record_consistent. POST /api/architect-archive-record-check. Reads the architect records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it schedules or directs no work, issues or changes no drawing, moves no money and contacts no agency, studio, firm, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Architecture Records reads an architecture operator’s own register paper: the architect operator, studio, project, drawing, revision, consultant, submittal and archive records, as entries by studio class, project class, drawing class, revision class, consultant class, submittal class and archive class with operator entry codes, opaque studio, project, drawing and sheet codes, revision, consultant, submittal and archive codes, stated counts and totals, days and date spans only: what the operator registered by kind, each studio under one operator entry with stated project and archive totals, each project standing in exactly one studio with one project class and a stated drawing total, each drawing naming exactly one project, one drawing class and one sheet code over a stated span, each revision naming exactly one drawing entry and one revision class with the revision it supersedes by code or none over a stated span, each consultant entry naming one project and one consultant class with the drawings it touches by code over a stated span, each submittal naming one project and one submittal class with the drawings it answers by code over a stated span, and each archive naming one studio and one archive class with the projects it closes by code and a stated drawing total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a studio entry, a project entry, a drawing entry, a revision entry, a consultant entry, a submittal entry, an archive entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Clients, owners, accounts, buyers and parties of every kind, staff, architects of record and personal data of every kind, stamps, seals and licenses, site addresses and parcel descriptions beyond opaque studio, project, drawing and sheet codes, permits, building codes, zoning and inspection records, drawing content and specification text, prices, fees, costs, invoices, contracts and every sum of money, safety, compliance, approval and quality findings, and narratives are no input to these checks. The ground is the operator’s own architecture register paper, read as one studio to archive graph and not as one entry after another down a single line: one studio’s project carrying its drawing set, the revisions to those drawings, the consultant classes on that project, the submittals against those drawings, and the archive that closes the set. The operator record’s entries by studio class (central, branch or on site) with the project classes (civic, commercial, residential, institutional or industrial), drawing classes (plan, elevation, section, detail or schedule), revision classes (concept, schematic, issued or superseded), consultant classes (structural, mechanical, electrical, civil or landscape), submittal classes (product, sample, shop drawing or closeout) and archive classes (active, closed or retained) each lists, every class a register category only, stated registered counts by kind (studio, project, drawing, revision, consultant, submittal or archive) and a date span; studio entries by opaque studio code, the spine, each under exactly one operator entry with stated registered project and archive totals that recompute from the projects and archives naming the studio; project entries by opaque project code, each standing in exactly one studio from the studio’s start with one project class and a stated drawing total that recomputes from the drawings naming the project; drawing entries by opaque drawing code, each naming exactly one project the project record carries from the project’s start, one drawing class and one opaque sheet code no other drawing on that project carries; revision entries by revision code, each naming exactly one drawing entry the drawing record carries from the drawing’s start, one revision class, and the revision it supersedes by code or none, every superseded revision a revision on the same drawing starting no later; consultant entries by consultant code, each naming one project the project record carries and one consultant class with the drawings it touches by code, every touched drawing a drawing the drawing record carries on that project; submittal entries by submittal code, each naming one project the project record carries and one submittal class with the drawings it answers by code over a stated span, every answered drawing a drawing the drawing record carries on that project, starting no later than the submittal; and archive entries by archive code, each naming one studio the studio record carries and one archive class with the projects it closes by code, every closed project a project the project record carries in that studio, and a stated drawing total that recomputes from the stated drawing totals of the projects it closes. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is a register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-architecture-records-contract. Human page: https://weverlabs.com/agent-architecture-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_bookstore-operator-record-check",
+      "title": "Bookstore Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "central",
+                    "branch",
+                    "seasonal"
+                  ],
+                  "description": "The store class."
+                },
+                "section_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "fiction",
+                      "nonfiction",
+                      "children",
+                      "reference",
+                      "local",
+                      "used"
+                    ]
+                  }
+                },
+                "lot_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "hardcover",
+                      "paperback",
+                      "trade",
+                      "boxed"
+                    ]
+                  }
+                },
+                "order_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "frontlist",
+                      "backlist",
+                      "replenishment",
+                      "seasonal"
+                    ]
+                  }
+                },
+                "display_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "window",
+                      "table",
+                      "endcap",
+                      "faceout"
+                    ]
+                  }
+                },
+                "return_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "publisher",
+                      "damaged",
+                      "overstock",
+                      "unsold"
+                    ]
+                  }
+                },
+                "remainder_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "markdown",
+                      "clearance",
+                      "bargain",
+                      "closeout"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "store",
+                          "section",
+                          "lot",
+                          "order",
+                          "display",
+                          "return",
+                          "remainder"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by store class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "store",
+                    "section",
+                    "lot",
+                    "order",
+                    "display",
+                    "return",
+                    "remainder"
+                  ]
+                },
+                "section_class": {
+                  "enum": [
+                    "fiction",
+                    "nonfiction",
+                    "children",
+                    "reference",
+                    "local",
+                    "used"
+                  ]
+                },
+                "lot_class": {
+                  "enum": [
+                    "hardcover",
+                    "paperback",
+                    "trade",
+                    "boxed"
+                  ]
+                },
+                "order_class": {
+                  "enum": [
+                    "frontlist",
+                    "backlist",
+                    "replenishment",
+                    "seasonal"
+                  ]
+                },
+                "display_class": {
+                  "enum": [
+                    "window",
+                    "table",
+                    "endcap",
+                    "faceout"
+                  ]
+                },
+                "return_class": {
+                  "enum": [
+                    "publisher",
+                    "damaged",
+                    "overstock",
+                    "unsold"
+                  ]
+                },
+                "remainder_class": {
+                  "enum": [
+                    "markdown",
+                    "clearance",
+                    "bargain",
+                    "closeout"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other bookstore records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Bookstore Records: submit a bookstore operator record, the operator's own list of operator entries by store class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the store class (central, branch or seasonal), the section classes (fiction, nonfiction, children, reference, local or used, each a register category only), lot classes (hardcover, paperback, trade or boxed, each a register category only), order classes (frontlist, backlist, replenishment or seasonal, each a register category only), display classes (window, table, endcap or faceout, each a register category only), return classes (publisher, damaged, overstock or unsold, each a register category only) and remainder classes (markdown, clearance, bargain or closeout, each a register category only) it lists, the stated registered count for each kind (store, section, lot, order, display, return or remainder) and the date span by start and end day; each entry in the other bookstore records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no date. Verdict bookstore_operator_record_divergent, bookstore_operator_record_partial, bookstore_operator_record_unverified or bookstore_operator_record_consistent. POST /api/bookstore-operator-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_bookstore-store-record-check",
+      "title": "Bookstore Store Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries."
+          },
+          "sections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "section"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Section entries the section record carries, each with its one store."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lot entries the lot record carries, each with its one section."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "store"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The store code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the store stands under."
+                },
+                "store_class": {
+                  "enum": [
+                    "central",
+                    "branch",
+                    "seasonal"
+                  ],
+                  "description": "The store class, a register category only."
+                },
+                "section_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of section entries registered at the store."
+                },
+                "lot_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of lot entries registered in the store’s sections."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Store entries by opaque store code, the spine, each under one operator entry with one store class, stated registered section and lot totals and the date span."
+          }
+        }
+      },
+      "description": "Agent Bookstore Records: submit a bookstore store record, the spine, the store entries by opaque store code, where each store entry stands under exactly one operator entry with one store class and stated registered section and lot totals, read against the operator, section and lot records; the totals are registered entry counts, never premises totals. The reading moment; each operator entry the operator record carries, with its id and the operator entry code; each section entry with its id, the section code and its one store; each lot entry with its id, the lot code and its one section; each store entry with its id, the store code, its one operator entry, its store class (central, branch or seasonal), its stated section and lot totals and its date span by start and end day. Reports store entries under operator entries the operator record does not carry, stated section totals the sections naming the store do not answer to, stated lot totals the lots standing in the store's sections do not answer to, date spans that end before they start, store codes entered twice and store entries with no start. Verdict bookstore_store_record_divergent, bookstore_store_record_partial, bookstore_store_record_unverified or bookstore_store_record_consistent. POST /api/bookstore-store-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_bookstore-section-record-check",
+      "title": "Bookstore Section Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "stores": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "store"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Store entries the store record carries, each with its start."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lot entries the lot record carries, each with its one section."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "section"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The section code."
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one store the section stands in."
+                },
+                "section_class": {
+                  "enum": [
+                    "fiction",
+                    "nonfiction",
+                    "children",
+                    "reference",
+                    "local",
+                    "used"
+                  ],
+                  "description": "The section class, a register category only."
+                },
+                "lot_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of lot entries stated for the section, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Section entries by opaque section code, each in one store with one section class, a stated lot total and the date span."
+          }
+        }
+      },
+      "description": "Agent Bookstore Records: submit a bookstore section record, the section entries by opaque section code, where each section stands in exactly one store from the store's start with one section class and a stated lot total, read against the store and lot records; the section class is a register category only and the lot total a registered total only. The reading moment; each store entry the store record carries, with its id, the store code and its start day; each lot entry with its id, the lot code and its one section; each section entry with its id, the section code, its store, its section class (fiction, nonfiction, children, reference, local or used, each a register category only), its stated lot total and its date span by start and end day. Reports sections in stores the store record does not carry, section codes claimed in two stores, stated lot totals the lots naming the section do not answer to, sections starting before their store, date spans that end before they start, section codes entered twice in one store, section entries with no start and section entries with no stated lot total. Verdict bookstore_section_record_divergent, bookstore_section_record_partial, bookstore_section_record_unverified or bookstore_section_record_consistent. POST /api/bookstore-section-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_bookstore-lot-record-check",
+      "title": "Bookstore Lot Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "sections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "section"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Section entries the section record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The lot code."
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one section the lot stands in."
+                },
+                "lot_class": {
+                  "enum": [
+                    "hardcover",
+                    "paperback",
+                    "trade",
+                    "boxed"
+                  ],
+                  "description": "The lot class, a register category only."
+                },
+                "copy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of copies stated for the lot, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Lot entries by opaque lot code, each standing in one section with one lot class and a stated copy total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Bookstore Records: submit a bookstore lot record, the lot entries by opaque lot code, where each lot stands in exactly one section with one lot class and a stated copy total over a stated span, read against the section record; the lot class is a register category only and the lot code an opaque register code. The reading moment; each section entry the section record carries, with its id, the section code and its start day; each lot entry with its id, the lot code, its section, its lot class (hardcover, paperback, trade or boxed, each a register category only), its stated copy total and its date span by start and end day. Reports lots standing in sections the section record does not carry, lot codes claimed in two sections, lots starting before their section, date spans that end before they start, lot codes entered twice in one section, lot entries with no start and lot entries with no stated copy total. Verdict bookstore_lot_record_divergent, bookstore_lot_record_partial, bookstore_lot_record_unverified or bookstore_lot_record_consistent. POST /api/bookstore-lot-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_bookstore-order-record-check",
+      "title": "Bookstore Order Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "stores": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "store"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Store entries the store record carries."
+          },
+          "sections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "section"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Section entries the section record carries, each with its one store."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "copy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Lot entries the lot record carries, each with its one section and its stated copy total."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "order"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "order": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The order code."
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one store the order names."
+                },
+                "order_class": {
+                  "enum": [
+                    "frontlist",
+                    "backlist",
+                    "replenishment",
+                    "seasonal"
+                  ],
+                  "description": "The order class, a register category only."
+                },
+                "ordered_lots": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The lots the order brings in, by lot code."
+                },
+                "copy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of copies stated for the order, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Order entries by order code, each naming one store and one order class with the lots it brings in by code, a stated copy total and the date span."
+          }
+        }
+      },
+      "description": "Agent Bookstore Records: submit a bookstore order record, the order entries by order code, where each order names exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, read against the store, section and lot records; the order class is a register category only and the copy total a registered total only. The reading moment; each store entry the store record carries, with its id and the store code; each section entry with its id, the section code and its one store; each lot entry with its id, the lot code, its one section and its stated copy total; each order entry with its id, the order code, its store, its order class (frontlist, backlist, replenishment or seasonal, each a register category only), the lots it brings in by code, its stated copy total and its date span by start and end day. Reports orders naming stores the store record does not carry, lots brought in that the lot record does not carry, lots brought in from another store, stated copy totals that do not recompute from the lots brought in, date spans that end before they start, order codes entered twice, order entries with no start and orders bringing in no lot. Verdict bookstore_order_record_divergent, bookstore_order_record_partial, bookstore_order_record_unverified or bookstore_order_record_consistent. POST /api/bookstore-order-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_bookstore-display-record-check",
+      "title": "Bookstore Display Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "stores": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "store"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Store entries the store record carries."
+          },
+          "sections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "section"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Section entries the section record carries, each with its one store."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Lot entries the lot record carries, each with its one section."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "display"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "display": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The display code."
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one store the display names."
+                },
+                "display_class": {
+                  "enum": [
+                    "window",
+                    "table",
+                    "endcap",
+                    "faceout"
+                  ],
+                  "description": "The display class, a register category only."
+                },
+                "featured_lots": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The lots the display features, by lot code."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Display entries by display code, each naming one store and one display class with the lots it features by code over the stated span."
+          }
+        }
+      },
+      "description": "Agent Bookstore Records: submit a bookstore display record, the display entries by display code, where each display names exactly one store and one display class with the lots it features by code over a stated span, read against the store, section and lot records; the display class is a register category only. The reading moment; each store entry the store record carries, with its id and the store code; each section entry with its id, the section code and its one store; each lot entry with its id, the lot code and its one section; each display entry with its id, the display code, its store, its display class (window, table, endcap or faceout, each a register category only), the lots it features by code and its date span by start and end day. Reports displays naming stores the store record does not carry, featured lots no section carries, featured lots standing in another store, date spans that end before they start, display codes entered twice, display entries with no start and displays featuring no lot. Verdict bookstore_display_record_divergent, bookstore_display_record_partial, bookstore_display_record_unverified or bookstore_display_record_consistent. POST /api/bookstore-display-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_bookstore-return-record-check",
+      "title": "Bookstore Return Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "stores": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "store"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Store entries the store record carries."
+          },
+          "sections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "section"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Section entries the section record carries, each with its one store."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "copy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Lot entries the lot record carries, each with its one section and its stated copy total."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "return"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "return": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The return code."
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one store the return names."
+                },
+                "return_class": {
+                  "enum": [
+                    "publisher",
+                    "damaged",
+                    "overstock",
+                    "unsold"
+                  ],
+                  "description": "The return class, a register category only."
+                },
+                "returned_lots": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The lots the return sends back, by lot code."
+                },
+                "copy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of copies stated for the return, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Return entries by return code, each naming one store and one return class with the lots it sends back by code, a stated copy total and the date span."
+          }
+        }
+      },
+      "description": "Agent Bookstore Records: submit a bookstore return record, the return entries by return code, where each return names exactly one store and one return class with the lots it sends back by code and a stated copy total over a stated span, read against the store, section and lot records; the return class is a register category only and the copy total a registered total only. The reading moment; each store entry the store record carries, with its id and the store code; each section entry with its id, the section code and its one store; each lot entry with its id, the lot code, its one section and its stated copy total; each return entry with its id, the return code, its store, its return class (publisher, damaged, overstock or unsold, each a register category only), the lots it sends back by code, its stated copy total and its date span by start and end day. Reports returns naming stores the store record does not carry, lots sent back that the lot record does not carry, lots sent back from another store, stated copy totals above the copies the lots state, date spans that end before they start, return codes entered twice, return entries with no start and returns sending back no lot. Verdict bookstore_return_record_divergent, bookstore_return_record_partial, bookstore_return_record_unverified or bookstore_return_record_consistent. POST /api/bookstore-return-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_bookstore-remainder-record-check",
+      "title": "Bookstore Remainder Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "stores": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "store"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Store entries the store record carries."
+          },
+          "sections": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "section"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Section entries the section record carries, each with its one store."
+          },
+          "lots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "lot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "lot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "section": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "copy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Lot entries the lot record carries, each with its one section and its stated copy total."
+          },
+          "returns": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "return"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "return": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "returned_lots": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                },
+                "copy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                }
+              }
+            },
+            "description": "Return entries the return record carries, each with the lots it sends back by code and its stated copy total."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 200000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "remainder"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "remainder": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The remainder code."
+                },
+                "store": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one store the remainder names."
+                },
+                "remainder_class": {
+                  "enum": [
+                    "markdown",
+                    "clearance",
+                    "bargain",
+                    "closeout"
+                  ],
+                  "description": "The remainder class, a register category only."
+                },
+                "closed_lots": {
+                  "type": "array",
+                  "maxItems": 5000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  },
+                  "description": "The lots the remainder closes, by lot code."
+                },
+                "copy_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of copies stated for the remainder, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, a stated copy total and the date span."
+          }
+        }
+      },
+      "description": "Agent Bookstore Records: submit a bookstore remainder record, the remainder entries by remainder code, where each remainder names exactly one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, read against the store, section, lot and return records; the remainder class is a register category only and the copy total a registered total only. The reading moment; each store entry the store record carries, with its id and the store code; each section entry with its id, the section code and its one store; each lot entry with its id, the lot code, its one section and its stated copy total; each return entry with its id, the return code, the lots it sends back by code and its stated copy total; each remainder entry with its id, the remainder code, its store, its remainder class (markdown, clearance, bargain or closeout, each a register category only), the lots it closes by code, its stated copy total and its date span by start and end day. Reports remainders naming stores the store record does not carry, closed lots the lot record does not carry, closed lots standing in another store, closed lots a return already sent back in full, stated copy totals above the copies the lots state, date spans that end before they start, remainder codes entered twice, remainder entries with no start and remainders closing no lot. Verdict bookstore_remainder_record_divergent, bookstore_remainder_record_partial, bookstore_remainder_record_unverified or bookstore_remainder_record_consistent. POST /api/bookstore-remainder-record-check. Reads the bookstore records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it places or changes no order, return or remainder, moves no stock or money and contacts no store, company or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Bookstore Records reads a bookstore operator’s own register paper: the bookstore operator, store, section, lot, order, display, return and remainder records, as entries by store class, section class, lot class, order class, display class, return class and remainder class with operator entry codes, opaque store, section and lot codes, order, display, return and remainder codes, stated counts, copy totals and totals, days and date spans only: what the operator registered by kind, each store under one operator entry with one store class and stated section and lot totals, each section standing in exactly one store with one section class and a stated lot total, each lot standing in exactly one section with one lot class and a stated copy total over a stated span, each order naming exactly one store and one order class with the lots it brings in by code and a stated copy total over a stated span, each display naming one store and one display class with the lots it features by code over a stated span, each return naming one store and one return class with the lots it sends back by code and a stated copy total over a stated span, and each remainder naming one store and one remainder class with the lots it closes by code and a stated copy total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a store entry, a section entry, a lot entry, an order entry, a display entry, a return entry, a remainder entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Customers, buyers, accounts, members, patrons and parties of every kind, staff, booksellers, authors and personal data of every kind, titles, ISBNs, editions and bibliographic text of every kind beyond opaque lot codes, publishers and distributors, special orders for a person, events, signings and attendance, store addresses beyond opaque store codes, prices, discounts, sales, revenue, invoices and every sum of money, condition and quality findings, and narratives are no input to these checks. The ground is the operator’s own bookstore register paper, read as one store to remainder graph and not as one entry after another down a single line: one store’s sections carrying coded lots, the orders bringing those lots in, the displays featuring them, the returns sending them back by class, and the remainders closing the lots left over. The operator record’s entries by store class (central, branch or seasonal) with the section classes (fiction, nonfiction, children, reference, local or used), lot classes (hardcover, paperback, trade or boxed), order classes (frontlist, backlist, replenishment or seasonal), display classes (window, table, endcap or faceout), return classes (publisher, damaged, overstock or unsold) and remainder classes (markdown, clearance, bargain or closeout) each lists, every class a register category only, stated registered counts by kind (store, section, lot, order, display, return or remainder) and a date span; store entries by opaque store code, the spine, each under exactly one operator entry with one store class and stated registered section and lot totals that recompute from the sections naming the store and the lots standing in them; section entries by opaque section code, each standing in exactly one store from the store’s start with one section class and a stated lot total that recomputes from the lots naming the section; lot entries by opaque lot code, each standing in exactly one section the section record carries from the section’s start, with one lot class and a stated copy total; order entries by order code, each naming one store the store record carries and one order class with the lots it brings in by code, every lot one the lot record carries in a section of that store, and a stated copy total that recomputes from the stated copy totals of those lots; display entries by display code, each naming one store and one display class with the lots it features by code, every featured lot one the lot record carries in a section of that store; return entries by return code, each naming one store and one return class with the lots it sends back by code, every lot one the lot record carries in a section of that store, and a stated copy total no greater than the copies those lots state; and remainder entries by remainder code, each naming one store and one remainder class with the lots it closes by code, every closed lot one the lot record carries in a section of that store that no return already sent back in full, and a stated copy total no greater than the copies those lots state. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. Every class is a register category and every span a span of register days; a count or a total is a whole number of register entries or copies the operator states. A date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-bookstore-records-contract. Human page: https://weverlabs.com/agent-bookstore-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
