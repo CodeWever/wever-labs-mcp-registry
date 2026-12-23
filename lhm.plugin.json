@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.118",
+  "version": "0.8.2-registry.119",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1175 main tools, including 1158 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 268 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1183 main tools, including 1166 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 270 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -217114,6 +217114,1135 @@
         }
       },
       "description": "Agent Wind Farm Records: submit a wind farm downtime record, the downtime entries by opaque code, where each downtime entry names exactly one turbine with one downtime class and a stated hour total over a stated span, read against the turbine record; the downtime class is a register category only and the hour total registered hours only. The reading moment; each turbine entry the turbine record carries, with its id, the turbine code and its start; each downtime entry with its id, its code, its one turbine, its downtime class (planned, unplanned, fault or standby, each a register category only), its stated hour total and its date span by start and end day. Reports downtime entries naming turbines the turbine record does not carry, codes claimed on two turbines, downtime entries starting before their turbine, date spans that end before they start, codes entered twice, entries with no start and entries with no stated hour total. Verdict wind_downtime_record_divergent, wind_downtime_record_partial, wind_downtime_record_unverified or wind_downtime_record_consistent. POST /api/wind-downtime-record-check. Reads the wind farm records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no generation, curtailment, maintenance or downtime entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Wind Farm Records reads a wind farm operator’s own register paper: the wind farm operator, array, turbine, generation, curtailment, inspection, maintenance and downtime records, as entries by array class, turbine class, generation class, curtailment class, inspection class, maintenance class and downtime class with operator entry codes, opaque array, turbine, generation, curtailment, inspection, maintenance and downtime entry codes, stated counts, turbine totals, capacity totals, output totals, curtailed totals, finding totals, unit totals and hour totals, days and date spans only: what the operator registered by kind, each array under one operator entry with one array class and a stated turbine total, each turbine naming exactly one array with one turbine class and a stated capacity total over a stated span, each generation standing against exactly one turbine the register carries, with one generation class and a stated output total over a stated span, each curtailment closing exactly one generation with one curtailment class and a stated curtailed total over a stated span, and each inspection, maintenance entry and downtime entry naming exactly one turbine with one class of its own and a stated finding total, unit total or hour total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, an array entry, a turbine entry, a generation entry, a curtailment entry, an inspection entry, a maintenance entry, a downtime entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Land, leases, landowners, persons, companies and personal data of every kind, prices, power purchase paper, sales, revenue, subsidies, tax credits, invoices and every sum of money, addresses and site identities beyond opaque array codes, safety, inspection result, occupancy and compliance records, environmental, wildlife and permitting records, output guarantees and narratives are no input to these checks. The ground is the operator’s own wind farm register paper, read as one joined array to curtailment graph: one operator’s arrays carrying coded turbines, generation spans standing against those turbines’ stated capacity totals, curtailments closing the generation spans, and inspections, maintenance entries and downtime entries answering to a coded turbine. The operator record’s entries by array class (row, block, cluster or string) with the turbine classes (geared, direct, hybrid or compact), generation classes (metered, estimated, forecast or settled), curtailment classes (grid, market, weather or manual), inspection classes (blade, tower, drivetrain or foundation), maintenance classes (scheduled, corrective, predictive or overhaul) and downtime classes (planned, unplanned, fault or standby) each lists, every class a register category only, stated registered counts by kind (array, turbine, generation, curtailment, inspection, maintenance or downtime) and a date span; array entries, each under exactly one operator entry the operator record carries from its start, with a stated turbine total that recomputes from the turbines naming the array; turbine entries, each naming exactly one array the array record carries from its start with a stated capacity total; generation entries, the spine, each standing against exactly one turbine the turbine record carries from its start, the output totals standing against a turbine staying within its stated capacity total; curtailment entries, each closing exactly one generation the generation record carries, starting no earlier than that generation span ends and stating no more than its output total; and inspection entries, maintenance entries and downtime entries, each naming exactly one turbine the turbine record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, output units, units or hours the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-wind-farm-records-contract. Human page: https://weverlabs.com/agent-wind-farm-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_transit-operator-record-check",
+      "title": "Public Transit Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "bus",
+                    "rail",
+                    "tram",
+                    "ferry"
+                  ],
+                  "description": "The depot class."
+                },
+                "vehicle_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "bus",
+                      "rail",
+                      "tram",
+                      "ferry"
+                    ]
+                  }
+                },
+                "route_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "local",
+                      "express",
+                      "crosstown",
+                      "feeder"
+                    ]
+                  }
+                },
+                "service_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "weekday",
+                      "weekend",
+                      "holiday",
+                      "event"
+                    ]
+                  }
+                },
+                "headway_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "peak",
+                      "offpeak",
+                      "night",
+                      "standard"
+                    ]
+                  }
+                },
+                "disruption_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "weather",
+                      "mechanical",
+                      "staffing",
+                      "detour"
+                    ]
+                  }
+                },
+                "maintenance_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "scheduled",
+                      "corrective",
+                      "predictive",
+                      "overhaul"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "depot",
+                          "vehicle",
+                          "route",
+                          "service",
+                          "headway",
+                          "disruption",
+                          "maintenance"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by depot class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "depot",
+                    "vehicle",
+                    "route",
+                    "service",
+                    "headway",
+                    "disruption",
+                    "maintenance"
+                  ]
+                },
+                "vehicle_class": {
+                  "enum": [
+                    "bus",
+                    "rail",
+                    "tram",
+                    "ferry"
+                  ]
+                },
+                "route_class": {
+                  "enum": [
+                    "local",
+                    "express",
+                    "crosstown",
+                    "feeder"
+                  ]
+                },
+                "service_class": {
+                  "enum": [
+                    "weekday",
+                    "weekend",
+                    "holiday",
+                    "event"
+                  ]
+                },
+                "headway_class": {
+                  "enum": [
+                    "peak",
+                    "offpeak",
+                    "night",
+                    "standard"
+                  ]
+                },
+                "disruption_class": {
+                  "enum": [
+                    "weather",
+                    "mechanical",
+                    "staffing",
+                    "detour"
+                  ]
+                },
+                "maintenance_class": {
+                  "enum": [
+                    "scheduled",
+                    "corrective",
+                    "predictive",
+                    "overhaul"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other public transit records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Public Transit Records: submit a public transit operator record, the operator's own list of operator entries by depot class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the depot class (bus, rail, tram or ferry), the vehicle classes (bus, rail, tram or ferry, each a register category only), route classes (local, express, crosstown or feeder, each a register category only), service classes (weekday, weekend, holiday or event, each a register category only), headway classes (peak, offpeak, night or standard, each a register category only), disruption classes (weather, mechanical, staffing or detour, each a register category only) and maintenance classes (scheduled, corrective, predictive or overhaul, each a register category only) it lists, the stated registered count for each kind (depot, vehicle, route, service, headway, disruption or maintenance) and the date span by start and end day; each entry in the other public transit records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no date. Verdict transit_operator_record_divergent, transit_operator_record_partial, transit_operator_record_unverified or transit_operator_record_consistent. POST /api/transit-operator-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_transit-depot-record-check",
+      "title": "Public Transit Depot Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "vehicles": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "vehicle"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "vehicle": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "depot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Vehicle entries the vehicle record carries, each with its one depot."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "depot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "depot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The depot code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the depot stands under."
+                },
+                "depot_class": {
+                  "enum": [
+                    "bus",
+                    "rail",
+                    "tram",
+                    "ferry"
+                  ],
+                  "description": "The depot class, a register category only."
+                },
+                "vehicle_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of vehicle entries registered under the depot, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Depot entries by opaque depot code, each under one operator entry with one depot class, a stated vehicle total and the date span."
+          }
+        }
+      },
+      "description": "Agent Public Transit Records: submit a public transit depot record, the depot entries by opaque depot code, where each depot entry stands under exactly one operator entry with one depot class and a stated vehicle total over a stated span, read against the operator and vehicle records; the vehicle total is a registered entry count, never a premises total. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each vehicle entry with its id, the vehicle code and its one depot; each depot entry with its id, the depot code, its one operator entry, its depot class (bus, rail, tram or ferry), its stated vehicle total and its date span by start and end day. Reports depot entries under operator entries the operator record does not carry, depot codes claimed under two operator entries, stated vehicle totals the vehicles naming the depot do not answer to, depots starting before their operator entry, date spans that end before they start, depot codes entered twice, depot entries with no start and depot entries with no stated vehicle total. Verdict transit_depot_record_divergent, transit_depot_record_partial, transit_depot_record_unverified or transit_depot_record_consistent. POST /api/transit-depot-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_transit-vehicle-record-check",
+      "title": "Public Transit Vehicle Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "depots": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "depot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "depot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Depot entries the depot record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "vehicle"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "vehicle": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The vehicle code."
+                },
+                "depot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one depot the vehicle names."
+                },
+                "vehicle_class": {
+                  "enum": [
+                    "bus",
+                    "rail",
+                    "tram",
+                    "ferry"
+                  ],
+                  "description": "The vehicle class, a register category only."
+                },
+                "rated_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of capacity units stated as the capacity total of the vehicle over its span, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Vehicle entries by opaque vehicle code, each naming one depot with one vehicle class and a stated capacity total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Public Transit Records: submit a public transit vehicle record, the vehicle entries by opaque code, where each vehicle entry names exactly one depot with one vehicle class and a stated capacity total over a stated span, read against the depot record; the vehicle code is an opaque coded unit and the capacity total a registered total only. The reading moment; each depot entry the depot record carries, with its id, the depot code and its start; each vehicle entry with its id, its code, its one depot, its vehicle class (bus, rail, tram or ferry, each a register category only), its stated capacity total and its date span by start and end day. Reports vehicle entries naming depots the depot record does not carry, codes claimed under two depots, vehicle entries starting before their depot, date spans that end before they start, codes entered twice, entries with no start and entries with no stated capacity total. Verdict transit_vehicle_record_divergent, transit_vehicle_record_partial, transit_vehicle_record_unverified or transit_vehicle_record_consistent. POST /api/transit-vehicle-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_transit-route-record-check",
+      "title": "Public Transit Route Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "route"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The route code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the route stands under."
+                },
+                "route_class": {
+                  "enum": [
+                    "local",
+                    "express",
+                    "crosstown",
+                    "feeder"
+                  ],
+                  "description": "The route class, a register category only."
+                },
+                "service_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of trips stated as the service total of the route over its span, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Route entries by opaque route code, each under one operator entry with one route class, a stated service total and the date span."
+          }
+        }
+      },
+      "description": "Agent Public Transit Records: submit a public transit route record, the route entries by opaque route code, where each route entry stands under exactly one operator entry with one route class and a stated service total over a stated span, read against the operator record; the route code is an opaque coded route and the service total a registered total only. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each route entry with its id, the route code, its one operator entry, its route class (local, express, crosstown or feeder, each a register category only), its stated service total and its date span by start and end day. Reports route entries under operator entries the operator record does not carry, route codes claimed under two operator entries, routes starting before their operator entry, date spans that end before they start, route codes entered twice, route entries with no start and route entries with no stated service total. Verdict transit_route_record_divergent, transit_route_record_partial, transit_route_record_unverified or transit_route_record_consistent. POST /api/transit-route-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_transit-service-record-check",
+      "title": "Public Transit Service Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "routes": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "route"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "service_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Route entries the route record carries, each with its stated service total and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "service"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "service": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The service code."
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one route the service names."
+                },
+                "service_class": {
+                  "enum": [
+                    "weekday",
+                    "weekend",
+                    "holiday",
+                    "event"
+                  ],
+                  "description": "The service class, a register category only."
+                },
+                "run_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of trips stated as the trip total of the service, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Service entries by opaque service code, each naming one route with one service class and a stated trip total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Public Transit Records: submit a public transit service record, the spine, the service entries by opaque service code, where each service names exactly one route the register carries, with one service class and a stated trip total over a stated span, read against the route record; the service class is a span class only and the trip total a register total only. The reading moment; each route entry the route record carries, with its id, the route code, its stated service total and its start; each service entry with its id, the service code, its one route, its service class (weekday, weekend, holiday or event, each a register category only), its stated trip total and its date span by start and end day. Reports services naming routes the route record does not carry, service codes claimed on two routes, services whose stated trip totals run above their route's stated service total, services starting before their route, date spans that end before they start, service codes entered twice, service entries with no start and service entries with no stated trip total. Verdict transit_service_record_divergent, transit_service_record_partial, transit_service_record_unverified or transit_service_record_consistent. POST /api/transit-service-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_transit-headway-record-check",
+      "title": "Public Transit Headway Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "routes": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "route"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Route entries the route record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "headway"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "headway": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The headway code."
+                },
+                "route": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one route the headway names."
+                },
+                "headway_class": {
+                  "enum": [
+                    "peak",
+                    "offpeak",
+                    "night",
+                    "standard"
+                  ],
+                  "description": "The headway class, a register category only."
+                },
+                "interval_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register intervals stated for the headway, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Headway entries by opaque headway code, each naming one route with one headway class and a stated interval total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Public Transit Records: submit a public transit headway record, the headway entries by opaque code, where each headway entry names exactly one route with one headway class and a stated interval total over a stated span, read against the route record; the headway class is a register category only and the interval total a count of register intervals only. The reading moment; each route entry the route record carries, with its id, the route code and its start; each headway entry with its id, its code, its one route, its headway class (peak, offpeak, night or standard, each a register category only), its stated interval total and its date span by start and end day. Reports headway entries naming routes the route record does not carry, codes claimed on two routes, headway entries starting before their route, date spans that end before they start, codes entered twice, entries with no start and entries with no stated interval total. Verdict transit_headway_record_divergent, transit_headway_record_partial, transit_headway_record_unverified or transit_headway_record_consistent. POST /api/transit-headway-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_transit-disruption-record-check",
+      "title": "Public Transit Disruption Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "services": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "service"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "service": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Service entries the service record carries, each with its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "disruption"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "disruption": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The disruption code."
+                },
+                "service": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one service the disruption closes."
+                },
+                "disruption_class": {
+                  "enum": [
+                    "weather",
+                    "mechanical",
+                    "staffing",
+                    "detour"
+                  ],
+                  "description": "The disruption class, a register category only."
+                },
+                "minute_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of minutes stated for the disruption, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Disruption entries by opaque disruption code, each closing one service with one disruption class and a stated minute total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Public Transit Records: submit a public transit disruption record, the disruption entries by opaque disruption code, where each disruption closes exactly one service with one disruption class and a stated minute total over a stated span, read against the service record; the disruption class is a register category only and the entry closing paper only. The reading moment; each service entry the service record carries, with its id, the service code and its date span; each disruption entry with its id, the disruption code, its one service, its disruption class (weather, mechanical, staffing or detour, each a register category only), its stated minute total and its date span by start and end day. Reports disruptions answering to services the service record does not carry, disruption codes claimed under two services, disruptions starting before the service span they close ends, date spans that end before they start, disruption codes entered twice, disruption entries with no start and disruption entries with no stated minute total. Verdict transit_disruption_record_divergent, transit_disruption_record_partial, transit_disruption_record_unverified or transit_disruption_record_consistent. POST /api/transit-disruption-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_transit-maintenance-record-check",
+      "title": "Public Transit Maintenance Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "vehicles": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "vehicle"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "vehicle": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Vehicle entries the vehicle record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "maintenance"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "maintenance": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The maintenance entry code."
+                },
+                "vehicle": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one vehicle the maintenance entry names."
+                },
+                "maintenance_class": {
+                  "enum": [
+                    "scheduled",
+                    "corrective",
+                    "predictive",
+                    "overhaul"
+                  ],
+                  "description": "The maintenance class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the maintenance entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance entries by opaque maintenance code, each naming one vehicle with one maintenance class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Public Transit Records: submit a public transit maintenance record, the maintenance entries by opaque code, where each maintenance entry names exactly one vehicle with one maintenance class and a stated unit total over a stated span, read against the vehicle record; the maintenance class is a register category only and the unit total a registered total only. The reading moment; each vehicle entry the vehicle record carries, with its id, the vehicle code and its start; each maintenance entry with its id, its code, its one vehicle, its maintenance class (scheduled, corrective, predictive or overhaul, each a register category only), its stated unit total and its date span by start and end day. Reports maintenance entries naming vehicles the vehicle record does not carry, codes claimed on two vehicles, maintenance entries starting before their vehicle, date spans that end before they start, codes entered twice, entries with no start and entries with no stated unit total. Verdict transit_maintenance_record_divergent, transit_maintenance_record_partial, transit_maintenance_record_unverified or transit_maintenance_record_consistent. POST /api/transit-maintenance-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,

@@ -521,8 +521,8 @@ class ProtocolTests(unittest.TestCase):
         with self.assertRaisesRegex(drift.DriftError, 'pagination exceeds'):
             drift.collect_tools(drift.MAIN, endless)
 
-    def test_only_main_accepts_1175_tools_across_pages(self):
-        tools = [dict(self.tools[0], name=f'check-{i}') for i in range(1176)]
+    def test_only_main_accepts_1183_tools_across_pages(self):
+        tools = [dict(self.tools[0], name=f'check-{i}') for i in range(1184)]
 
         def pages(count):
             def request(endpoint, payload):
@@ -532,7 +532,7 @@ class ProtocolTests(unittest.TestCase):
                 return {'jsonrpc': '2.0', 'id': payload['id'], 'result': result}
             return request
 
-        for endpoint, limit in [(drift.MAIN, 1175), (drift.FREE, 1000)]:
+        for endpoint, limit in [(drift.MAIN, 1183), (drift.FREE, 1000)]:
             with self.subTest(endpoint=endpoint):
                 self.assertEqual(drift.collect_tools(endpoint, pages(limit)), tools[:limit])
                 with self.assertRaisesRegex(drift.DriftError, f'expected 1..{limit}'):
