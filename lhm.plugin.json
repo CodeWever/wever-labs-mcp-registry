@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.120",
+  "version": "0.8.2-registry.121",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1191 main tools, including 1174 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 272 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1199 main tools, including 1182 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 274 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -219372,6 +219372,1105 @@
         }
       },
       "description": "Agent Robotics Records: submit a robotics stop entry record, the stop entries by opaque stop entry code, where each stop entry closes exactly one robot span with one stop class and a stated minute total over a stated span, read against the robot record; the stop class is a register category only and the entry closing paper only. The reading moment; each robot entry the robot record carries, with its id, the robot code and its date span; each stop entry with its id, the stop entry code, its one robot, its stop class (manual, sensor, interlock or remote, each a register category only), its stated minute total and its date span by start and end day. Reports stop entries answering to robots the robot record does not carry, stop entry codes claimed under two robots, stop entries starting before the robot span they close ends, date spans that end before they start, stop entry codes entered twice, stop entries with no start and stop entries with no stated minute total. Verdict robotics_stop_entry_record_divergent, robotics_stop_entry_record_partial, robotics_stop_entry_record_unverified or robotics_stop_entry_record_consistent. POST /api/robotics-stop-entry-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_domain-portfolio-record-check",
+      "title": "Domain Portfolio Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The portfolio entry."
+                },
+                "class": {
+                  "enum": [
+                    "primary",
+                    "service",
+                    "endpoint",
+                    "parked"
+                  ],
+                  "description": "The domain class."
+                },
+                "dns_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "address",
+                      "alias",
+                      "mail",
+                      "text"
+                    ]
+                  }
+                },
+                "nameserver_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "primary",
+                      "secondary",
+                      "custom",
+                      "anycast"
+                    ]
+                  }
+                },
+                "subdomain_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "service",
+                      "endpoint",
+                      "mail",
+                      "wildcard"
+                    ]
+                  }
+                },
+                "transfer_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "registrar",
+                      "holder",
+                      "registry",
+                      "internal"
+                    ]
+                  }
+                },
+                "renewal_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "scheduled",
+                      "manual",
+                      "automatic",
+                      "grace"
+                    ]
+                  }
+                },
+                "forwarding_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "redirect",
+                      "rewrite",
+                      "proxy",
+                      "mask"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "domain",
+                          "dns",
+                          "nameserver",
+                          "subdomain",
+                          "transfer",
+                          "renewal",
+                          "forwarding"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Portfolio entries by domain class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "domain",
+                    "dns",
+                    "nameserver",
+                    "subdomain",
+                    "transfer",
+                    "renewal",
+                    "forwarding"
+                  ]
+                },
+                "dns_class": {
+                  "enum": [
+                    "address",
+                    "alias",
+                    "mail",
+                    "text"
+                  ]
+                },
+                "nameserver_class": {
+                  "enum": [
+                    "primary",
+                    "secondary",
+                    "custom",
+                    "anycast"
+                  ]
+                },
+                "subdomain_class": {
+                  "enum": [
+                    "service",
+                    "endpoint",
+                    "mail",
+                    "wildcard"
+                  ]
+                },
+                "transfer_class": {
+                  "enum": [
+                    "registrar",
+                    "holder",
+                    "registry",
+                    "internal"
+                  ]
+                },
+                "renewal_class": {
+                  "enum": [
+                    "scheduled",
+                    "manual",
+                    "automatic",
+                    "grace"
+                  ]
+                },
+                "forwarding_class": {
+                  "enum": [
+                    "redirect",
+                    "rewrite",
+                    "proxy",
+                    "mask"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other domain records naming portfolio entries."
+          }
+        }
+      },
+      "description": "Agent Domain Records: submit a domain portfolio record, the portfolio's own list of entries by domain class with the classes every other check reads against: the reading moment; each portfolio entry with its id, the portfolio entry code, the domain class (primary, service, endpoint or parked), the DNS classes (address, alias, mail or text, each a register category only), nameserver classes (primary, secondary, custom or anycast, each a register category only), subdomain classes (service, endpoint, mail or wildcard, each a register category only), transfer classes (registrar, holder, registry or internal, each a register category only), renewal classes (scheduled, manual, automatic or grace, each a register category only) and forwarding classes (redirect, rewrite, proxy or mask, each a register category only) it lists, the stated registered count for each kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and the date span by start and end day; each entry in the other domain records that names a portfolio entry, with its id, the portfolio entry code, the record it comes from, the classes it uses and its day. Reports portfolio entries another record names that the portfolio record does not carry, classes a later entry uses that the portfolio record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, portfolio entries entered twice and entries naming a portfolio entry with no date. Verdict domain_portfolio_record_divergent, domain_portfolio_record_partial, domain_portfolio_record_unverified or domain_portfolio_record_consistent. POST /api/domain-portfolio-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_domain-domain-record-check",
+      "title": "Domain Unit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "portfolio_entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Portfolio entries the portfolio record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "domain"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The domain code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one portfolio entry the domain stands under."
+                },
+                "domain_class": {
+                  "enum": [
+                    "primary",
+                    "service",
+                    "endpoint",
+                    "parked"
+                  ],
+                  "description": "The domain class, a register category only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Domain entries by opaque domain code, each under one portfolio entry with one domain class and the date span."
+          }
+        }
+      },
+      "description": "Agent Domain Records: submit a domain unit record, the spine, the domain entries by opaque domain code, where each domain entry stands under exactly one portfolio entry with one domain class over a stated span, read against the portfolio record; the domain code is an opaque coded unit. The reading moment; each portfolio entry the portfolio record carries, with its id, the portfolio entry code and its start; each domain entry with its id, the domain code, its one portfolio entry, its domain class (primary, service, endpoint or parked) and its date span by start and end day. Reports domain entries under portfolio entries the portfolio record does not carry, domain codes claimed under two portfolio entries, domains starting before their portfolio entry, date spans that end before they start, domain codes entered twice and domain entries with no start. Verdict domain_domain_record_divergent, domain_domain_record_partial, domain_domain_record_unverified or domain_domain_record_consistent. POST /api/domain-domain-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_domain-dns-record-check",
+      "title": "Domain DNS Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "domains": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "domain"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Domain entries the domain unit record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "dns"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "dns": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The DNS entry code."
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one domain the DNS entry names."
+                },
+                "dns_class": {
+                  "enum": [
+                    "address",
+                    "alias",
+                    "mail",
+                    "text"
+                  ],
+                  "description": "The DNS class, a register category only."
+                },
+                "stated_record_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register records stated for the DNS entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "DNS entries by opaque DNS entry code, each naming one domain with one DNS class and a stated record total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Domain Records: submit a domain DNS record, the DNS entries by opaque DNS entry code, where each DNS entry names exactly one domain with one DNS class and a stated record total over a stated span, read against the domain unit record; the DNS class is a register category only and the record total a count of register records only. The reading moment; each domain entry the domain unit record carries, with its id, the domain code and its start; each DNS entry with its id, its code, its one domain, its DNS class (address, alias, mail or text, each a register category only), its stated record total and its date span by start and end day. Reports DNS entries naming domains the domain unit record does not carry, codes claimed on two domains, DNS entries starting before their domain, date spans that end before they start, codes entered twice, entries with no start and entries with no stated record total. Verdict domain_dns_record_divergent, domain_dns_record_partial, domain_dns_record_unverified or domain_dns_record_consistent. POST /api/domain-dns-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_domain-nameserver-record-check",
+      "title": "Domain Nameserver Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "domains": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "domain"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Domain entries the domain unit record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "nameserver"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "nameserver": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The nameserver entry code."
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one domain the nameserver entry names."
+                },
+                "nameserver_class": {
+                  "enum": [
+                    "primary",
+                    "secondary",
+                    "custom",
+                    "anycast"
+                  ],
+                  "description": "The nameserver class, a register category only."
+                },
+                "server_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of servers stated for the nameserver entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Nameserver entries by opaque nameserver entry code, each naming one domain with one nameserver class and a stated server total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Domain Records: submit a domain nameserver record, the nameserver entries by opaque nameserver entry code, where each nameserver entry names exactly one domain with one nameserver class and a stated server total over a stated span, read against the domain unit record; the nameserver class is a register category only and the entry delegation paper only. The reading moment; each domain entry the domain unit record carries, with its id, the domain code and its start; each nameserver entry with its id, its code, its one domain, its nameserver class (primary, secondary, custom or anycast, each a register category only), its stated server total and its date span by start and end day. Reports nameserver entries naming domains the domain unit record does not carry, codes claimed on two domains, nameserver entries starting before their domain, date spans that end before they start, codes entered twice, entries with no start and entries with no stated server total. Verdict domain_nameserver_record_divergent, domain_nameserver_record_partial, domain_nameserver_record_unverified or domain_nameserver_record_consistent. POST /api/domain-nameserver-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_domain-subdomain-record-check",
+      "title": "Domain Subdomain Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "domains": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "domain"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Domain entries the domain unit record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "subdomain"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "subdomain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The subdomain entry code."
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one domain the subdomain entry names."
+                },
+                "subdomain_class": {
+                  "enum": [
+                    "service",
+                    "endpoint",
+                    "mail",
+                    "wildcard"
+                  ],
+                  "description": "The subdomain class, a register category only."
+                },
+                "label_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of coded labels stated for the subdomain entry, a registered total only."
+                },
+                "coded_labels": {
+                  "type": "array",
+                  "maxItems": 10000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S",
+                    "description": "The label code."
+                  },
+                  "description": "The coded labels the entry lists."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Subdomain entries by opaque subdomain entry code, each naming one domain with one subdomain class, its coded labels and a stated label total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Domain Records: submit a domain subdomain record, the subdomain entries by opaque subdomain entry code, where each subdomain entry names exactly one domain with one subdomain class and a stated label total over a stated span, read against the domain unit record; the subdomain class is a register category only and every label an opaque coded label. The reading moment; each domain entry the domain unit record carries, with its id, the domain code and its start; each subdomain entry with its id, its code, its one domain, its subdomain class (service, endpoint, mail or wildcard, each a register category only), its stated label total, the coded labels it lists and its date span by start and end day. Reports subdomain entries naming domains the domain unit record does not carry, codes claimed on two domains, stated label totals the coded labels do not match, subdomain entries starting before their domain, date spans that end before they start, codes entered twice, entries with no start and entries with no stated label total. Verdict domain_subdomain_record_divergent, domain_subdomain_record_partial, domain_subdomain_record_unverified or domain_subdomain_record_consistent. POST /api/domain-subdomain-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_domain-transfer-record-check",
+      "title": "Domain Transfer Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "domains": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "domain"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Domain entries the domain unit record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "transfer"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "transfer": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The transfer entry code."
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one domain the transfer entry names."
+                },
+                "transfer_class": {
+                  "enum": [
+                    "registrar",
+                    "holder",
+                    "registry",
+                    "internal"
+                  ],
+                  "description": "The transfer class, a register category only."
+                },
+                "step_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register steps stated for the transfer entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Transfer entries by opaque transfer entry code, each naming one domain with one transfer class and a stated step total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Domain Records: submit a domain transfer record, the transfer entries by opaque transfer entry code, where each transfer entry names exactly one domain with one transfer class and a stated step total over a stated span, read against the domain unit record; the transfer class is a register category only and the step total a count of register steps only. The reading moment; each domain entry the domain unit record carries, with its id, the domain code and its start; each transfer entry with its id, its code, its one domain, its transfer class (registrar, holder, registry or internal, each a register category only), its stated step total and its date span by start and end day. Reports transfer entries naming domains the domain unit record does not carry, codes claimed on two domains, transfer entries starting before their domain, date spans that end before they start, codes entered twice, entries with no start and entries with no stated step total. Verdict domain_transfer_record_divergent, domain_transfer_record_partial, domain_transfer_record_unverified or domain_transfer_record_consistent. POST /api/domain-transfer-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_domain-renewal-record-check",
+      "title": "Domain Renewal Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "domains": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "domain"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Domain entries the domain unit record carries, each with its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "renewal"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "renewal": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The renewal entry code."
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one domain the renewal entry names."
+                },
+                "renewal_class": {
+                  "enum": [
+                    "scheduled",
+                    "manual",
+                    "automatic",
+                    "grace"
+                  ],
+                  "description": "The renewal class, a register category only."
+                },
+                "stated_term_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register terms stated for the renewal entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Renewal entries by opaque renewal entry code, each naming one domain with one renewal class and a stated term total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Domain Records: submit a domain renewal record, the renewal entries by opaque renewal entry code, where each renewal entry names exactly one domain with one renewal class and a stated term total over a stated span, read against the domain unit record; the renewal class is a register category only and the term total a count of register terms only. The reading moment; each domain entry the domain unit record carries, with its id, the domain code and its date span; each renewal entry with its id, its code, its one domain, its renewal class (scheduled, manual, automatic or grace, each a register category only), its stated term total and its date span by start and end day. Reports renewal entries naming domains the domain unit record does not carry, codes claimed on two domains, renewal entries running past the end of their domain's stated span, renewal entries starting before their domain, date spans that end before they start, codes entered twice, entries with no start and entries with no stated term total. Verdict domain_renewal_record_divergent, domain_renewal_record_partial, domain_renewal_record_unverified or domain_renewal_record_consistent. POST /api/domain-renewal-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_domain-forwarding-record-check",
+      "title": "Domain Forwarding Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "domains": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "domain"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Domain entries the domain unit record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "forwarding"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "forwarding": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The forwarding entry code."
+                },
+                "domain": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one domain the forwarding entry names."
+                },
+                "forwarding_class": {
+                  "enum": [
+                    "redirect",
+                    "rewrite",
+                    "proxy",
+                    "mask"
+                  ],
+                  "description": "The forwarding class, a register category only."
+                },
+                "rule_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register rules stated for the forwarding entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Forwarding entries by opaque forwarding entry code, each naming one domain with one forwarding class and a stated rule total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Domain Records: submit a domain forwarding record, the forwarding entries by opaque forwarding entry code, where each forwarding entry names exactly one domain with one forwarding class and a stated rule total over a stated span, read against the domain unit record; the forwarding class is a register category only and the rule total a count of register rules only. The reading moment; each domain entry the domain unit record carries, with its id, the domain code and its start; each forwarding entry with its id, its code, its one domain, its forwarding class (redirect, rewrite, proxy or mask, each a register category only), its stated rule total and its date span by start and end day. Reports forwarding entries naming domains the domain unit record does not carry, codes claimed on two domains, forwarding entries starting before their domain, date spans that end before they start, codes entered twice, entries with no start and entries with no stated rule total. Verdict domain_forwarding_record_divergent, domain_forwarding_record_partial, domain_forwarding_record_unverified or domain_forwarding_record_consistent. POST /api/domain-forwarding-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
