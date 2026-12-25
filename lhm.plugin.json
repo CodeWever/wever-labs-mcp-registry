@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.119",
+  "version": "0.8.2-registry.120",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1183 main tools, including 1166 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 270 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1191 main tools, including 1174 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 272 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -218243,6 +218243,1135 @@
         }
       },
       "description": "Agent Public Transit Records: submit a public transit maintenance record, the maintenance entries by opaque code, where each maintenance entry names exactly one vehicle with one maintenance class and a stated unit total over a stated span, read against the vehicle record; the maintenance class is a register category only and the unit total a registered total only. The reading moment; each vehicle entry the vehicle record carries, with its id, the vehicle code and its start; each maintenance entry with its id, its code, its one vehicle, its maintenance class (scheduled, corrective, predictive or overhaul, each a register category only), its stated unit total and its date span by start and end day. Reports maintenance entries naming vehicles the vehicle record does not carry, codes claimed on two vehicles, maintenance entries starting before their vehicle, date spans that end before they start, codes entered twice, entries with no start and entries with no stated unit total. Verdict transit_maintenance_record_divergent, transit_maintenance_record_partial, transit_maintenance_record_unverified or transit_maintenance_record_consistent. POST /api/transit-maintenance-record-check. Reads the public transit records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no service, headway, disruption or maintenance entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Public Transit Records reads a public transit operator’s own register paper: the public transit operator, depot, vehicle, route, service, headway, disruption and maintenance records, as entries by depot class, vehicle class, route class, service class, headway class, disruption class and maintenance class with operator entry codes, opaque depot, vehicle, route, service, headway, disruption and maintenance entry codes, stated counts, vehicle totals, capacity totals, service totals, trip totals, interval totals, minute totals and unit totals, days and date spans only: what the operator registered by kind, each depot under one operator entry with one depot class and a stated vehicle total, each vehicle naming exactly one depot with one vehicle class and a stated capacity total over a stated span, each route under one operator entry with one route class and a stated service total over a stated span, each service naming exactly one route the register carries, with one service class and a stated trip total over a stated span, each headway naming exactly one route with one headway class and a stated interval total over a stated span, each disruption closing exactly one service with one disruption class and a stated minute total over a stated span, and each maintenance entry naming exactly one vehicle with one maintenance class and a stated unit total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a depot entry, a vehicle entry, a route entry, a service entry, a headway entry, a disruption entry, a maintenance entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Passengers, riders, drivers, persons, companies and personal data of every kind, fares, tickets, passes, prices, revenue, subsidies, invoices and every sum of money, addresses, stop locations and premises identities beyond opaque depot codes, safety, inspection result, incident determination and compliance records, service guarantees, on-time promises and narratives are no input to these checks. The ground is the operator’s own public transit register paper, read as one joined depot and route graph: one operator’s depots carrying coded vehicles, the same operator’s routes carrying service spans and headway classes, disruptions closing the service spans, and maintenance entries answering to a coded vehicle. The operator record’s entries by depot class (bus, rail, tram or ferry) with the vehicle classes (bus, rail, tram or ferry), route classes (local, express, crosstown or feeder), service classes (weekday, weekend, holiday or event), headway classes (peak, offpeak, night or standard), disruption classes (weather, mechanical, staffing or detour) and maintenance classes (scheduled, corrective, predictive or overhaul) each lists, every class a register category only, stated registered counts by kind (depot, vehicle, route, service, headway, disruption or maintenance) and a date span; depot entries, each under exactly one operator entry the operator record carries from its start, with a stated vehicle total that recomputes from the vehicles naming the depot; vehicle entries, each naming exactly one depot the depot record carries from its start with a stated capacity total; route entries, each under exactly one operator entry the operator record carries from its start with a stated service total; service entries, the spine, each naming exactly one route the route record carries from its start, the trip totals naming a route staying within its stated service total; headway entries, each naming exactly one route the route record carries from its start; disruption entries, each closing exactly one service the service record carries and starting no earlier than that service span ends; and maintenance entries, each naming exactly one vehicle the vehicle record carries from its start. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, capacity units, trips, intervals, minutes or units the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-public-transit-records-contract. Human page: https://weverlabs.com/agent-public-transit-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_robotics-operator-record-check",
+      "title": "Robotics Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "articulated",
+                    "cartesian",
+                    "collaborative",
+                    "mobile"
+                  ],
+                  "description": "The robot class."
+                },
+                "workcell_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "assembly",
+                      "welding",
+                      "packaging",
+                      "sorting"
+                    ]
+                  }
+                },
+                "firmware_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "release",
+                      "patch",
+                      "rollback",
+                      "beta"
+                    ]
+                  }
+                },
+                "battery_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "primary",
+                      "backup",
+                      "swap",
+                      "storage"
+                    ]
+                  }
+                },
+                "calibration_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "sensor",
+                      "position",
+                      "force",
+                      "vision"
+                    ]
+                  }
+                },
+                "maintenance_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "scheduled",
+                      "corrective",
+                      "predictive",
+                      "overhaul"
+                    ]
+                  }
+                },
+                "stop_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "manual",
+                      "sensor",
+                      "interlock",
+                      "remote"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "robot",
+                          "workcell",
+                          "firmware",
+                          "battery",
+                          "calibration",
+                          "maintenance",
+                          "stop_entry"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by robot class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "robot",
+                    "workcell",
+                    "firmware",
+                    "battery",
+                    "calibration",
+                    "maintenance",
+                    "stop_entry"
+                  ]
+                },
+                "workcell_class": {
+                  "enum": [
+                    "assembly",
+                    "welding",
+                    "packaging",
+                    "sorting"
+                  ]
+                },
+                "firmware_class": {
+                  "enum": [
+                    "release",
+                    "patch",
+                    "rollback",
+                    "beta"
+                  ]
+                },
+                "battery_class": {
+                  "enum": [
+                    "primary",
+                    "backup",
+                    "swap",
+                    "storage"
+                  ]
+                },
+                "calibration_class": {
+                  "enum": [
+                    "sensor",
+                    "position",
+                    "force",
+                    "vision"
+                  ]
+                },
+                "maintenance_class": {
+                  "enum": [
+                    "scheduled",
+                    "corrective",
+                    "predictive",
+                    "overhaul"
+                  ]
+                },
+                "stop_class": {
+                  "enum": [
+                    "manual",
+                    "sensor",
+                    "interlock",
+                    "remote"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other robotics records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Robotics Records: submit a robotics operator record, the operator's own list of operator entries by robot class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the robot class (articulated, cartesian, collaborative or mobile), the workcell classes (assembly, welding, packaging or sorting, each a register category only), firmware classes (release, patch, rollback or beta, each a register category only), battery classes (primary, backup, swap or storage, each a register category only), calibration classes (sensor, position, force or vision, each a register category only), maintenance classes (scheduled, corrective, predictive or overhaul, each a register category only) and stop classes (manual, sensor, interlock or remote, each a register category only) it lists, the stated registered count for each kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and the date span by start and end day; each entry in the other robotics records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no date. Verdict robotics_operator_record_divergent, robotics_operator_record_partial, robotics_operator_record_unverified or robotics_operator_record_consistent. POST /api/robotics-operator-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_robotics-robot-record-check",
+      "title": "Robotics Robot Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "robot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The robot code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the robot stands under."
+                },
+                "robot_class": {
+                  "enum": [
+                    "articulated",
+                    "cartesian",
+                    "collaborative",
+                    "mobile"
+                  ],
+                  "description": "The robot class, a register category only."
+                },
+                "rated_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register cycles stated as the cycle total of the robot over its span, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Robot entries by opaque robot code, each under one operator entry with one robot class, a stated cycle total and the date span."
+          }
+        }
+      },
+      "description": "Agent Robotics Records: submit a robotics robot record, the spine, the robot entries by opaque robot code, where each robot entry stands under exactly one operator entry with one robot class and a stated cycle total over a stated span, read against the operator record; the robot code is an opaque coded unit and the cycle total a registered total only. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each robot entry with its id, the robot code, its one operator entry, its robot class (articulated, cartesian, collaborative or mobile), its stated cycle total and its date span by start and end day. Reports robot entries under operator entries the operator record does not carry, robot codes claimed under two operator entries, robots starting before their operator entry, date spans that end before they start, robot codes entered twice, robot entries with no start and robot entries with no stated cycle total. Verdict robotics_robot_record_divergent, robotics_robot_record_partial, robotics_robot_record_unverified or robotics_robot_record_consistent. POST /api/robotics-robot-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_robotics-workcell-record-check",
+      "title": "Robotics Workcell Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "robots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "robot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "description": "Robot entries the robot record carries, each with its one operator entry."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 50000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "workcell"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "workcell": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The workcell code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the workcell stands under."
+                },
+                "workcell_class": {
+                  "enum": [
+                    "assembly",
+                    "welding",
+                    "packaging",
+                    "sorting"
+                  ],
+                  "description": "The workcell class, a register category only."
+                },
+                "robot_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of robot entries registered to the workcell, a register total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Workcell entries by opaque workcell code, each under one operator entry with one workcell class, a stated robot total and the date span."
+          }
+        }
+      },
+      "description": "Agent Robotics Records: submit a robotics workcell record, the workcell entries by opaque workcell code, where each workcell entry stands under exactly one operator entry with one workcell class and a stated robot total over a stated span, read against the operator and robot records; the robot total is a register total, never a premises total. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each robot entry with its id, the robot code and its one operator entry; each workcell entry with its id, the workcell code, its one operator entry, its workcell class (assembly, welding, packaging or sorting, each a register category only), its stated robot total and its date span by start and end day. Reports workcell entries under operator entries the operator record does not carry, workcell codes claimed under two operator entries, operator entries whose workcells state robot totals the robots naming the entry do not answer to, workcells starting before their operator entry, date spans that end before they start, workcell codes entered twice, workcell entries with no start and workcell entries with no stated robot total. Verdict robotics_workcell_record_divergent, robotics_workcell_record_partial, robotics_workcell_record_unverified or robotics_workcell_record_consistent. POST /api/robotics-workcell-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_robotics-firmware-record-check",
+      "title": "Robotics Firmware Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "robots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "robot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Robot entries the robot record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "firmware"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "firmware": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The firmware code."
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one robot the firmware entry names."
+                },
+                "firmware_class": {
+                  "enum": [
+                    "release",
+                    "patch",
+                    "rollback",
+                    "beta"
+                  ],
+                  "description": "The firmware class, a register category only."
+                },
+                "version_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register versions stated for the firmware entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Firmware entries by opaque firmware code, each naming one robot with one firmware class and a stated version total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Robotics Records: submit a robotics firmware record, the firmware entries by opaque code, where each firmware entry names exactly one robot with one firmware class and a stated version total over a stated span, read against the robot record; the firmware class is a register category only and the version total a count of register versions only. The reading moment; each robot entry the robot record carries, with its id, the robot code and its start; each firmware entry with its id, its code, its one robot, its firmware class (release, patch, rollback or beta, each a register category only), its stated version total and its date span by start and end day. Reports firmware entries naming robots the robot record does not carry, codes claimed on two robots, firmware entries starting before their robot, date spans that end before they start, codes entered twice, entries with no start and entries with no stated version total. Verdict robotics_firmware_record_divergent, robotics_firmware_record_partial, robotics_firmware_record_unverified or robotics_firmware_record_consistent. POST /api/robotics-firmware-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_robotics-battery-record-check",
+      "title": "Robotics Battery Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "robots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "robot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "rated_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Robot entries the robot record carries, each with its stated cycle total and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "battery"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "battery": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The battery code."
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one robot the battery names."
+                },
+                "battery_class": {
+                  "enum": [
+                    "primary",
+                    "backup",
+                    "swap",
+                    "storage"
+                  ],
+                  "description": "The battery class, a register category only."
+                },
+                "cycle_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register cycles stated for the battery, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Battery entries by opaque battery code, each naming one robot with one battery class and a stated cycle total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Robotics Records: submit a robotics battery record, the battery entries by opaque battery code, where each battery names exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, read against the robot record; the battery class is a register category only and the cycle total a count of register cycles only. The reading moment; each robot entry the robot record carries, with its id, the robot code, its stated cycle total and its start; each battery entry with its id, the battery code, its one robot, its battery class (primary, backup, swap or storage, each a register category only), its stated cycle total and its date span by start and end day. Reports batteries naming robots the robot record does not carry, battery codes claimed on two robots, batteries whose stated cycle totals run above their robot's stated cycle total, batteries starting before their robot, date spans that end before they start, battery codes entered twice, battery entries with no start and battery entries with no stated cycle total. Verdict robotics_battery_record_divergent, robotics_battery_record_partial, robotics_battery_record_unverified or robotics_battery_record_consistent. POST /api/robotics-battery-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_robotics-calibration-record-check",
+      "title": "Robotics Calibration Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "robots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "robot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Robot entries the robot record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "calibration"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "calibration": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The calibration code."
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one robot the calibration names."
+                },
+                "calibration_class": {
+                  "enum": [
+                    "sensor",
+                    "position",
+                    "force",
+                    "vision"
+                  ],
+                  "description": "The calibration class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the calibration, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Calibration entries by opaque calibration code, each naming one robot with one calibration class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Robotics Records: submit a robotics calibration record, the calibration entries by opaque code, where each calibration entry names exactly one robot with one calibration class and a stated unit total over a stated span, read against the robot record; the calibration class is a register category only and the unit total a count of register units only. The reading moment; each robot entry the robot record carries, with its id, the robot code and its start; each calibration entry with its id, its code, its one robot, its calibration class (sensor, position, force or vision, each a register category only), its stated unit total and its date span by start and end day. Reports calibration entries naming robots the robot record does not carry, codes claimed on two robots, calibration entries starting before their robot, date spans that end before they start, codes entered twice, entries with no start and entries with no stated unit total. Verdict robotics_calibration_record_divergent, robotics_calibration_record_partial, robotics_calibration_record_unverified or robotics_calibration_record_consistent. POST /api/robotics-calibration-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_robotics-maintenance-record-check",
+      "title": "Robotics Maintenance Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "robots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "robot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Robot entries the robot record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "maintenance"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "maintenance": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The maintenance entry code."
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one robot the maintenance entry names."
+                },
+                "maintenance_class": {
+                  "enum": [
+                    "scheduled",
+                    "corrective",
+                    "predictive",
+                    "overhaul"
+                  ],
+                  "description": "The maintenance class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of units stated for the maintenance entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Maintenance entries by opaque maintenance code, each naming one robot with one maintenance class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Robotics Records: submit a robotics maintenance record, the maintenance entries by opaque code, where each maintenance entry names exactly one robot with one maintenance class and a stated unit total over a stated span, read against the robot record; the maintenance class is a register category only and the unit total a registered total only. The reading moment; each robot entry the robot record carries, with its id, the robot code and its start; each maintenance entry with its id, its code, its one robot, its maintenance class (scheduled, corrective, predictive or overhaul, each a register category only), its stated unit total and its date span by start and end day. Reports maintenance entries naming robots the robot record does not carry, codes claimed on two robots, maintenance entries starting before their robot, date spans that end before they start, codes entered twice, entries with no start and entries with no stated unit total. Verdict robotics_maintenance_record_divergent, robotics_maintenance_record_partial, robotics_maintenance_record_unverified or robotics_maintenance_record_consistent. POST /api/robotics-maintenance-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_robotics-stop-entry-record-check",
+      "title": "Robotics Stop Entry Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "robots": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "robot"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Robot entries the robot record carries, each with its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "stop_entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "stop_entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The stop entry code."
+                },
+                "robot": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one robot whose span the stop entry closes."
+                },
+                "stop_class": {
+                  "enum": [
+                    "manual",
+                    "sensor",
+                    "interlock",
+                    "remote"
+                  ],
+                  "description": "The stop class, a register category only."
+                },
+                "minute_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of minutes stated for the stop entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Stop entries by opaque stop entry code, each closing one robot span with one stop class and a stated minute total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Robotics Records: submit a robotics stop entry record, the stop entries by opaque stop entry code, where each stop entry closes exactly one robot span with one stop class and a stated minute total over a stated span, read against the robot record; the stop class is a register category only and the entry closing paper only. The reading moment; each robot entry the robot record carries, with its id, the robot code and its date span; each stop entry with its id, the stop entry code, its one robot, its stop class (manual, sensor, interlock or remote, each a register category only), its stated minute total and its date span by start and end day. Reports stop entries answering to robots the robot record does not carry, stop entry codes claimed under two robots, stop entries starting before the robot span they close ends, date spans that end before they start, stop entry codes entered twice, stop entries with no start and stop entries with no stated minute total. Verdict robotics_stop_entry_record_divergent, robotics_stop_entry_record_partial, robotics_stop_entry_record_unverified or robotics_stop_entry_record_consistent. POST /api/robotics-stop-entry-record-check. Reads the robotics records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no firmware, battery, calibration, maintenance or stop entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Robotics Records reads a robotics operator’s own register paper: the robotics operator, robot, workcell, firmware, battery, calibration, maintenance and stop entry records, as entries by robot class, workcell class, firmware class, battery class, calibration class, maintenance class and stop class with operator entry codes, opaque robot, workcell, firmware, battery, calibration, maintenance and stop entry codes, stated counts, cycle totals, robot totals, version totals, unit totals and minute totals, days and date spans only: what the operator registered by kind, each robot under one operator entry with one robot class and a stated cycle total over a stated span, each workcell under one operator entry with one workcell class and a stated robot total over a stated span, each firmware entry naming exactly one robot with one firmware class and a stated version total over a stated span, each battery naming exactly one robot the register carries, with one battery class and a stated cycle total over a stated span, each calibration naming exactly one robot with one calibration class and a stated unit total over a stated span, each maintenance entry naming exactly one robot with one maintenance class and a stated unit total over a stated span, and each stop entry closing exactly one robot span with one stop class and a stated minute total over a stated span, the stated counts and totals across the records recomputing from the linkage. Each entry is an operator entry, a robot entry, a workcell entry, a firmware entry, a battery entry, a calibration entry, a maintenance entry, a stop entry, a class, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, technicians, engineers, companies and personal data of every kind, prices, revenue, invoices and every sum of money, addresses, places and premises identities, safety, safe-to-operate, inspection result, incident determination and compliance records, update, accuracy and condition verdicts, causes, faults and narratives are no input to these checks. The ground is the operator’s own robotics register paper, read as one joined robot and workcell graph: one operator’s register carrying coded robots, the same operator’s workcells carrying stated robot totals, firmware, battery, calibration and maintenance entries each answering to a coded robot, and stop entries closing a robot’s stated span. The operator record’s entries by robot class (articulated, cartesian, collaborative or mobile) with the workcell classes (assembly, welding, packaging or sorting), firmware classes (release, patch, rollback or beta), battery classes (primary, backup, swap or storage), calibration classes (sensor, position, force or vision), maintenance classes (scheduled, corrective, predictive or overhaul) and stop classes (manual, sensor, interlock or remote) each lists, every class a register category only, stated registered counts by kind (robot, workcell, firmware, battery, calibration, maintenance or stop entry) and a date span; robot entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated cycle total; workcell entries, each under exactly one operator entry the operator record carries from its start, the stated robot totals of an operator entry’s workcells recomputing together from the robots naming that operator entry; firmware entries, each naming exactly one robot the robot record carries from its start; battery entries, each naming exactly one robot the robot record carries from its start, the cycle totals naming a robot staying within its stated cycle total; calibration entries, each naming exactly one robot the robot record carries from its start; maintenance entries, each naming exactly one robot the robot record carries from its start; and stop entries, each closing exactly one robot the robot record carries and starting no earlier than that robot span ends. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, robots, versions, cycles, units or minutes the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-robotics-records-contract. Human page: https://weverlabs.com/agent-robotics-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,

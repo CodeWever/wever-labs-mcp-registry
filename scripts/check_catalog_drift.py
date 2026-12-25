@@ -25,7 +25,7 @@ SITE_PATHS = ('/agents.json', '/llms.txt', '/.well-known/mcp.json',
 MAX_BYTES = 2 * 1024 * 1024
 OPENAPI_MAX_BYTES = 5 * 1024 * 1024
 MAX_PAGES = 20
-MAX_TOOLS = 1183
+MAX_TOOLS = 1191
 MAX_NON_MAIN_TOOLS = 1000
 
 
