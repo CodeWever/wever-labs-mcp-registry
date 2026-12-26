@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.121",
+  "version": "0.8.2-registry.122",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1199 main tools, including 1182 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 274 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1207 main tools, including 1190 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 276 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -220471,6 +220471,1177 @@
         }
       },
       "description": "Agent Domain Records: submit a domain forwarding record, the forwarding entries by opaque forwarding entry code, where each forwarding entry names exactly one domain with one forwarding class and a stated rule total over a stated span, read against the domain unit record; the forwarding class is a register category only and the rule total a count of register rules only. The reading moment; each domain entry the domain unit record carries, with its id, the domain code and its start; each forwarding entry with its id, its code, its one domain, its forwarding class (redirect, rewrite, proxy or mask, each a register category only), its stated rule total and its date span by start and end day. Reports forwarding entries naming domains the domain unit record does not carry, codes claimed on two domains, forwarding entries starting before their domain, date spans that end before they start, codes entered twice, entries with no start and entries with no stated rule total. Verdict domain_forwarding_record_divergent, domain_forwarding_record_partial, domain_forwarding_record_unverified or domain_forwarding_record_consistent. POST /api/domain-forwarding-record-check. Reads the domain records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no domain, DNS, nameserver, subdomain, transfer, renewal or forwarding entry, looks up no name, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Domain Records reads a domain portfolio’s own register paper: the domain portfolio, unit, DNS, nameserver, subdomain, transfer, renewal and forwarding records, as entries by domain class, DNS class, nameserver class, subdomain class, transfer class, renewal class and forwarding class with portfolio entry codes, opaque domain, DNS, nameserver, subdomain, transfer, renewal and forwarding codes, coded labels, stated counts, record totals, server totals, label totals, step totals, term totals and rule totals, days and date spans only: what the portfolio registers by kind, each domain under one portfolio entry with one domain class over a stated span, each DNS entry naming exactly one domain with one DNS class and a stated record total over a stated span, each nameserver entry naming exactly one domain with one nameserver class and a stated server total over a stated span, each subdomain entry naming exactly one domain with one subdomain class and a stated label total its coded labels add up to over a stated span, each transfer entry naming exactly one domain with one transfer class and a stated step total over a stated span, each renewal entry naming exactly one domain with one renewal class and a stated term total over a span its domain’s stated span covers, and each forwarding entry naming exactly one domain with one forwarding class and a stated rule total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is a portfolio entry, a domain entry, a DNS entry, a nameserver entry, a subdomain entry, a transfer entry, a renewal entry, a forwarding entry, a class, a coded label, a date span, a day or a stated count, and no entry holds a person’s name, a named party, a contact detail or a place. Persons, registrants, owners, companies and personal data of every kind, prices, revenue, invoices and every sum of money, names, email, phone and street address paper, premises identities, ownership, legal title, availability, live resolution and compliance records, transfer authorizations, causes and narratives are no input to these checks. The ground is a domain portfolio’s own register paper, read as one joined graph: one portfolio’s register carrying coded domains, and DNS, nameserver, subdomain, transfer, renewal and forwarding entries each answering to a coded domain. The portfolio record’s entries by domain class (primary, service, endpoint or parked) with the DNS classes (address, alias, mail or text), nameserver classes (primary, secondary, custom or anycast), subdomain classes (service, endpoint, mail or wildcard), transfer classes (registrar, holder, registry or internal), renewal classes (scheduled, manual, automatic or grace) and forwarding classes (redirect, rewrite, proxy or mask) each lists, every class a register category only, stated registered counts by kind (domain, DNS, nameserver, subdomain, transfer, renewal or forwarding) and a date span; domain entries, the spine, each under exactly one portfolio entry the portfolio record carries from its start; DNS entries, nameserver entries, transfer entries and forwarding entries, each naming exactly one domain the domain unit record carries from its start; subdomain entries, each naming exactly one domain the domain unit record carries from its start, the stated label total equal to the coded labels the entry lists; and renewal entries, each naming exactly one domain the domain unit record carries from its start and ending no later than that domain’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, records, servers, labels, steps, terms or rules the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-domain-records-contract. Human page: https://weverlabs.com/agent-domain-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_masonry-operator-record-check",
+      "title": "Masonry Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "brick",
+                    "block",
+                    "stone",
+                    "composite"
+                  ],
+                  "description": "The wall class."
+                },
+                "chimney_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "brick",
+                      "stone",
+                      "block",
+                      "prefab"
+                    ]
+                  }
+                },
+                "veneer_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "brick",
+                      "stone",
+                      "manufactured",
+                      "panel"
+                    ]
+                  }
+                },
+                "mortar_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "type-n",
+                      "type-s",
+                      "type-m",
+                      "type-o"
+                    ]
+                  }
+                },
+                "repointing_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "full",
+                      "partial",
+                      "spot",
+                      "wash"
+                    ]
+                  }
+                },
+                "installation_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "new-build",
+                      "rebuild",
+                      "addition",
+                      "replacement"
+                    ]
+                  }
+                },
+                "visit_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "survey",
+                      "progress",
+                      "completion",
+                      "service"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "wall",
+                          "chimney",
+                          "veneer",
+                          "mortar",
+                          "repointing",
+                          "installation",
+                          "visit"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by wall class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "wall",
+                    "chimney",
+                    "veneer",
+                    "mortar",
+                    "repointing",
+                    "installation",
+                    "visit"
+                  ]
+                },
+                "chimney_class": {
+                  "enum": [
+                    "brick",
+                    "stone",
+                    "block",
+                    "prefab"
+                  ]
+                },
+                "veneer_class": {
+                  "enum": [
+                    "brick",
+                    "stone",
+                    "manufactured",
+                    "panel"
+                  ]
+                },
+                "mortar_class": {
+                  "enum": [
+                    "type-n",
+                    "type-s",
+                    "type-m",
+                    "type-o"
+                  ]
+                },
+                "repointing_class": {
+                  "enum": [
+                    "full",
+                    "partial",
+                    "spot",
+                    "wash"
+                  ]
+                },
+                "installation_class": {
+                  "enum": [
+                    "new-build",
+                    "rebuild",
+                    "addition",
+                    "replacement"
+                  ]
+                },
+                "visit_class": {
+                  "enum": [
+                    "survey",
+                    "progress",
+                    "completion",
+                    "service"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other masonry records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Masonry Records: submit a masonry operator record, the operator's own list of operator entries by wall class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the wall class (brick, block, stone or composite), the chimney classes (brick, stone, block or prefab, each a register category only), veneer classes (brick, stone, manufactured or panel, each a register category only), mortar classes (type-n, type-s, type-m or type-o, each a register category only), repointing classes (full, partial, spot or wash, each a register category only), installation classes (new-build, rebuild, addition or replacement, each a register category only) and visit classes (survey, progress, completion or service, each a register category only) it lists, the stated registered count for each kind (wall, chimney, veneer, mortar, repointing, installation or visit) and the date span by start and end day; each entry in the other masonry records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no date. Verdict masonry_operator_record_divergent, masonry_operator_record_partial, masonry_operator_record_unverified or masonry_operator_record_consistent. POST /api/masonry-operator-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_masonry-wall-record-check",
+      "title": "Masonry Wall Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "entry"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "wall"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The wall code."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the wall stands under."
+                },
+                "wall_class": {
+                  "enum": [
+                    "brick",
+                    "block",
+                    "stone",
+                    "composite"
+                  ],
+                  "description": "The wall class, a register category only."
+                },
+                "section_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register sections stated for the wall entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Wall entries by opaque wall code, each under one operator entry with one wall class, a stated section total and the date span."
+          }
+        }
+      },
+      "description": "Agent Masonry Records: submit a masonry wall record, the spine, the wall entries by opaque wall code, where each wall entry stands under exactly one operator entry with one wall class and a stated section total over a stated span, read against the operator record; the wall code is an opaque coded unit and the section total a registered total only. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each wall entry with its id, the wall code, its one operator entry, its wall class (brick, block, stone or composite), its stated section total and its date span by start and end day. Reports wall entries under operator entries the operator record does not carry, wall codes claimed under two operator entries, walls starting before their operator entry, date spans that end before they start, wall codes entered twice, wall entries with no start and wall entries with no stated section total. Verdict masonry_wall_record_divergent, masonry_wall_record_partial, masonry_wall_record_unverified or masonry_wall_record_consistent. POST /api/masonry-wall-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_masonry-chimney-record-check",
+      "title": "Masonry Chimney Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "walls": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "wall"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Wall entries the wall record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "chimney"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "chimney": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The chimney code."
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one wall the chimney entry names."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that wall stands under."
+                },
+                "chimney_class": {
+                  "enum": [
+                    "brick",
+                    "stone",
+                    "block",
+                    "prefab"
+                  ],
+                  "description": "The chimney class, a register category only."
+                },
+                "course_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register courses stated for the chimney entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Chimney entries by opaque chimney code, each naming one wall and its operator entry with one chimney class and a stated course total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Masonry Records: submit a masonry chimney record, the chimney entries by opaque chimney code, where each chimney entry names exactly one wall and the operator entry that wall stands under, with one chimney class and a stated course total over a stated span, read against the wall record; the chimney class is a register category only and the course total a count of register courses only. The reading moment; each wall entry the wall record carries, with its id, the wall code, its operator entry and its start; each chimney entry with its id, its code, its one wall, its operator entry, its chimney class (brick, stone, block or prefab, each a register category only), its stated course total and its date span by start and end day. Reports chimney entries naming walls the wall record does not carry, operator entries that differ from the wall's own operator entry, codes claimed on two walls, chimney entries starting before their wall, date spans that end before they start, codes entered twice, entries with no start and entries with no stated course total. Verdict masonry_chimney_record_divergent, masonry_chimney_record_partial, masonry_chimney_record_unverified or masonry_chimney_record_consistent. POST /api/masonry-chimney-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_masonry-veneer-record-check",
+      "title": "Masonry Veneer Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "walls": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "wall"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Wall entries the wall record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "veneer"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "veneer": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The veneer code."
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one wall the veneer entry names."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that wall stands under."
+                },
+                "veneer_class": {
+                  "enum": [
+                    "brick",
+                    "stone",
+                    "manufactured",
+                    "panel"
+                  ],
+                  "description": "The veneer class, a register category only."
+                },
+                "panel_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register panels stated for the veneer entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Veneer entries by opaque veneer code, each naming one wall and its operator entry with one veneer class and a stated panel total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Masonry Records: submit a masonry veneer record, the veneer entries by opaque veneer code, where each veneer entry names exactly one wall and the operator entry that wall stands under, with one veneer class and a stated panel total over a stated span, read against the wall record; the veneer class is a register category only and the panel total a count of register panels only. The reading moment; each wall entry the wall record carries, with its id, the wall code, its operator entry and its start; each veneer entry with its id, its code, its one wall, its operator entry, its veneer class (brick, stone, manufactured or panel, each a register category only), its stated panel total and its date span by start and end day. Reports veneer entries naming walls the wall record does not carry, operator entries that differ from the wall's own operator entry, codes claimed on two walls, veneer entries starting before their wall, date spans that end before they start, codes entered twice, entries with no start and entries with no stated panel total. Verdict masonry_veneer_record_divergent, masonry_veneer_record_partial, masonry_veneer_record_unverified or masonry_veneer_record_consistent. POST /api/masonry-veneer-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_masonry-mortar-record-check",
+      "title": "Masonry Mortar Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "walls": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "wall"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Wall entries the wall record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "mortar"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "mortar": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The mortar code."
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one wall the mortar entry names."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that wall stands under."
+                },
+                "mortar_class": {
+                  "enum": [
+                    "type-n",
+                    "type-s",
+                    "type-m",
+                    "type-o"
+                  ],
+                  "description": "The mortar class, a register category only."
+                },
+                "batch_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of coded batches stated for the mortar entry, a registered total only."
+                },
+                "batches": {
+                  "type": "array",
+                  "maxItems": 10000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S",
+                    "description": "The batch code."
+                  },
+                  "description": "The coded batches the entry lists."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Mortar entries by opaque mortar code, each naming one wall and its operator entry with one mortar class, its coded batches and a stated batch total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Masonry Records: submit a masonry mortar record, the mortar entries by opaque mortar code, where each mortar entry names exactly one wall and the operator entry that wall stands under, with one mortar class and a stated batch total over a stated span, read against the wall record; the mortar class is a register category only and every batch an opaque coded batch. The reading moment; each wall entry the wall record carries, with its id, the wall code, its operator entry and its start; each mortar entry with its id, its code, its one wall, its operator entry, its mortar class (type-n, type-s, type-m or type-o, each a register category only), its stated batch total, the coded batches it lists and its date span by start and end day. Reports mortar entries naming walls the wall record does not carry, operator entries that differ from the wall's own operator entry, codes claimed on two walls, stated batch totals the coded batches do not match, mortar entries starting before their wall, date spans that end before they start, codes entered twice, entries with no start and entries with no stated batch total. Verdict masonry_mortar_record_divergent, masonry_mortar_record_partial, masonry_mortar_record_unverified or masonry_mortar_record_consistent. POST /api/masonry-mortar-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_masonry-repointing-record-check",
+      "title": "Masonry Repointing Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "walls": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "wall"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Wall entries the wall record carries, each with its operator entry and its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "repointing"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "repointing": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The repointing code."
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one wall the repointing entry names."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that wall stands under."
+                },
+                "repointing_class": {
+                  "enum": [
+                    "full",
+                    "partial",
+                    "spot",
+                    "wash"
+                  ],
+                  "description": "The repointing class, a register category only."
+                },
+                "joint_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register joints stated for the repointing entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Repointing entries by opaque repointing code, each naming one wall and its operator entry with one repointing class and a stated joint total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Masonry Records: submit a masonry repointing record, the repointing entries by opaque repointing code, where each repointing entry names exactly one wall and the operator entry that wall stands under, with one repointing class and a stated joint total over a stated span, read against the wall record; the repointing class is a register category only and the joint total a count of register joints only. The reading moment; each wall entry the wall record carries, with its id, the wall code, its operator entry and its date span; each repointing entry with its id, its code, its one wall, its operator entry, its repointing class (full, partial, spot or wash, each a register category only), its stated joint total and its date span by start and end day. Reports repointing entries naming walls the wall record does not carry, operator entries that differ from the wall's own operator entry, codes claimed on two walls, repointing entries running past the end of their wall's stated span, repointing entries starting before their wall, date spans that end before they start, codes entered twice, entries with no start and entries with no stated joint total. Verdict masonry_repointing_record_divergent, masonry_repointing_record_partial, masonry_repointing_record_unverified or masonry_repointing_record_consistent. POST /api/masonry-repointing-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_masonry-installation-record-check",
+      "title": "Masonry Installation Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "walls": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "wall"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Wall entries the wall record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "installation"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "installation": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The installation code."
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one wall the installation entry names."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that wall stands under."
+                },
+                "installation_class": {
+                  "enum": [
+                    "new-build",
+                    "rebuild",
+                    "addition",
+                    "replacement"
+                  ],
+                  "description": "The installation class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register units stated for the installation entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Installation entries by opaque installation code, each naming one wall and its operator entry with one installation class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Masonry Records: submit a masonry installation record, the installation entries by opaque installation code, where each installation entry names exactly one wall and the operator entry that wall stands under, with one installation class and a stated unit total over a stated span, read against the wall record; the installation class is a register category only and the unit total a count of register units only. The reading moment; each wall entry the wall record carries, with its id, the wall code, its operator entry and its start; each installation entry with its id, its code, its one wall, its operator entry, its installation class (new-build, rebuild, addition or replacement, each a register category only), its stated unit total and its date span by start and end day. Reports installation entries naming walls the wall record does not carry, operator entries that differ from the wall's own operator entry, codes claimed on two walls, installation entries starting before their wall, date spans that end before they start, codes entered twice, entries with no start and entries with no stated unit total. Verdict masonry_installation_record_divergent, masonry_installation_record_partial, masonry_installation_record_unverified or masonry_installation_record_consistent. POST /api/masonry-installation-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_masonry-visit-record-check",
+      "title": "Masonry Visit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "walls": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "wall"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Wall entries the wall record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "wall": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one wall the visit entry names."
+                },
+                "entry": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that wall stands under."
+                },
+                "visit_class": {
+                  "enum": [
+                    "survey",
+                    "progress",
+                    "completion",
+                    "service"
+                  ],
+                  "description": "The visit class, a register category only."
+                },
+                "stop_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register stops stated for the visit entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Visit entries by opaque visit code, each naming one wall and its operator entry with one visit class and a stated stop total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Masonry Records: submit a masonry visit record, the visit entries by opaque visit code, where each visit entry names exactly one wall and the operator entry that wall stands under, with one visit class and a stated stop total over a stated span, read against the wall record; the visit class is a register category only and the stop total a count of register stops only. The reading moment; each wall entry the wall record carries, with its id, the wall code, its operator entry and its start; each visit entry with its id, its code, its one wall, its operator entry, its visit class (survey, progress, completion or service, each a register category only), its stated stop total and its date span by start and end day. Reports visit entries naming walls the wall record does not carry, operator entries that differ from the wall's own operator entry, codes claimed on two walls, visit entries starting before their wall, date spans that end before they start, codes entered twice, entries with no start and entries with no stated stop total. Verdict masonry_visit_record_divergent, masonry_visit_record_partial, masonry_visit_record_unverified or masonry_visit_record_consistent. POST /api/masonry-visit-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
