@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.122",
+  "version": "0.8.2-registry.123",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1207 main tools, including 1190 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 276 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1215 main tools, including 1198 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 278 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -12030,7 +12030,7 @@
           }
         ]
       },
-      "description": "DiligenceOps: read a terms or policy page (a public HTTPS url, read once with GET) or supplied text, up to 512 KB, and return a signed report on whether fee, refund, cancellation and ownership clauses are present or missing, with match counts, heading lines and up to three brief quotes per clause with their offsets. POST /api/terms-evidence-check. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/diligence-contract. Human page: https://weverlabs.com/diligence/.",
+      "description": "Review terms of service for fee, refund, cancellation and ownership clauses. Supply text, HTML or a public HTTPS URL. The signed report identifies present and missing clauses and gives match counts, headings and brief quotes with offsets. Send up to 512 KB. Each clause has up to three quotes of 200 characters or fewer. POST /api/terms-evidence-check. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/diligence-contract. Human page: https://weverlabs.com/diligence/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -12385,7 +12385,7 @@
           }
         ]
       },
-      "description": "Wever Checks: submit a market identifier (Hyperliquid perpetual, Kalshi ticker or Polymarket slug) or a supplied market data sample and get a signed evidence report on mark price freshness, index sanity (mark-to-index gap in basis points) and funding recency, recording each value seen, its time basis and its age. A series the venue or sample does not carry is reported unavailable with its reason. Optional thresholds. POST /api/market-data-check. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/checks-contract. Human page: https://weverlabs.com/checks/.",
+      "description": "Check market data for stale prices and mark-to-index gaps. Supply a JSON sample or identify a market on Hyperliquid, Kalshi or Polymarket. The signed report shows price age, index deviation and funding recency where available. Use a Hyperliquid perpetual coin, Kalshi ticker or Polymarket slug. Optional thresholds cover mark age, deviation in basis points and funding age. The report explains each unavailable series. POST /api/market-data-check. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/checks-contract. Human page: https://weverlabs.com/checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -12652,7 +12652,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit two versions of a terms or contract text (before and after, plain or HTML, up to 256 KB each) and get a signed report of the clauses added, removed or materially changed, grouped by topic (fees, refund, cancellation, ownership, liability, term), each quoted briefly with its offset. A change is material when a figure, an obligation word, a negation or a topic changes. Wording-only edits are counted separately. POST /api/contract-diff-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/diligence-checks-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check contract terms for changes between two drafts. Provide the before and after versions as plain text or HTML. The signed report quotes added, removed and materially changed clauses by topic and counts wording-only edits separately. Each version can be up to 256 KB. Topics include fees, refunds, cancellation, ownership, liability and term. Material edits include changes to figures, obligations and negations. POST /api/contract-diff-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/diligence-checks-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -13217,7 +13217,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit a job’s acceptance criteria and the delivered work’s text, metadata or both, with optional supporting evidence. The signed checklist marks each criterion addressed, missing or not met, measuring counts, sizes, durations and file formats where the delivery states them, and lists claims in the deliverable (figures, certainty, superlatives) that the supplied material does not support. POST /api/deliverable-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/diligence-checks-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check a deliverable against its acceptance criteria. Supply the criteria and the work’s text, metadata or both, with optional evidence. The signed checklist marks each criterion addressed, missing or not met and flags unsupported claims. List up to 100 criteria or enter them as text. The check compares counts, file formats, sizes and durations against the delivered text and metadata where available. For example, it can count words in the supplied text or check a required format against file names. POST /api/deliverable-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/diligence-checks-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -14053,7 +14053,7 @@
         ],
         "description": "Send exactly one of text or url."
       },
-      "description": "DiligenceOps: submit a pricing page (text, or a public HTTPS url). The signed report lists the tiers with their prices (amount, currency, period, seat basis and billing cycle), limits and features, plus other priced items, and flags the same tier or item priced two ways on the same basis and a limit a tier states with two different values, each quoted with its offset. POST /api/pricing-evidence-check. Reads the supplied text, or one public HTTPS page read once with GET (no redirects, public DNS only, 512 KB): no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-evidence-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Compare pricing plans and spot conflicting prices or limits. Supply pricing page text or a public HTTPS URL. The signed report lists tiers, prices, billing periods, features and limits and quotes conflicting entries. The check compares prices in the same currency for the same period, seat basis and billing cycle. It gives offsets for conflicting entries. POST /api/pricing-evidence-check. Reads the supplied text, or one public HTTPS page read once with GET (no redirects, public DNS only, 512 KB): no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-evidence-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -14112,7 +14112,7 @@
         ],
         "description": "Send exactly one of text or url."
       },
-      "description": "DiligenceOps: submit a status page (text, or a public HTTPS url). The signed report lists the uptime figures and whether each states a reporting window (past 90 days, this month, a date range), the incident and maintenance entries with their dates and status words, and the most recent entry with its date and days before the check. POST /api/status-evidence-check. Reads the supplied text, or one public HTTPS page read once with GET (no redirects, public DNS only, 512 KB): no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-evidence-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check a status page for uptime figures and recent incidents. Supply the page text or a public HTTPS URL. The signed report lists uptime percentages and reporting windows, dated incidents and maintenance, and the age of the latest entry. The report flags uptime figures without a reporting window and records status words alongside dated entries. POST /api/status-evidence-check. Reads the supplied text, or one public HTTPS page read once with GET (no redirects, public DNS only, 512 KB): no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-evidence-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -14377,7 +14377,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit two samples of the same API response (before and after, as JSON or its serialized string). Following the wever_data-evidence-check field analysis, the signed report lists the fields added, the fields removed, the fields whose JSON type changed and the fields whose value format changed (timestamps, numeric strings, ids, urls and more), by record-relative JSON pointer. POST /api/api-change-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-evidence-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Compare two API responses for potential breaking changes. Supply before and after samples as JSON objects, arrays or serialized JSON. The signed report lists added and removed fields and changes to types or value formats by JSON pointer. Each sample can be up to 256 KB. Array indexes collapse to * so you can compare the same field across records. Format changes include timestamps, numeric strings and UUIDs. An optional endpoint URL labels the samples. Use before_label and after_label to identify the versions. POST /api/api-change-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-evidence-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -14879,7 +14879,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit privacy claims and the privacy policy or other supporting document. The signed report tags each claim collection, sharing or retention and marks it supported, contradicted or never mentioned by the document, quoting the sentences behind each finding, such as a retention period or a sharing practice that differs. POST /api/privacy-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-terms-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check privacy claims against a privacy policy. Supply the claims and policy or supporting document. The signed report identifies which collection, sharing and retention claims the text supports, contradicts or leaves unmentioned, with quotes. Provide a statement or a list of claims. The check compares figures, terms and negations in the policy text. POST /api/privacy-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-terms-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -15082,7 +15082,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit attributed quotes or endorsements and the source material. The signed report marks each attribution as matching, differing or without a source, comparing the wording word by word (verbatim, with elisions, or a close version with the differing words) and checking that the attributed person, role and organization appear with the passage. POST /api/testimonial-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-terms-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check testimonial quotes and attributions against their sources. Supply attributed quotes or endorsements and source text or excerpts. The signed report identifies matches, wording or attribution differences and quotes without a source. Provide up to 50 quotes with the attributed person or organization. The check compares wording, names and any supplied roles against the same passage. POST /api/testimonial-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-terms-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -15267,7 +15267,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit a fee schedule and a quote or invoice, as text or as lines. The signed report pairs each charge with its schedule fee by label, lists the charges the schedule does not list and the listed fees charged at a different amount, rate or currency, with the expected amount and the difference to the cent. POST /api/fee-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-terms-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check invoice or quote charges against a fee schedule. Supply the schedule and charges as text or line items. The signed report matches fees by label, flags unlisted charges and shows differences in amounts, rates or currencies. Send up to 200 fees and 500 charges. For percentage fees, supply the base amount or use the subtotal stated in the charges. POST /api/fee-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-terms-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -15337,7 +15337,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit the same passage in two languages, with optional language tags. The signed report lists the figures, dates, names and obligation words (must, must not, may) that differ between the versions, each quoted with its paired passage in the other version. POST /api/translation-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-terms-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check a translation for changes to figures, dates, names or obligations. Supply the original passage and its translation, optionally with language tags. The signed report pairs passages and quotes the differences. Language tags help interpret decimal marks and numeric dates. The report compares obligation words such as must and may. POST /api/translation-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-terms-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -15818,7 +15818,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit incident claims about duration, scope, cause and resolution and the timeline, status updates or postmortem offered for them. The signed report marks each claim supported, contradicted or never mentioned, comparing durations in any unit, clock times, regions and affected shares, and checks a stated duration and start or resolution time against the timeline the evidence gives, with quotes. POST /api/incident-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-vendor-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check outage claims against an incident timeline. Supply the claims and timeline, status updates or postmortem. The signed report compares duration, scope, cause and resolution and quotes evidence for matches and contradictions. For a timeline with times in one zone, it checks stated start and resolution times and compares the claimed duration with the interval between them. It also compares regions and affected shares. POST /api/incident-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-vendor-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -15953,7 +15953,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit subprocessor claims, as a statement, a list or entries with name, purpose and location, and the agreement or subprocessor list offered for them. The signed report pairs the processors by name (legal suffixes set aside, AWS and Amazon Web Services as one) and lists those missing from the evidence, those the evidence adds and those whose purpose or location changed, with quotes. POST /api/subprocessor-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-vendor-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check GDPR subprocessors against a data processing agreement or vendor list. Supply the claimed names and supporting text or excerpts. The signed report lists missing and additional subprocessors and flags differences in stated purposes or locations. Claims can be text or up to 200 names or entries with purpose and location. Name matching ignores legal suffixes and pairs common aliases such as AWS and Amazon Web Services. POST /api/subprocessor-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-vendor-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -16002,7 +16002,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit a guarantee as promised (money-back, performance or satisfaction) and the guarantee terms. The signed report lists every deadline, condition and exclusion in the terms that differs from the promise: a shorter or differently counted window, named conditions such as proof of purchase or original packaging, exclusions, fees deducted from the refund and credit in place of money, each quoted. POST /api/guarantee-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-vendor-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check whether a guarantee matches the fine print. Supply the advertised promise and written terms. The signed report quotes differences in deadlines, conditions, exclusions, fees and refund methods. The comparison covers money-back, performance and satisfaction guarantees. It flags shorter claim windows, proof of purchase or packaging requirements, deductions and store credit offered in place of cash. POST /api/guarantee-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-vendor-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -16234,7 +16234,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit data export or portability claims about formats, scope and timing and the terms or help pages offered for them. The signed report marks each claim supported, contradicted or never mentioned, matching formats such as CSV, JSON and XLSX as named items and durations in any unit, with quotes. POST /api/export-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-vendor-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check data export and portability claims against the published terms. Supply the claims and supporting text or excerpts. The signed report quotes evidence for each format, scope or timing claim and flags contradictions and omissions. It compares named formats such as CSV, JSON and XLSX and treats equivalent durations such as one day and 24 hours alike. POST /api/export-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-vendor-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -17114,7 +17114,7 @@
           }
         }
       },
-      "description": "DiligenceOps: submit an accessibility statement or conformance claim. The signed report marks the standard and level claimed (WCAG version and A, AA or AAA, Section 508, EN 301 549), the date of the claim, the evaluation method, known limitations and a feedback contact present, missing or ambiguous, with quotes, and flags full conformance claimed beside known limitations, a claim with no method and a claim dated more than a year before the check. POST /api/accessibility-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-disclosure-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check an accessibility statement for missing or ambiguous details. Provide the statement or conformance claim as text or HTML. The signed report quotes the standard, claim date, evaluation method, limitations and feedback contact where stated. It distinguishes WCAG versions and levels, Section 508 and EN 301 549. It flags full conformance claimed alongside known limitations, claims without an evaluation method and claims over a year old. POST /api/accessibility-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-disclosure-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -18686,7 +18686,7 @@
         ],
         "description": "Send the evidence, the fields or both."
       },
-      "description": "DiligenceOps: submit a counterparty’s insurance certificate or policy excerpt, as text, fields (insurer, coverages with type, limits and dates, effective and expiry dates, certificate holder, additional insured) or both, with optional requirements (coverages with minimum limits, the work start and end dates, certificate holder, additional insured). The signed report states what the evidence establishes, coverage by coverage with its limits and dates, and what it does not: a required coverage type absent, a limit below the requirement, a policy expired or ending inside the work window, a certificate holder or additional insured that does not match, and a certificate that confers no rights. POST /api/insurance-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-assurance-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Check a counterparty’s insurance coverage. Supply a certificate or policy excerpt as text, structured fields or both, with optional requirements. The signed report lists coverage limits and dates and flags gaps against those requirements. Include the insurer, coverage types, per-claim or per-occurrence limits, aggregate limits, policy period, certificate holder and additional insured when available. Structured fields take precedence over the excerpt. Requirements can specify minimum limits, the work period, holder and additional insured. The report flags expired policies, coverage that ends during the work and mismatched names. POST /api/insurance-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-assurance-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -19093,7 +19093,7 @@
         ],
         "description": "Send the agreement, the fields or both."
       },
-      "description": "DiligenceOps: submit a non-disclosure agreement, as text, fields (direction, parties, definition, carve_outs, term, survival, residuals, governing_law) or both. The signed report restates the shape of the agreement plainly (mutual or one-way, what counts as confidential, the carve-outs, the term and survival, residuals and governing law) and names the clauses that change its real effect: a residuals clause that swallows the protection, a definition with no carve-outs or protecting only marked information, survival far beyond the term or without end, and a non-solicitation or non-compete obligation. POST /api/nda-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-assurance-contract. Human page: https://weverlabs.com/diligence-checks/.",
+      "description": "Review a non-disclosure agreement for confidentiality obligations. Supply the NDA as text, structured fields or both. The signed report summarizes the parties’ obligations, exclusions and duration and flags clauses that alter the protection. It distinguishes mutual and one-way agreements and identifies what counts as confidential, how long protection survives the term and which law governs. Findings include missing carve-outs, residuals clauses, indefinite survival and non-compete or non-solicitation obligations. Supplied fields take precedence over the text. POST /api/nda-evidence-check. Reads only the material in the call: no page fetch, no account access, no merchant contact and no money movement. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. The report matches words, figures, dates and named items between the submitted texts; it does not interpret meaning beyond that matching. Contract: /api/diligence-assurance-contract. Human page: https://weverlabs.com/diligence-checks/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -35943,7 +35943,7 @@
           }
         }
       },
-      "description": "Agent Limits: submit a system’s limit-event records (each block, escalation, queued action, near miss and override, with which limit it hit, what was attempted, the amount, when, what the system did, who was told and who wrote the record) and optionally the limits the system has. The signed report counts every event that keeps the essentials and names every event missing which limit, what was attempted, when or what the system did (the core an event cannot be reconstructed without), every event recording no one told, every event naming a limit the system does not list, every record the agent wrote about its own limit and every override nobody was told of, with the fix for each. This reads the record of limit events specifically: who owns the response to an incident is wever_incident-ownership-check, the buyer’s ledger of paid calls is wever_purchase-record-check, a payment firewall’s pass and reject record is wever_firewall-order-check and incident claims against a timeline are wever_incident-evidence-check. Verdict events_unreconstructable, evidence_gaps, evidence_unverified or events_reconstructable. POST /api/limit-evidence-check. Reads only the material in the call: no network request, fetch, money movement, message, sharing, configuration change or external write. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/agent-limits-contract. Human page: https://weverlabs.com/agent-limits/.",
+      "description": "Check agent limit logs for missing evidence. Supply event records and optionally the defined limits. The signed report flags missing limits, attempts, timestamps, responses or notifications and suggests fixes. Send up to 1,000 events and 100 limit names. Each event can describe a block, escalation, queued action, near miss or override. Include the attempted action, amount, time, limit, response, who was told and who wrote the record. The check distinguishes incomplete event histories from gaps such as an override with nobody notified, a limit missing from the supplied list or a record written by the agent itself. This reads the record of limit events specifically: who owns the response to an incident is wever_incident-ownership-check, the buyer’s ledger of paid calls is wever_purchase-record-check, a payment firewall’s pass and reject record is wever_firewall-order-check and incident claims against a timeline are wever_incident-evidence-check. Verdict events_unreconstructable, evidence_gaps, evidence_unverified or events_reconstructable. POST /api/limit-evidence-check. Reads only the material in the call: no network request, fetch, money movement, message, sharing, configuration change or external write. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/agent-limits-contract. Human page: https://weverlabs.com/agent-limits/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -47076,7 +47076,7 @@
           }
         }
       },
-      "description": "Agent Knowledge: submit the facts behind a knowledge base or answer set with the sources on file: each fact with its id, its text, the ids of the sources it rests on and whether other answers, decisions or entries rest on it; and each source with its id, its name, its kind (a document, a dataset, a web page, a database record, a person, the agent’s own earlier output or other), where a reader finds it (a URL, a document id with its page or section, or a record id), whether a reader outside the agent can open it and find the fact, and when it was published or last confirmed. The signed report classifies every fact as named and checkable, named but not checkable, resting on a single source while other work rests on it, citing only sources missing from the source list, or resting on no source at all, counts the facts in each class, lists each source with the facts that cite it, and names the facts that rest on nothing: facts with no source, facts that cite only sources not on file, and load-bearing facts that stand only on sources no reader outside the agent can open; then cited sources marked uncheckable, load-bearing facts on one source, facts that also cite a source not on file and facts resting on the agent’s own earlier output, with the fix for each. The source list is read as supplied; no source is fetched or opened. Where one stored memory came from is wever_memory-provenance-check, the sources behind a reputation record or score are wever_reputation-source-check and whether an answer’s claims match the passages they cite is wever_knowledge-grounding-check. Verdict facts_unsourced, source_gaps, sources_unverified or sources_checkable. POST /api/knowledge-source-check. Reads only the material in the call: no network request, fetch, money movement, message, sharing, configuration change or external write. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/agent-knowledge-contract. Human page: https://weverlabs.com/agent-knowledge/.",
+      "description": "Check knowledge base facts for missing or uncheckable sources. Supply facts with source IDs and any source records on file. The signed report identifies unsupported facts, missing references and key facts that rely on a single source. Send up to 1,000 facts and 500 sources. Each fact needs an ID and can include its text, the sources it cites and whether other answers or decisions depend on it. A source record can include a name, kind, publication or confirmation date, location and whether a reader can check it. Locations include URLs, document IDs with page numbers and database record IDs. The check compares IDs without regard to case, spacing or punctuation. It uses the supplied records without opening the sources. For each fact, the report distinguishes a missing citation from a citation to a source absent from the list. It also flags a fact that supports other work but relies entirely on sources marked uncheckable. The report counts the facts in each class, links sources back to the facts that cite them and suggests fixes for gaps, including reliance on the agent’s own prior output. Where one stored memory came from is wever_memory-provenance-check, the sources behind a reputation record or score are wever_reputation-source-check and whether an answer’s claims match the passages they cite is wever_knowledge-grounding-check. Verdict facts_unsourced, source_gaps, sources_unverified or sources_checkable. POST /api/knowledge-source-check. Reads only the material in the call: no network request, fetch, money movement, message, sharing, configuration change or external write. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/agent-knowledge-contract. Human page: https://weverlabs.com/agent-knowledge/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -221642,6 +221642,1177 @@
         }
       },
       "description": "Agent Masonry Records: submit a masonry visit record, the visit entries by opaque visit code, where each visit entry names exactly one wall and the operator entry that wall stands under, with one visit class and a stated stop total over a stated span, read against the wall record; the visit class is a register category only and the stop total a count of register stops only. The reading moment; each wall entry the wall record carries, with its id, the wall code, its operator entry and its start; each visit entry with its id, its code, its one wall, its operator entry, its visit class (survey, progress, completion or service, each a register category only), its stated stop total and its date span by start and end day. Reports visit entries naming walls the wall record does not carry, operator entries that differ from the wall's own operator entry, codes claimed on two walls, visit entries starting before their wall, date spans that end before they start, codes entered twice, entries with no start and entries with no stated stop total. Verdict masonry_visit_record_divergent, masonry_visit_record_partial, masonry_visit_record_unverified or masonry_visit_record_consistent. POST /api/masonry-visit-record-check. Reads the masonry records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no wall, chimney, veneer, mortar, repointing, installation or visit entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Masonry Records reads a masonry operator’s own register paper: the masonry operator, wall, chimney, veneer, mortar, repointing, installation and visit records, as entries by wall class, chimney class, veneer class, mortar class, repointing class, installation class and visit class with operator entry codes, opaque wall, chimney, veneer, mortar, repointing, installation and visit codes, coded batches, stated counts, section totals, course totals, panel totals, batch totals, joint totals, unit totals and stop totals, days and date spans only: what the operator registers by kind, each wall under one operator entry with one wall class and a stated section total over a stated span, each chimney entry naming exactly one wall and that wall’s operator entry with one chimney class and a stated course total over a stated span, each veneer entry naming exactly one wall and that wall’s operator entry with one veneer class and a stated panel total over a stated span, each mortar entry naming exactly one wall and that wall’s operator entry with one mortar class and a stated batch total its coded batches add up to over a stated span, each repointing entry naming exactly one wall and that wall’s operator entry with one repointing class and a stated joint total over a span its wall’s stated span covers, each installation entry naming exactly one wall and that wall’s operator entry with one installation class and a stated unit total over a stated span, and each visit entry naming exactly one wall and that wall’s operator entry with one visit class and a stated stop total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a wall entry, a chimney entry, a veneer entry, a mortar entry, a repointing entry, an installation entry, a visit entry, a class, a coded batch, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, homeowners, customers, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices and every sum of money, street addresses, places and premises identities, structural safety, load, chimney safety, flue, draft and code compliance records, permits, causes, faults and narratives are no input to these checks. The ground is a masonry operator’s own register paper, read as one joined graph: one operator’s register carrying coded walls, and chimney, veneer, mortar, repointing, installation and visit entries each answering to a coded wall and its operator entry. The operator record’s entries by wall class (brick, block, stone or composite) with the chimney classes (brick, stone, block or prefab), veneer classes (brick, stone, manufactured or panel), mortar classes (type-n, type-s, type-m or type-o), repointing classes (full, partial, spot or wash), installation classes (new-build, rebuild, addition or replacement) and visit classes (survey, progress, completion or service) each lists, every class a register category only, stated registered counts by kind (wall, chimney, veneer, mortar, repointing, installation or visit) and a date span; wall entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated section total; chimney entries, veneer entries, installation entries and visit entries, each naming exactly one wall the wall record carries from its start and the operator entry that wall stands under; mortar entries, each naming its wall and operator entry the same way, the stated batch total equal to the coded batches the entry lists; and repointing entries, each naming its wall and operator entry the same way and ending no later than that wall’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, sections, courses, panels, batches, joints, units or stops the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-masonry-records-contract. Human page: https://weverlabs.com/agent-masonry-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_museum-museum-record-check",
+      "title": "Museum Unit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "museum"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The museum entry."
+                },
+                "class": {
+                  "enum": [
+                    "permanent",
+                    "study",
+                    "teaching",
+                    "handling"
+                  ],
+                  "description": "The collection class."
+                },
+                "accession_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "gift",
+                      "purchase",
+                      "bequest",
+                      "transfer"
+                    ]
+                  }
+                },
+                "gallery_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "permanent",
+                      "rotating",
+                      "special",
+                      "open-storage"
+                    ]
+                  }
+                },
+                "exhibition_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "permanent",
+                      "temporary",
+                      "touring",
+                      "online"
+                    ]
+                  }
+                },
+                "loan_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "incoming",
+                      "outgoing",
+                      "long-term",
+                      "short-term"
+                    ]
+                  }
+                },
+                "storage_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "vault",
+                      "rack",
+                      "cabinet",
+                      "open"
+                    ]
+                  }
+                },
+                "environment_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "gallery",
+                      "storage",
+                      "transit",
+                      "loan"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "collection",
+                          "accession",
+                          "gallery",
+                          "exhibition",
+                          "loan",
+                          "storage",
+                          "environment"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Museum entries by collection class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "museum"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "collection",
+                    "accession",
+                    "gallery",
+                    "exhibition",
+                    "loan",
+                    "storage",
+                    "environment"
+                  ]
+                },
+                "accession_class": {
+                  "enum": [
+                    "gift",
+                    "purchase",
+                    "bequest",
+                    "transfer"
+                  ]
+                },
+                "gallery_class": {
+                  "enum": [
+                    "permanent",
+                    "rotating",
+                    "special",
+                    "open-storage"
+                  ]
+                },
+                "exhibition_class": {
+                  "enum": [
+                    "permanent",
+                    "temporary",
+                    "touring",
+                    "online"
+                  ]
+                },
+                "loan_class": {
+                  "enum": [
+                    "incoming",
+                    "outgoing",
+                    "long-term",
+                    "short-term"
+                  ]
+                },
+                "storage_class": {
+                  "enum": [
+                    "vault",
+                    "rack",
+                    "cabinet",
+                    "open"
+                  ]
+                },
+                "environment_class": {
+                  "enum": [
+                    "gallery",
+                    "storage",
+                    "transit",
+                    "loan"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other museum records naming museum entries."
+          }
+        }
+      },
+      "description": "Agent Museum Records: submit a museum unit record, the museum's own list of museum entries by collection class with the classes every other check reads against: the reading moment; each museum entry with its id, the museum entry code, the collection class (permanent, study, teaching or handling), the accession classes (gift, purchase, bequest or transfer, each a register category only), gallery classes (permanent, rotating, special or open-storage, each a register category only), exhibition classes (permanent, temporary, touring or online, each a register category only), loan classes (incoming, outgoing, long-term or short-term, each a register category only), storage classes (vault, rack, cabinet or open, each a register category only) and environment classes (gallery, storage, transit or loan, each a register category only) it lists, the stated registered count for each kind (collection, accession, gallery, exhibition, loan, storage or environment) and the date span by start and end day; each entry in the other museum records that names a museum entry, with its id, the museum entry code, the record it comes from, the classes it uses and its day. Reports museum entries another record names that the museum unit record does not carry, classes a later entry uses that the museum unit record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, museum entries entered twice and entries naming a museum entry with no date. Verdict museum_museum_record_divergent, museum_museum_record_partial, museum_museum_record_unverified or museum_museum_record_consistent. POST /api/museum-museum-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_museum-collection-record-check",
+      "title": "Museum Collection Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "museums": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "museum"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Museum entries the museum unit record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The collection code."
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one museum entry the collection stands under."
+                },
+                "collection_class": {
+                  "enum": [
+                    "permanent",
+                    "study",
+                    "teaching",
+                    "handling"
+                  ],
+                  "description": "The collection class, a register category only."
+                },
+                "object_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register objects stated for the collection entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries by opaque collection code, each under one museum entry with one collection class, a stated object total and the date span."
+          }
+        }
+      },
+      "description": "Agent Museum Records: submit a museum collection record, the spine, the collection entries by opaque collection code, where each collection entry stands under exactly one museum entry with one collection class and a stated object total over a stated span, read against the museum unit record; the collection code is an opaque coded unit and the object total a registered total only. The reading moment; each museum entry the museum unit record carries, with its id, the museum entry code and its start; each collection entry with its id, the collection code, its one museum entry, its collection class (permanent, study, teaching or handling), its stated object total and its date span by start and end day. Reports collection entries under museum entries the museum unit record does not carry, collection codes claimed under two museum entries, collections starting before their museum entry, date spans that end before they start, collection codes entered twice, collection entries with no start and collection entries with no stated object total. Verdict museum_collection_record_divergent, museum_collection_record_partial, museum_collection_record_unverified or museum_collection_record_consistent. POST /api/museum-collection-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_museum-accession-record-check",
+      "title": "Museum Accession Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its museum entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "accession"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "accession": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The accession code."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the accession entry names."
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The museum entry that collection stands under."
+                },
+                "accession_class": {
+                  "enum": [
+                    "gift",
+                    "purchase",
+                    "bequest",
+                    "transfer"
+                  ],
+                  "description": "The accession class, a register category only."
+                },
+                "stated_entry_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register entries stated for the accession entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Accession entries by opaque accession code, each naming one collection and its museum entry with one accession class and a stated entry total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Museum Records: submit a museum accession record, the accession entries by opaque accession code, where each accession entry names exactly one collection and the museum entry that collection stands under, with one accession class and a stated entry total over a stated span, read against the collection record; the accession class is a register category only and the entry total a count of register entries only. The reading moment; each collection entry the collection record carries, with its id, the collection code, its museum entry and its start; each accession entry with its id, its code, its one collection, its museum entry, its accession class (gift, purchase, bequest or transfer, each a register category only), its stated entry total and its date span by start and end day. Reports accession entries naming collections the collection record does not carry, museum entries that differ from the collection's own museum entry, codes claimed on two collections, accession entries starting before their collection, date spans that end before they start, codes entered twice, entries with no start and entries with no stated entry total. Verdict museum_accession_record_divergent, museum_accession_record_partial, museum_accession_record_unverified or museum_accession_record_consistent. POST /api/museum-accession-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_museum-gallery-record-check",
+      "title": "Museum Gallery Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its museum entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "gallery"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "gallery": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The gallery code."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the gallery entry names."
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The museum entry that collection stands under."
+                },
+                "gallery_class": {
+                  "enum": [
+                    "permanent",
+                    "rotating",
+                    "special",
+                    "open-storage"
+                  ],
+                  "description": "The gallery class, a register category only."
+                },
+                "bay_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register bays stated for the gallery entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Gallery entries by opaque gallery code, each naming one collection and its museum entry with one gallery class and a stated bay total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Museum Records: submit a museum gallery record, the gallery entries by opaque gallery code, where each gallery entry names exactly one collection and the museum entry that collection stands under, with one gallery class and a stated bay total over a stated span, read against the collection record; the gallery class is a register category only and the bay total a count of register bays only. The reading moment; each collection entry the collection record carries, with its id, the collection code, its museum entry and its start; each gallery entry with its id, its code, its one collection, its museum entry, its gallery class (permanent, rotating, special or open-storage, each a register category only), its stated bay total and its date span by start and end day. Reports gallery entries naming collections the collection record does not carry, museum entries that differ from the collection's own museum entry, codes claimed on two collections, gallery entries starting before their collection, date spans that end before they start, codes entered twice, entries with no start and entries with no stated bay total. Verdict museum_gallery_record_divergent, museum_gallery_record_partial, museum_gallery_record_unverified or museum_gallery_record_consistent. POST /api/museum-gallery-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_museum-exhibition-record-check",
+      "title": "Museum Exhibition Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its museum entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "exhibition"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "exhibition": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The exhibition code."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the exhibition entry names."
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The museum entry that collection stands under."
+                },
+                "exhibition_class": {
+                  "enum": [
+                    "permanent",
+                    "temporary",
+                    "touring",
+                    "online"
+                  ],
+                  "description": "The exhibition class, a register category only."
+                },
+                "display_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of coded displays stated for the exhibition entry, a registered total only."
+                },
+                "displays": {
+                  "type": "array",
+                  "maxItems": 10000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S",
+                    "description": "The display code."
+                  },
+                  "description": "The coded displays the entry lists."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Exhibition entries by opaque exhibition code, each naming one collection and its museum entry with one exhibition class, its coded displays and a stated display total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Museum Records: submit a museum exhibition record, the exhibition entries by opaque exhibition code, where each exhibition entry names exactly one collection and the museum entry that collection stands under, with one exhibition class and a stated display total over a stated span, read against the collection record; the exhibition class is a register category only and every display an opaque coded display. The reading moment; each collection entry the collection record carries, with its id, the collection code, its museum entry and its start; each exhibition entry with its id, its code, its one collection, its museum entry, its exhibition class (permanent, temporary, touring or online, each a register category only), its stated display total, the coded displays it lists and its date span by start and end day. Reports exhibition entries naming collections the collection record does not carry, museum entries that differ from the collection's own museum entry, codes claimed on two collections, stated display totals the coded displays do not match, exhibition entries starting before their collection, date spans that end before they start, codes entered twice, entries with no start and entries with no stated display total. Verdict museum_exhibition_record_divergent, museum_exhibition_record_partial, museum_exhibition_record_unverified or museum_exhibition_record_consistent. POST /api/museum-exhibition-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_museum-loan-record-check",
+      "title": "Museum Loan Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its museum entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "loan"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "loan": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The loan code."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the loan entry names."
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The museum entry that collection stands under."
+                },
+                "loan_class": {
+                  "enum": [
+                    "incoming",
+                    "outgoing",
+                    "long-term",
+                    "short-term"
+                  ],
+                  "description": "The loan class, a register category only."
+                },
+                "stated_item_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register items stated for the loan entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Loan entries by opaque loan code, each naming one collection and its museum entry with one loan class and a stated item total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Museum Records: submit a museum loan record, the loan entries by opaque loan code, where each loan entry names exactly one collection and the museum entry that collection stands under, with one loan class and a stated item total over a stated span, read against the collection record; the loan class is a register category only and the item total a count of register items only. The reading moment; each collection entry the collection record carries, with its id, the collection code, its museum entry and its start; each loan entry with its id, its code, its one collection, its museum entry, its loan class (incoming, outgoing, long-term or short-term, each a register category only), its stated item total and its date span by start and end day. Reports loan entries naming collections the collection record does not carry, museum entries that differ from the collection's own museum entry, codes claimed on two collections, loan entries starting before their collection, date spans that end before they start, codes entered twice, entries with no start and entries with no stated item total. Verdict museum_loan_record_divergent, museum_loan_record_partial, museum_loan_record_unverified or museum_loan_record_consistent. POST /api/museum-loan-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_museum-storage-record-check",
+      "title": "Museum Storage Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its museum entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "storage"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "storage": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The storage code."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the storage entry names."
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The museum entry that collection stands under."
+                },
+                "storage_class": {
+                  "enum": [
+                    "vault",
+                    "rack",
+                    "cabinet",
+                    "open"
+                  ],
+                  "description": "The storage class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register units stated for the storage entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Storage entries by opaque storage code, each naming one collection and its museum entry with one storage class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Museum Records: submit a museum storage record, the storage entries by opaque storage code, where each storage entry names exactly one collection and the museum entry that collection stands under, with one storage class and a stated unit total over a stated span, read against the collection record; the storage class is a register category only and the unit total a count of register units only. The reading moment; each collection entry the collection record carries, with its id, the collection code, its museum entry and its start; each storage entry with its id, its code, its one collection, its museum entry, its storage class (vault, rack, cabinet or open, each a register category only), its stated unit total and its date span by start and end day. Reports storage entries naming collections the collection record does not carry, museum entries that differ from the collection's own museum entry, codes claimed on two collections, storage entries starting before their collection, date spans that end before they start, codes entered twice, entries with no start and entries with no stated unit total. Verdict museum_storage_record_divergent, museum_storage_record_partial, museum_storage_record_unverified or museum_storage_record_consistent. POST /api/museum-storage-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_museum-environment-record-check",
+      "title": "Museum Environment Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "collections": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "collection"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Collection entries the collection record carries, each with its museum entry and its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "environment"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "environment": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The environment code."
+                },
+                "collection": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one collection the environment entry names."
+                },
+                "museum": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The museum entry that collection stands under."
+                },
+                "environment_class": {
+                  "enum": [
+                    "gallery",
+                    "storage",
+                    "transit",
+                    "loan"
+                  ],
+                  "description": "The environment class, a register category only."
+                },
+                "reading_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register readings stated for the environment entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Environment entries by opaque environment code, each naming one collection and its museum entry with one environment class and a stated reading total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Museum Records: submit a museum environment record, the environment entries by opaque environment code, where each environment entry names exactly one collection and the museum entry that collection stands under, with one environment class and a stated reading total over a stated span, read against the collection record; the environment class is a register category only and the reading total a count of register readings only. The reading moment; each collection entry the collection record carries, with its id, the collection code, its museum entry and its date span; each environment entry with its id, its code, its one collection, its museum entry, its environment class (gallery, storage, transit or loan, each a register category only), its stated reading total and its date span by start and end day. Reports environment entries naming collections the collection record does not carry, museum entries that differ from the collection's own museum entry, codes claimed on two collections, environment entries running past the end of their collection's stated span, environment entries starting before their collection, date spans that end before they start, codes entered twice, entries with no start and entries with no stated reading total. Verdict museum_environment_record_divergent, museum_environment_record_partial, museum_environment_record_unverified or museum_environment_record_consistent. POST /api/museum-environment-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
