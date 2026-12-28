@@ -14,7 +14,7 @@ Wever Labs exposes 1223 main MCP tools, including 1206 production tools at https
 
 ## Registry metadata version
 
-0.8.2-registry.124
+0.8.2-registry.125
 
 ## Hosted server version
 

@@ -3,7 +3,7 @@
   "name": "com.weverlabs/agentic-rails",
   "description": "1223 main, 1206 priced, 280 free. Agent directory, seller ladder and one-proof claim for Router.",
   "title": "Wever Labs Agentic Rails",
-  "version": "1.8.123",
+  "version": "1.8.124",
   "remotes": [
     {
       "type": "streamable-http",
