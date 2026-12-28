@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.123",
+  "version": "0.8.2-registry.124",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1215 main tools, including 1198 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 278 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1223 main tools, including 1206 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 280 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -222813,6 +222813,1174 @@
         }
       },
       "description": "Agent Museum Records: submit a museum environment record, the environment entries by opaque environment code, where each environment entry names exactly one collection and the museum entry that collection stands under, with one environment class and a stated reading total over a stated span, read against the collection record; the environment class is a register category only and the reading total a count of register readings only. The reading moment; each collection entry the collection record carries, with its id, the collection code, its museum entry and its date span; each environment entry with its id, its code, its one collection, its museum entry, its environment class (gallery, storage, transit or loan, each a register category only), its stated reading total and its date span by start and end day. Reports environment entries naming collections the collection record does not carry, museum entries that differ from the collection's own museum entry, codes claimed on two collections, environment entries running past the end of their collection's stated span, environment entries starting before their collection, date spans that end before they start, codes entered twice, entries with no start and entries with no stated reading total. Verdict museum_environment_record_divergent, museum_environment_record_partial, museum_environment_record_unverified or museum_environment_record_consistent. POST /api/museum-environment-record-check. Reads the museum records the museum hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no collection, accession, gallery, exhibition, loan, storage or environment entry, moves no money and contacts no museum, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Museum Records reads a museum’s own register paper: the museum unit, collection, accession, gallery, exhibition, loan, storage and environment records, as entries by collection class, accession class, gallery class, exhibition class, loan class, storage class and environment class with museum entry codes, opaque collection, accession, gallery, exhibition, loan, storage and environment codes, coded displays, stated counts, object totals, entry totals, bay totals, display totals, item totals, unit totals and reading totals, days and date spans only: what the museum registers by kind, each collection under one museum entry with one collection class and a stated object total over a stated span, each accession entry naming exactly one collection and that collection’s museum entry with one accession class and a stated entry total over a stated span, each gallery entry naming exactly one collection and that collection’s museum entry with one gallery class and a stated bay total over a stated span, each exhibition entry naming exactly one collection and that collection’s museum entry with one exhibition class and a stated display total its coded displays add up to over a stated span, each loan entry naming exactly one collection and that collection’s museum entry with one loan class and a stated item total over a stated span, each storage entry naming exactly one collection and that collection’s museum entry with one storage class and a stated unit total over a stated span, and each environment entry naming exactly one collection and that collection’s museum entry with one environment class and a stated reading total over a span its collection’s stated span covers, the stated counts across the records recomputing from the linkage. Each entry is a museum entry, a collection entry, an accession entry, a gallery entry, an exhibition entry, a loan entry, a storage entry, an environment entry, a class, a coded display, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, donors, artists, visitors, lenders, companies and personal data of every kind, prices, fees, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, authenticity, provenance, ownership, valuation, appraisal and insurance records, conservation and condition findings, admissions and tickets, causes, faults and narratives are no input to these checks. The ground is a museum’s own register paper, read as one joined graph: one museum’s register carrying coded collections, and accession, gallery, exhibition, loan, storage and environment entries each answering to a coded collection and its museum entry. The museum unit record’s entries by collection class (permanent, study, teaching or handling) with the accession classes (gift, purchase, bequest or transfer), gallery classes (permanent, rotating, special or open-storage), exhibition classes (permanent, temporary, touring or online), loan classes (incoming, outgoing, long-term or short-term), storage classes (vault, rack, cabinet or open) and environment classes (gallery, storage, transit or loan) each lists, every class a register category only, stated registered counts by kind (collection, accession, gallery, exhibition, loan, storage or environment) and a date span; collection entries, the spine, each under exactly one museum entry the museum unit record carries from its start with a stated object total; accession entries, gallery entries, loan entries and storage entries, each naming exactly one collection the collection record carries from its start and the museum entry that collection stands under; exhibition entries, each naming its collection and museum entry the same way, the stated display total equal to the coded displays the entry lists; and environment entries, each naming its collection and museum entry the same way and ending no later than that collection’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, objects, entries, bays, displays, items, units or readings the museum states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the museum declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-museum-records-contract. Human page: https://weverlabs.com/agent-museum-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_appliance-operator-record-check",
+      "title": "Appliance Repair Operator Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "operator"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry."
+                },
+                "class": {
+                  "enum": [
+                    "refrigerator",
+                    "freezer",
+                    "washer",
+                    "dryer",
+                    "dishwasher",
+                    "oven",
+                    "range",
+                    "microwave"
+                  ],
+                  "description": "The appliance class."
+                },
+                "site_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "workshop",
+                      "depot",
+                      "counter",
+                      "mobile-base"
+                    ]
+                  }
+                },
+                "visit_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "assessment",
+                      "follow-up",
+                      "completion",
+                      "service"
+                    ]
+                  }
+                },
+                "part_classes": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "enum": [
+                      "motor",
+                      "pump",
+                      "element",
+                      "control",
+                      "seal",
+                      "valve"
+                    ]
+                  }
+                },
+                "repair_classes": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "enum": [
+                      "component-swap",
+                      "adjustment",
+                      "cleaning",
+                      "rebuild"
+                    ]
+                  }
+                },
+                "replacement_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "same-class",
+                      "successor-class",
+                      "partial"
+                    ]
+                  }
+                },
+                "program_classes": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "enum": [
+                      "scheduled",
+                      "seasonal",
+                      "annual"
+                    ]
+                  }
+                },
+                "counts": {
+                  "type": "array",
+                  "maxItems": 7,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "count"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "site",
+                          "unit",
+                          "visit",
+                          "part",
+                          "repair",
+                          "replacement",
+                          "program"
+                        ],
+                        "description": "The registered kind."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000000000,
+                        "description": "The number of registered entries of the kind stated."
+                      }
+                    }
+                  },
+                  "description": "Stated registered counts by kind."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries by appliance class with the classes each lists, stated counts and date spans."
+          },
+          "references": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "operator"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "enum": [
+                    "site",
+                    "unit",
+                    "visit",
+                    "part",
+                    "repair",
+                    "replacement",
+                    "program"
+                  ]
+                },
+                "site_class": {
+                  "enum": [
+                    "workshop",
+                    "depot",
+                    "counter",
+                    "mobile-base"
+                  ]
+                },
+                "visit_class": {
+                  "enum": [
+                    "assessment",
+                    "follow-up",
+                    "completion",
+                    "service"
+                  ]
+                },
+                "part_class": {
+                  "enum": [
+                    "motor",
+                    "pump",
+                    "element",
+                    "control",
+                    "seal",
+                    "valve"
+                  ]
+                },
+                "repair_class": {
+                  "enum": [
+                    "component-swap",
+                    "adjustment",
+                    "cleaning",
+                    "rebuild"
+                  ]
+                },
+                "replacement_class": {
+                  "enum": [
+                    "same-class",
+                    "successor-class",
+                    "partial"
+                  ]
+                },
+                "program_class": {
+                  "enum": [
+                    "scheduled",
+                    "seasonal",
+                    "annual"
+                  ]
+                },
+                "at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Entries in the other appliance repair records naming operator entries."
+          }
+        }
+      },
+      "description": "Agent Appliance Repair Records: submit an appliance repair operator record, the operator's own list of operator entries by appliance class with the classes every other check reads against: the reading moment; each operator entry with its id, the operator entry code, the appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave), the site classes (workshop, depot, counter or mobile-base, each a register category only), visit classes (assessment, follow-up, completion or service, each a register category only), part classes (motor, pump, element, control, seal or valve, each a register category only), repair classes (component-swap, adjustment, cleaning or rebuild, each a register category only), replacement classes (same-class, successor-class or partial, each a register category only) and program classes (scheduled, seasonal or annual, each a register category only) it lists, the stated registered count for each kind (site, unit, visit, part, repair, replacement or program) and the date span by start and end day; each entry in the other appliance repair records that names an operator entry, with its id, the operator entry code, the record it comes from, the classes it uses and its day. Reports operator entries another record names that the operator record does not carry, classes a later entry uses that the operator record does not list at its entry, stated counts by kind below the entries naming the entry, date spans that end before they start, operator entries entered twice and entries naming an operator entry with no date. Verdict appliance_operator_record_divergent, appliance_operator_record_partial, appliance_operator_record_unverified or appliance_operator_record_consistent. POST /api/appliance-operator-record-check. Reads the appliance repair records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no site, unit, visit, part, repair, replacement or program entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Appliance Repair Records reads an appliance repair operator’s own register paper: the appliance repair operator, site, unit, visit, part, job, replacement and program records, as entries by appliance class, site class, visit class, part class, repair class, replacement class and program class with operator entry codes, opaque site, unit, visit, part, repair, replacement and program codes, coded parts, stated counts, bay totals, unit totals, stop totals, part totals, job totals and cycle totals, days and date spans only: what the operator registers by kind, each site under one operator entry with one site class and a stated bay total over a stated span, each unit under one operator entry with one appliance class and a stated unit total over a stated span, each visit entry naming exactly one unit and that unit’s operator entry with one visit class and a stated stop total over a stated span, each part entry naming exactly one unit and that unit’s operator entry with one part class and a stated part total its coded parts add up to over a stated span, each repair entry naming exactly one unit and that unit’s operator entry with one repair class and a stated job total over a stated span, each replacement entry naming exactly one unit and that unit’s operator entry with one replacement class and a stated unit total over a stated span inside its unit’s own, and each program entry naming exactly one unit and that unit’s operator entry with one program class and a stated cycle total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a site entry, a unit entry, a visit entry, a part entry, a repair entry, a replacement entry, a program entry, a class, a coded part, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, customers, homeowners, tenants, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, diagnosis, appliance safety, gas, carbon monoxide, electrical hazard and code compliance records, warranty coverage, causes, faults and narratives are no input to these checks. The ground is an appliance repair operator’s own register paper, read as one joined graph: one operator’s register carrying coded sites and coded units, and visit, part, repair, replacement and program entries each answering to a coded unit and its operator entry. The operator record’s entries by appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave) with the site classes (workshop, depot, counter or mobile-base), visit classes (assessment, follow-up, completion or service), part classes (motor, pump, element, control, seal or valve), repair classes (component-swap, adjustment, cleaning or rebuild), replacement classes (same-class, successor-class or partial) and program classes (scheduled, seasonal or annual) each lists, every class a register category only, stated registered counts by kind (site, unit, visit, part, repair, replacement or program) and a date span; site entries, each under exactly one operator entry the operator record carries from its start with a stated bay total; unit entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated unit total; visit entries, repair entries and program entries, each naming exactly one unit the unit record carries from its start and the operator entry that unit stands under; part entries, each naming its unit and operator entry the same way, the stated part total equal to the coded parts the entry lists; and replacement entries, each naming its unit and operator entry the same way and ending no later than that unit’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, bays, units, stops, parts, jobs or cycles the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-appliance-repair-records-contract. Human page: https://weverlabs.com/agent-appliance-repair-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_appliance-site-record-check",
+      "title": "Appliance Repair Site Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "operator"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "site"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "site": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The site code."
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the site stands under."
+                },
+                "site_class": {
+                  "enum": [
+                    "workshop",
+                    "depot",
+                    "counter",
+                    "mobile-base"
+                  ],
+                  "description": "The site class, a register category only."
+                },
+                "bay_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register bays stated for the site entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Site entries by opaque site code, each under one operator entry with one site class, a stated bay total and the date span."
+          }
+        }
+      },
+      "description": "Agent Appliance Repair Records: submit an appliance repair site record, the site entries by opaque site code, where each site entry stands under exactly one operator entry with one site class and a stated bay total over a stated span, read against the operator record; the site code is an opaque coded site and the bay total a registered total only. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each site entry with its id, the site code, its one operator entry, its site class (workshop, depot, counter or mobile-base, each a register category only), its stated bay total and its date span by start and end day. Reports site entries under operator entries the operator record does not carry, site codes claimed under two operator entries, sites starting before their operator entry, date spans that end before they start, site codes entered twice, site entries with no start and site entries with no stated bay total. Verdict appliance_site_record_divergent, appliance_site_record_partial, appliance_site_record_unverified or appliance_site_record_consistent. POST /api/appliance-site-record-check. Reads the appliance repair records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no site, unit, visit, part, repair, replacement or program entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Appliance Repair Records reads an appliance repair operator’s own register paper: the appliance repair operator, site, unit, visit, part, job, replacement and program records, as entries by appliance class, site class, visit class, part class, repair class, replacement class and program class with operator entry codes, opaque site, unit, visit, part, repair, replacement and program codes, coded parts, stated counts, bay totals, unit totals, stop totals, part totals, job totals and cycle totals, days and date spans only: what the operator registers by kind, each site under one operator entry with one site class and a stated bay total over a stated span, each unit under one operator entry with one appliance class and a stated unit total over a stated span, each visit entry naming exactly one unit and that unit’s operator entry with one visit class and a stated stop total over a stated span, each part entry naming exactly one unit and that unit’s operator entry with one part class and a stated part total its coded parts add up to over a stated span, each repair entry naming exactly one unit and that unit’s operator entry with one repair class and a stated job total over a stated span, each replacement entry naming exactly one unit and that unit’s operator entry with one replacement class and a stated unit total over a stated span inside its unit’s own, and each program entry naming exactly one unit and that unit’s operator entry with one program class and a stated cycle total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a site entry, a unit entry, a visit entry, a part entry, a repair entry, a replacement entry, a program entry, a class, a coded part, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, customers, homeowners, tenants, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, diagnosis, appliance safety, gas, carbon monoxide, electrical hazard and code compliance records, warranty coverage, causes, faults and narratives are no input to these checks. The ground is an appliance repair operator’s own register paper, read as one joined graph: one operator’s register carrying coded sites and coded units, and visit, part, repair, replacement and program entries each answering to a coded unit and its operator entry. The operator record’s entries by appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave) with the site classes (workshop, depot, counter or mobile-base), visit classes (assessment, follow-up, completion or service), part classes (motor, pump, element, control, seal or valve), repair classes (component-swap, adjustment, cleaning or rebuild), replacement classes (same-class, successor-class or partial) and program classes (scheduled, seasonal or annual) each lists, every class a register category only, stated registered counts by kind (site, unit, visit, part, repair, replacement or program) and a date span; site entries, each under exactly one operator entry the operator record carries from its start with a stated bay total; unit entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated unit total; visit entries, repair entries and program entries, each naming exactly one unit the unit record carries from its start and the operator entry that unit stands under; part entries, each naming its unit and operator entry the same way, the stated part total equal to the coded parts the entry lists; and replacement entries, each naming its unit and operator entry the same way and ending no later than that unit’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, bays, units, stops, parts, jobs or cycles the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-appliance-repair-records-contract. Human page: https://weverlabs.com/agent-appliance-repair-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_appliance-unit-record-check",
+      "title": "Appliance Repair Unit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "operators": {
+            "type": "array",
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "operator"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Operator entries the operator record carries, each with its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The unit code."
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one operator entry the unit stands under."
+                },
+                "appliance_class": {
+                  "enum": [
+                    "refrigerator",
+                    "freezer",
+                    "washer",
+                    "dryer",
+                    "dishwasher",
+                    "oven",
+                    "range",
+                    "microwave"
+                  ],
+                  "description": "The appliance class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register units stated for the unit entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries by opaque unit code, each under one operator entry with one appliance class, a stated unit total and the date span."
+          }
+        }
+      },
+      "description": "Agent Appliance Repair Records: submit an appliance repair unit record, the spine, the unit entries by opaque unit code, where each unit entry stands under exactly one operator entry with one appliance class and a stated unit total over a stated span, read against the operator record; the unit code is an opaque coded unit and the unit total a registered total only. The reading moment; each operator entry the operator record carries, with its id, the operator entry code and its start; each unit entry with its id, the unit code, its one operator entry, its appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave), its stated unit total and its date span by start and end day. Reports unit entries under operator entries the operator record does not carry, unit codes claimed under two operator entries, units starting before their operator entry, date spans that end before they start, unit codes entered twice, unit entries with no start and unit entries with no stated unit total. Verdict appliance_unit_record_divergent, appliance_unit_record_partial, appliance_unit_record_unverified or appliance_unit_record_consistent. POST /api/appliance-unit-record-check. Reads the appliance repair records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no site, unit, visit, part, repair, replacement or program entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Appliance Repair Records reads an appliance repair operator’s own register paper: the appliance repair operator, site, unit, visit, part, job, replacement and program records, as entries by appliance class, site class, visit class, part class, repair class, replacement class and program class with operator entry codes, opaque site, unit, visit, part, repair, replacement and program codes, coded parts, stated counts, bay totals, unit totals, stop totals, part totals, job totals and cycle totals, days and date spans only: what the operator registers by kind, each site under one operator entry with one site class and a stated bay total over a stated span, each unit under one operator entry with one appliance class and a stated unit total over a stated span, each visit entry naming exactly one unit and that unit’s operator entry with one visit class and a stated stop total over a stated span, each part entry naming exactly one unit and that unit’s operator entry with one part class and a stated part total its coded parts add up to over a stated span, each repair entry naming exactly one unit and that unit’s operator entry with one repair class and a stated job total over a stated span, each replacement entry naming exactly one unit and that unit’s operator entry with one replacement class and a stated unit total over a stated span inside its unit’s own, and each program entry naming exactly one unit and that unit’s operator entry with one program class and a stated cycle total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a site entry, a unit entry, a visit entry, a part entry, a repair entry, a replacement entry, a program entry, a class, a coded part, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, customers, homeowners, tenants, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, diagnosis, appliance safety, gas, carbon monoxide, electrical hazard and code compliance records, warranty coverage, causes, faults and narratives are no input to these checks. The ground is an appliance repair operator’s own register paper, read as one joined graph: one operator’s register carrying coded sites and coded units, and visit, part, repair, replacement and program entries each answering to a coded unit and its operator entry. The operator record’s entries by appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave) with the site classes (workshop, depot, counter or mobile-base), visit classes (assessment, follow-up, completion or service), part classes (motor, pump, element, control, seal or valve), repair classes (component-swap, adjustment, cleaning or rebuild), replacement classes (same-class, successor-class or partial) and program classes (scheduled, seasonal or annual) each lists, every class a register category only, stated registered counts by kind (site, unit, visit, part, repair, replacement or program) and a date span; site entries, each under exactly one operator entry the operator record carries from its start with a stated bay total; unit entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated unit total; visit entries, repair entries and program entries, each naming exactly one unit the unit record carries from its start and the operator entry that unit stands under; part entries, each naming its unit and operator entry the same way, the stated part total equal to the coded parts the entry lists; and replacement entries, each naming its unit and operator entry the same way and ending no later than that unit’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, bays, units, stops, parts, jobs or cycles the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-appliance-repair-records-contract. Human page: https://weverlabs.com/agent-appliance-repair-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_appliance-visit-record-check",
+      "title": "Appliance Repair Visit Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "visit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "visit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The visit code."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one unit the visit entry names."
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that unit stands under."
+                },
+                "visit_class": {
+                  "enum": [
+                    "assessment",
+                    "follow-up",
+                    "completion",
+                    "service"
+                  ],
+                  "description": "The visit class, a register category only."
+                },
+                "stop_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register stops stated for the visit entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Visit entries by opaque visit code, each naming one unit and its operator entry with one visit class and a stated stop total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Appliance Repair Records: submit an appliance repair visit record, the visit entries by opaque visit code, where each visit entry names exactly one unit and the operator entry that unit stands under, with one visit class and a stated stop total over a stated span, read against the unit record; the visit class is a register category only and the stop total a count of register stops only. The reading moment; each unit entry the unit record carries, with its id, the unit code, its operator entry and its start; each visit entry with its id, its code, its one unit, its operator entry, its visit class (assessment, follow-up, completion or service, each a register category only), its stated stop total and its date span by start and end day. Reports visit entries naming units the unit record does not carry, operator entries that differ from the unit's own operator entry, codes claimed on two units, visit entries starting before their unit, date spans that end before they start, codes entered twice, entries with no start and entries with no stated stop total. Verdict appliance_visit_record_divergent, appliance_visit_record_partial, appliance_visit_record_unverified or appliance_visit_record_consistent. POST /api/appliance-visit-record-check. Reads the appliance repair records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no site, unit, visit, part, repair, replacement or program entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Appliance Repair Records reads an appliance repair operator’s own register paper: the appliance repair operator, site, unit, visit, part, job, replacement and program records, as entries by appliance class, site class, visit class, part class, repair class, replacement class and program class with operator entry codes, opaque site, unit, visit, part, repair, replacement and program codes, coded parts, stated counts, bay totals, unit totals, stop totals, part totals, job totals and cycle totals, days and date spans only: what the operator registers by kind, each site under one operator entry with one site class and a stated bay total over a stated span, each unit under one operator entry with one appliance class and a stated unit total over a stated span, each visit entry naming exactly one unit and that unit’s operator entry with one visit class and a stated stop total over a stated span, each part entry naming exactly one unit and that unit’s operator entry with one part class and a stated part total its coded parts add up to over a stated span, each repair entry naming exactly one unit and that unit’s operator entry with one repair class and a stated job total over a stated span, each replacement entry naming exactly one unit and that unit’s operator entry with one replacement class and a stated unit total over a stated span inside its unit’s own, and each program entry naming exactly one unit and that unit’s operator entry with one program class and a stated cycle total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a site entry, a unit entry, a visit entry, a part entry, a repair entry, a replacement entry, a program entry, a class, a coded part, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, customers, homeowners, tenants, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, diagnosis, appliance safety, gas, carbon monoxide, electrical hazard and code compliance records, warranty coverage, causes, faults and narratives are no input to these checks. The ground is an appliance repair operator’s own register paper, read as one joined graph: one operator’s register carrying coded sites and coded units, and visit, part, repair, replacement and program entries each answering to a coded unit and its operator entry. The operator record’s entries by appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave) with the site classes (workshop, depot, counter or mobile-base), visit classes (assessment, follow-up, completion or service), part classes (motor, pump, element, control, seal or valve), repair classes (component-swap, adjustment, cleaning or rebuild), replacement classes (same-class, successor-class or partial) and program classes (scheduled, seasonal or annual) each lists, every class a register category only, stated registered counts by kind (site, unit, visit, part, repair, replacement or program) and a date span; site entries, each under exactly one operator entry the operator record carries from its start with a stated bay total; unit entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated unit total; visit entries, repair entries and program entries, each naming exactly one unit the unit record carries from its start and the operator entry that unit stands under; part entries, each naming its unit and operator entry the same way, the stated part total equal to the coded parts the entry lists; and replacement entries, each naming its unit and operator entry the same way and ending no later than that unit’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, bays, units, stops, parts, jobs or cycles the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-appliance-repair-records-contract. Human page: https://weverlabs.com/agent-appliance-repair-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_appliance-part-record-check",
+      "title": "Appliance Repair Part Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "part"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "part": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The part code."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one unit the part entry names."
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that unit stands under."
+                },
+                "part_class": {
+                  "enum": [
+                    "motor",
+                    "pump",
+                    "element",
+                    "control",
+                    "seal",
+                    "valve"
+                  ],
+                  "description": "The part class, a register category only."
+                },
+                "stated_part_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of coded parts stated for the part entry, a registered total only."
+                },
+                "coded_parts": {
+                  "type": "array",
+                  "maxItems": 10000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S",
+                    "description": "The coded part code."
+                  },
+                  "description": "The coded parts the entry lists."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Part entries by opaque part code, each naming one unit and its operator entry with one part class, its coded parts and a stated part total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Appliance Repair Records: submit an appliance repair part record, the part entries by opaque part code, where each part entry names exactly one unit and the operator entry that unit stands under, with one part class and a stated part total over a stated span, read against the unit record; the part class is a register category only and every coded part an opaque part code. The reading moment; each unit entry the unit record carries, with its id, the unit code, its operator entry and its start; each part entry with its id, its code, its one unit, its operator entry, its part class (motor, pump, element, control, seal or valve, each a register category only), its stated part total, the coded parts it lists and its date span by start and end day. Reports part entries naming units the unit record does not carry, operator entries that differ from the unit's own operator entry, codes claimed on two units, stated part totals the coded parts do not match, part entries starting before their unit, date spans that end before they start, codes entered twice, entries with no start and entries with no stated part total. Verdict appliance_part_record_divergent, appliance_part_record_partial, appliance_part_record_unverified or appliance_part_record_consistent. POST /api/appliance-part-record-check. Reads the appliance repair records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no site, unit, visit, part, repair, replacement or program entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Appliance Repair Records reads an appliance repair operator’s own register paper: the appliance repair operator, site, unit, visit, part, job, replacement and program records, as entries by appliance class, site class, visit class, part class, repair class, replacement class and program class with operator entry codes, opaque site, unit, visit, part, repair, replacement and program codes, coded parts, stated counts, bay totals, unit totals, stop totals, part totals, job totals and cycle totals, days and date spans only: what the operator registers by kind, each site under one operator entry with one site class and a stated bay total over a stated span, each unit under one operator entry with one appliance class and a stated unit total over a stated span, each visit entry naming exactly one unit and that unit’s operator entry with one visit class and a stated stop total over a stated span, each part entry naming exactly one unit and that unit’s operator entry with one part class and a stated part total its coded parts add up to over a stated span, each repair entry naming exactly one unit and that unit’s operator entry with one repair class and a stated job total over a stated span, each replacement entry naming exactly one unit and that unit’s operator entry with one replacement class and a stated unit total over a stated span inside its unit’s own, and each program entry naming exactly one unit and that unit’s operator entry with one program class and a stated cycle total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a site entry, a unit entry, a visit entry, a part entry, a repair entry, a replacement entry, a program entry, a class, a coded part, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, customers, homeowners, tenants, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, diagnosis, appliance safety, gas, carbon monoxide, electrical hazard and code compliance records, warranty coverage, causes, faults and narratives are no input to these checks. The ground is an appliance repair operator’s own register paper, read as one joined graph: one operator’s register carrying coded sites and coded units, and visit, part, repair, replacement and program entries each answering to a coded unit and its operator entry. The operator record’s entries by appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave) with the site classes (workshop, depot, counter or mobile-base), visit classes (assessment, follow-up, completion or service), part classes (motor, pump, element, control, seal or valve), repair classes (component-swap, adjustment, cleaning or rebuild), replacement classes (same-class, successor-class or partial) and program classes (scheduled, seasonal or annual) each lists, every class a register category only, stated registered counts by kind (site, unit, visit, part, repair, replacement or program) and a date span; site entries, each under exactly one operator entry the operator record carries from its start with a stated bay total; unit entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated unit total; visit entries, repair entries and program entries, each naming exactly one unit the unit record carries from its start and the operator entry that unit stands under; part entries, each naming its unit and operator entry the same way, the stated part total equal to the coded parts the entry lists; and replacement entries, each naming its unit and operator entry the same way and ending no later than that unit’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, bays, units, stops, parts, jobs or cycles the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-appliance-repair-records-contract. Human page: https://weverlabs.com/agent-appliance-repair-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_appliance-repair-record-check",
+      "title": "Appliance Repair Job Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "repair"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "repair": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The repair code."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one unit the repair entry names."
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that unit stands under."
+                },
+                "repair_class": {
+                  "enum": [
+                    "component-swap",
+                    "adjustment",
+                    "cleaning",
+                    "rebuild"
+                  ],
+                  "description": "The repair class, a register category only."
+                },
+                "stated_job_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register jobs stated for the repair entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Repair entries by opaque repair code, each naming one unit and its operator entry with one repair class and a stated job total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Appliance Repair Records: submit an appliance repair job record, the repair entries by opaque repair code, where each repair entry names exactly one unit and the operator entry that unit stands under, with one repair class and a stated job total over a stated span, read against the unit record; the repair class is a register category only and the job total a count of register jobs only. The reading moment; each unit entry the unit record carries, with its id, the unit code, its operator entry and its start; each repair entry with its id, its code, its one unit, its operator entry, its repair class (component-swap, adjustment, cleaning or rebuild, each a register category only), its stated job total and its date span by start and end day. Reports repair entries naming units the unit record does not carry, operator entries that differ from the unit's own operator entry, codes claimed on two units, repair entries starting before their unit, date spans that end before they start, codes entered twice, entries with no start and entries with no stated job total. Verdict appliance_repair_record_divergent, appliance_repair_record_partial, appliance_repair_record_unverified or appliance_repair_record_consistent. POST /api/appliance-repair-record-check. Reads the appliance repair records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no site, unit, visit, part, repair, replacement or program entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Appliance Repair Records reads an appliance repair operator’s own register paper: the appliance repair operator, site, unit, visit, part, job, replacement and program records, as entries by appliance class, site class, visit class, part class, repair class, replacement class and program class with operator entry codes, opaque site, unit, visit, part, repair, replacement and program codes, coded parts, stated counts, bay totals, unit totals, stop totals, part totals, job totals and cycle totals, days and date spans only: what the operator registers by kind, each site under one operator entry with one site class and a stated bay total over a stated span, each unit under one operator entry with one appliance class and a stated unit total over a stated span, each visit entry naming exactly one unit and that unit’s operator entry with one visit class and a stated stop total over a stated span, each part entry naming exactly one unit and that unit’s operator entry with one part class and a stated part total its coded parts add up to over a stated span, each repair entry naming exactly one unit and that unit’s operator entry with one repair class and a stated job total over a stated span, each replacement entry naming exactly one unit and that unit’s operator entry with one replacement class and a stated unit total over a stated span inside its unit’s own, and each program entry naming exactly one unit and that unit’s operator entry with one program class and a stated cycle total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a site entry, a unit entry, a visit entry, a part entry, a repair entry, a replacement entry, a program entry, a class, a coded part, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, customers, homeowners, tenants, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, diagnosis, appliance safety, gas, carbon monoxide, electrical hazard and code compliance records, warranty coverage, causes, faults and narratives are no input to these checks. The ground is an appliance repair operator’s own register paper, read as one joined graph: one operator’s register carrying coded sites and coded units, and visit, part, repair, replacement and program entries each answering to a coded unit and its operator entry. The operator record’s entries by appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave) with the site classes (workshop, depot, counter or mobile-base), visit classes (assessment, follow-up, completion or service), part classes (motor, pump, element, control, seal or valve), repair classes (component-swap, adjustment, cleaning or rebuild), replacement classes (same-class, successor-class or partial) and program classes (scheduled, seasonal or annual) each lists, every class a register category only, stated registered counts by kind (site, unit, visit, part, repair, replacement or program) and a date span; site entries, each under exactly one operator entry the operator record carries from its start with a stated bay total; unit entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated unit total; visit entries, repair entries and program entries, each naming exactly one unit the unit record carries from its start and the operator entry that unit stands under; part entries, each naming its unit and operator entry the same way, the stated part total equal to the coded parts the entry lists; and replacement entries, each naming its unit and operator entry the same way and ending no later than that unit’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, bays, units, stops, parts, jobs or cycles the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-appliance-repair-records-contract. Human page: https://weverlabs.com/agent-appliance-repair-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_appliance-replacement-record-check",
+      "title": "Appliance Repair Replacement Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its operator entry and its date span."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "replacement"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "replacement": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The replacement code."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one unit the replacement entry names."
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that unit stands under."
+                },
+                "replacement_class": {
+                  "enum": [
+                    "same-class",
+                    "successor-class",
+                    "partial"
+                  ],
+                  "description": "The replacement class, a register category only."
+                },
+                "unit_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register units stated for the replacement entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Replacement entries by opaque replacement code, each naming one unit and its operator entry with one replacement class and a stated unit total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Appliance Repair Records: submit an appliance repair replacement record, the replacement entries by opaque replacement code, where each replacement entry names exactly one unit and the operator entry that unit stands under, with one replacement class and a stated unit total over a stated span, read against the unit record; the replacement class is a register category only and the unit total a count of register units only. The reading moment; each unit entry the unit record carries, with its id, the unit code, its operator entry and its date span; each replacement entry with its id, its code, its one unit, its operator entry, its replacement class (same-class, successor-class or partial, each a register category only), its stated unit total and its date span by start and end day. Reports replacement entries naming units the unit record does not carry, operator entries that differ from the unit's own operator entry, codes claimed on two units, replacement entries running past the end of their unit's stated span, replacement entries starting before their unit, date spans that end before they start, codes entered twice, entries with no start and entries with no stated unit total. Verdict appliance_replacement_record_divergent, appliance_replacement_record_partial, appliance_replacement_record_unverified or appliance_replacement_record_consistent. POST /api/appliance-replacement-record-check. Reads the appliance repair records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no site, unit, visit, part, repair, replacement or program entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Appliance Repair Records reads an appliance repair operator’s own register paper: the appliance repair operator, site, unit, visit, part, job, replacement and program records, as entries by appliance class, site class, visit class, part class, repair class, replacement class and program class with operator entry codes, opaque site, unit, visit, part, repair, replacement and program codes, coded parts, stated counts, bay totals, unit totals, stop totals, part totals, job totals and cycle totals, days and date spans only: what the operator registers by kind, each site under one operator entry with one site class and a stated bay total over a stated span, each unit under one operator entry with one appliance class and a stated unit total over a stated span, each visit entry naming exactly one unit and that unit’s operator entry with one visit class and a stated stop total over a stated span, each part entry naming exactly one unit and that unit’s operator entry with one part class and a stated part total its coded parts add up to over a stated span, each repair entry naming exactly one unit and that unit’s operator entry with one repair class and a stated job total over a stated span, each replacement entry naming exactly one unit and that unit’s operator entry with one replacement class and a stated unit total over a stated span inside its unit’s own, and each program entry naming exactly one unit and that unit’s operator entry with one program class and a stated cycle total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a site entry, a unit entry, a visit entry, a part entry, a repair entry, a replacement entry, a program entry, a class, a coded part, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, customers, homeowners, tenants, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, diagnosis, appliance safety, gas, carbon monoxide, electrical hazard and code compliance records, warranty coverage, causes, faults and narratives are no input to these checks. The ground is an appliance repair operator’s own register paper, read as one joined graph: one operator’s register carrying coded sites and coded units, and visit, part, repair, replacement and program entries each answering to a coded unit and its operator entry. The operator record’s entries by appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave) with the site classes (workshop, depot, counter or mobile-base), visit classes (assessment, follow-up, completion or service), part classes (motor, pump, element, control, seal or valve), repair classes (component-swap, adjustment, cleaning or rebuild), replacement classes (same-class, successor-class or partial) and program classes (scheduled, seasonal or annual) each lists, every class a register category only, stated registered counts by kind (site, unit, visit, part, repair, replacement or program) and a date span; site entries, each under exactly one operator entry the operator record carries from its start with a stated bay total; unit entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated unit total; visit entries, repair entries and program entries, each naming exactly one unit the unit record carries from its start and the operator entry that unit stands under; part entries, each naming its unit and operator entry the same way, the stated part total equal to the coded parts the entry lists; and replacement entries, each naming its unit and operator entry the same way and ending no later than that unit’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, bays, units, stops, parts, jobs or cycles the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-appliance-repair-records-contract. Human page: https://weverlabs.com/agent-appliance-repair-records/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_appliance-program-record-check",
+      "title": "Appliance Repair Program Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entries"
+        ],
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "unit"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Unit entries the unit record carries, each with its operator entry and its start."
+          },
+          "entries": {
+            "type": "array",
+            "maxItems": 500000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "program"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S",
+                  "description": "The entry identifier."
+                },
+                "program": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The program code."
+                },
+                "unit": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The one unit the program entry names."
+                },
+                "operator": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S",
+                  "description": "The operator entry that unit stands under."
+                },
+                "program_class": {
+                  "enum": [
+                    "scheduled",
+                    "seasonal",
+                    "annual"
+                  ],
+                  "description": "The program class, a register category only."
+                },
+                "cycle_total": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000000000,
+                  "description": "The number of register cycles stated for the program entry, a registered total only."
+                },
+                "starts_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                },
+                "ends_at": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 10,
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+                }
+              }
+            },
+            "description": "Program entries by opaque program code, each naming one unit and its operator entry with one program class and a stated cycle total over the stated span."
+          }
+        }
+      },
+      "description": "Agent Appliance Repair Records: submit an appliance repair program record, the program entries by opaque program code, where each program entry names exactly one unit and the operator entry that unit stands under, with one program class and a stated cycle total over a stated span, read against the unit record; the program class is a register category only and the cycle total a count of register cycles only. The reading moment; each unit entry the unit record carries, with its id, the unit code, its operator entry and its start; each program entry with its id, its code, its one unit, its operator entry, its program class (scheduled, seasonal or annual, each a register category only), its stated cycle total and its date span by start and end day. Reports program entries naming units the unit record does not carry, operator entries that differ from the unit's own operator entry, codes claimed on two units, program entries starting before their unit, date spans that end before they start, codes entered twice, entries with no start and entries with no stated cycle total. Verdict appliance_program_record_divergent, appliance_program_record_partial, appliance_program_record_unverified or appliance_program_record_consistent. POST /api/appliance-program-record-check. Reads the appliance repair records the operator hands in with the call and returns a signed report with the verdict, the evidence read, the points read with their fixes, and what would change the verdict; it reads the records as supplied only: it opens, places or changes no site, unit, visit, part, repair, replacement or program entry, moves no money and contacts no operator, organization or individual, and the records stay in the report, with no outbound request, fetch, message or external write. Agent Appliance Repair Records reads an appliance repair operator’s own register paper: the appliance repair operator, site, unit, visit, part, job, replacement and program records, as entries by appliance class, site class, visit class, part class, repair class, replacement class and program class with operator entry codes, opaque site, unit, visit, part, repair, replacement and program codes, coded parts, stated counts, bay totals, unit totals, stop totals, part totals, job totals and cycle totals, days and date spans only: what the operator registers by kind, each site under one operator entry with one site class and a stated bay total over a stated span, each unit under one operator entry with one appliance class and a stated unit total over a stated span, each visit entry naming exactly one unit and that unit’s operator entry with one visit class and a stated stop total over a stated span, each part entry naming exactly one unit and that unit’s operator entry with one part class and a stated part total its coded parts add up to over a stated span, each repair entry naming exactly one unit and that unit’s operator entry with one repair class and a stated job total over a stated span, each replacement entry naming exactly one unit and that unit’s operator entry with one replacement class and a stated unit total over a stated span inside its unit’s own, and each program entry naming exactly one unit and that unit’s operator entry with one program class and a stated cycle total over a stated span, the stated counts across the records recomputing from the linkage. Each entry is an operator entry, a site entry, a unit entry, a visit entry, a part entry, a repair entry, a replacement entry, a program entry, a class, a coded part, a date span, a day or a stated count, and no entry holds a person’s name, a named party, an address or a place. Persons, customers, homeowners, tenants, companies and personal data of every kind, prices, quotes, estimates, revenue, invoices, payments and every sum of money, street addresses, places and premises identities, diagnosis, appliance safety, gas, carbon monoxide, electrical hazard and code compliance records, warranty coverage, causes, faults and narratives are no input to these checks. The ground is an appliance repair operator’s own register paper, read as one joined graph: one operator’s register carrying coded sites and coded units, and visit, part, repair, replacement and program entries each answering to a coded unit and its operator entry. The operator record’s entries by appliance class (refrigerator, freezer, washer, dryer, dishwasher, oven, range or microwave) with the site classes (workshop, depot, counter or mobile-base), visit classes (assessment, follow-up, completion or service), part classes (motor, pump, element, control, seal or valve), repair classes (component-swap, adjustment, cleaning or rebuild), replacement classes (same-class, successor-class or partial) and program classes (scheduled, seasonal or annual) each lists, every class a register category only, stated registered counts by kind (site, unit, visit, part, repair, replacement or program) and a date span; site entries, each under exactly one operator entry the operator record carries from its start with a stated bay total; unit entries, the spine, each under exactly one operator entry the operator record carries from its start with a stated unit total; visit entries, repair entries and program entries, each naming exactly one unit the unit record carries from its start and the operator entry that unit stands under; part entries, each naming its unit and operator entry the same way, the stated part total equal to the coded parts the entry lists; and replacement entries, each naming its unit and operator entry the same way and ending no later than that unit’s stated span. The checks state where the records agree and where they disagree by code and kind of disagreement only, and records that agree mean the register entries agree with one another and nothing more. A count or a total is a whole number of register entries, bays, units, stops, parts, jobs or cycles the operator states, a date span is a span of days, or of days and times in UTC, in the records, and every code is an opaque register identity the operator declares. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool path. Returns a report with an Ed25519 signed receipt. Terms and schemas: /api/agent-appliance-repair-records-contract. Human page: https://weverlabs.com/agent-appliance-repair-records/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
