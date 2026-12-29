@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.126",
+  "version": "0.8.2-registry.127",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1223 main tools, including 1206 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 280 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1228 main tools, including 1211 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 281 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -223986,6 +223986,496 @@
         "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "ladder_endpoint_probe",
+      "title": "Ladder Endpoint Probe",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "listing_id"
+        ],
+        "properties": {
+          "listing_id": {
+            "type": "string",
+            "pattern": "^dir_[a-f0-9]{64}$",
+            "description": "The submission_id from the public Wever directory."
+          },
+          "package": {
+            "type": "boolean",
+            "description": "True buys one full climb for 2.00 USDC instead of the selected step."
+          },
+          "proof_method": {
+            "enum": [
+              "dns_txt",
+              "https_file"
+            ]
+          },
+          "seller_docs": {
+            "type": "array",
+            "maxItems": 128,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "price": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,20})([.][0-9]{1,6})?$"
+                },
+                "side_effect_class": {
+                  "enum": [
+                    "read_only",
+                    "writes",
+                    "money_moving"
+                  ]
+                },
+                "personal_data": {
+                  "type": "boolean"
+                },
+                "retention": {
+                  "enum": [
+                    "none",
+                    "call_only",
+                    "bounded",
+                    "indefinite"
+                  ]
+                },
+                "retention_seconds": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "sharing": {
+                  "enum": [
+                    "none",
+                    "processors",
+                    "third_parties"
+                  ]
+                },
+                "secondary_use": {
+                  "enum": [
+                    "none",
+                    "other_purposes"
+                  ]
+                }
+              }
+            },
+            "description": "Optional structured facts from the seller’s docs, matched by tool name during declaration prep."
+          },
+          "payout_wallet": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "Public Base payout address for priced tools."
+          }
+        }
+      },
+      "description": "Test initialize and tools/list on the published MCP endpoint. Save the diagnosis in the Ladder working record. POST /api/ladder-endpoint-probe. 0.10 USDC on Base via x402. Set package:true for one complete climb at 2.00 USDC. Signed Ladder report. Scheduled runs are read-only. https://weverlabs.com/ladder/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "ladder_endpoint_watch",
+      "title": "Ladder Endpoint Watch",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "listing_id"
+        ],
+        "properties": {
+          "listing_id": {
+            "type": "string",
+            "pattern": "^dir_[a-f0-9]{64}$",
+            "description": "The submission_id from the public Wever directory."
+          },
+          "package": {
+            "type": "boolean",
+            "description": "True buys one full climb for 2.00 USDC instead of the selected step."
+          },
+          "proof_method": {
+            "enum": [
+              "dns_txt",
+              "https_file"
+            ]
+          },
+          "seller_docs": {
+            "type": "array",
+            "maxItems": 128,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "price": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,20})([.][0-9]{1,6})?$"
+                },
+                "side_effect_class": {
+                  "enum": [
+                    "read_only",
+                    "writes",
+                    "money_moving"
+                  ]
+                },
+                "personal_data": {
+                  "type": "boolean"
+                },
+                "retention": {
+                  "enum": [
+                    "none",
+                    "call_only",
+                    "bounded",
+                    "indefinite"
+                  ]
+                },
+                "retention_seconds": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "sharing": {
+                  "enum": [
+                    "none",
+                    "processors",
+                    "third_parties"
+                  ]
+                },
+                "secondary_use": {
+                  "enum": [
+                    "none",
+                    "other_purposes"
+                  ]
+                }
+              }
+            },
+            "description": "Optional structured facts from the seller’s docs, matched by tool name during declaration prep."
+          },
+          "payout_wallet": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "Public Base payout address for priced tools."
+          }
+        }
+      },
+      "description": "Check up to three times, two seconds apart within 15 seconds. File one directory recheck on success. POST /api/ladder-endpoint-watch. 0.25 USDC on Base via x402. Set package:true for one complete climb at 2.00 USDC. Signed Ladder report. Scheduled runs are read-only. https://weverlabs.com/ladder/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "ladder_declaration_prep",
+      "title": "Ladder Declaration Prep",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "listing_id"
+        ],
+        "properties": {
+          "listing_id": {
+            "type": "string",
+            "pattern": "^dir_[a-f0-9]{64}$",
+            "description": "The submission_id from the public Wever directory."
+          },
+          "package": {
+            "type": "boolean",
+            "description": "True buys one full climb for 2.00 USDC instead of the selected step."
+          },
+          "proof_method": {
+            "enum": [
+              "dns_txt",
+              "https_file"
+            ]
+          },
+          "seller_docs": {
+            "type": "array",
+            "maxItems": 128,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "price": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,20})([.][0-9]{1,6})?$"
+                },
+                "side_effect_class": {
+                  "enum": [
+                    "read_only",
+                    "writes",
+                    "money_moving"
+                  ]
+                },
+                "personal_data": {
+                  "type": "boolean"
+                },
+                "retention": {
+                  "enum": [
+                    "none",
+                    "call_only",
+                    "bounded",
+                    "indefinite"
+                  ]
+                },
+                "retention_seconds": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "sharing": {
+                  "enum": [
+                    "none",
+                    "processors",
+                    "third_parties"
+                  ]
+                },
+                "secondary_use": {
+                  "enum": [
+                    "none",
+                    "other_purposes"
+                  ]
+                }
+              }
+            },
+            "description": "Optional structured facts from the seller’s docs, matched by tool name during declaration prep."
+          },
+          "payout_wallet": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "Public Base payout address for priced tools."
+          }
+        }
+      },
+      "description": "Prepare an unsigned routing declaration from live tool schemas and seller documentation. Identify choices the seller must confirm. POST /api/ladder-declaration-prep. 0.50 USDC on Base via x402. Set package:true for one complete climb at 2.00 USDC. Signed Ladder report. Scheduled runs are read-only. https://weverlabs.com/ladder/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "ladder_claim_guide",
+      "title": "Ladder Claim Guide",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "listing_id"
+        ],
+        "properties": {
+          "listing_id": {
+            "type": "string",
+            "pattern": "^dir_[a-f0-9]{64}$",
+            "description": "The submission_id from the public Wever directory."
+          },
+          "package": {
+            "type": "boolean",
+            "description": "True buys one full climb for 2.00 USDC instead of the selected step."
+          },
+          "proof_method": {
+            "enum": [
+              "dns_txt",
+              "https_file"
+            ]
+          },
+          "seller_docs": {
+            "type": "array",
+            "maxItems": 128,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "price": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,20})([.][0-9]{1,6})?$"
+                },
+                "side_effect_class": {
+                  "enum": [
+                    "read_only",
+                    "writes",
+                    "money_moving"
+                  ]
+                },
+                "personal_data": {
+                  "type": "boolean"
+                },
+                "retention": {
+                  "enum": [
+                    "none",
+                    "call_only",
+                    "bounded",
+                    "indefinite"
+                  ]
+                },
+                "retention_seconds": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "sharing": {
+                  "enum": [
+                    "none",
+                    "processors",
+                    "third_parties"
+                  ]
+                },
+                "secondary_use": {
+                  "enum": [
+                    "none",
+                    "other_purposes"
+                  ]
+                }
+              }
+            },
+            "description": "Optional structured facts from the seller’s docs, matched by tool name during declaration prep."
+          },
+          "payout_wallet": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "Public Base payout address for priced tools."
+          }
+        }
+      },
+      "description": "Get the ownership proof steps and lost-response recovery requests for the seller’s agent. POST /api/ladder-claim-guide. 0.25 USDC on Base via x402. Set package:true for one complete climb at 2.00 USDC. Signed Ladder report. Scheduled runs are read-only. https://weverlabs.com/ladder/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "ladder_record_check",
+      "title": "Ladder Record Check",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "listing_id"
+        ],
+        "properties": {
+          "listing_id": {
+            "type": "string",
+            "pattern": "^dir_[a-f0-9]{64}$",
+            "description": "The submission_id from the public Wever directory."
+          },
+          "package": {
+            "type": "boolean",
+            "description": "True buys one full climb for 2.00 USDC instead of the selected step."
+          },
+          "proof_method": {
+            "enum": [
+              "dns_txt",
+              "https_file"
+            ]
+          },
+          "seller_docs": {
+            "type": "array",
+            "maxItems": 128,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "price": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,20})([.][0-9]{1,6})?$"
+                },
+                "side_effect_class": {
+                  "enum": [
+                    "read_only",
+                    "writes",
+                    "money_moving"
+                  ]
+                },
+                "personal_data": {
+                  "type": "boolean"
+                },
+                "retention": {
+                  "enum": [
+                    "none",
+                    "call_only",
+                    "bounded",
+                    "indefinite"
+                  ]
+                },
+                "retention_seconds": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "sharing": {
+                  "enum": [
+                    "none",
+                    "processors",
+                    "third_parties"
+                  ]
+                },
+                "secondary_use": {
+                  "enum": [
+                    "none",
+                    "other_purposes"
+                  ]
+                }
+              }
+            },
+            "description": "Optional structured facts from the seller’s docs, matched by tool name during declaration prep."
+          },
+          "payout_wallet": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "Public Base payout address for priced tools."
+          }
+        }
+      },
+      "description": "Compare the public listing page, directory feed and wever://directory MCP resource for conflicting facts. POST /api/ladder-record-check. 0.10 USDC on Base via x402. Set package:true for one complete climb at 2.00 USDC. Signed Ladder report. Scheduled runs are read-only. https://weverlabs.com/ladder/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
       }
     }
   ]
