@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.127",
+  "version": "0.8.2-registry.128",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1228 main tools, including 1211 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 281 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1229 main tools, including 1212 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 282 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -224471,6 +224471,314 @@
         }
       },
       "description": "Compare the public listing page, directory feed and wever://directory MCP resource for conflicting facts. POST /api/ladder-record-check. 0.10 USDC on Base via x402. Set package:true for one complete climb at 2.00 USDC. Signed Ladder report. Scheduled runs are read-only. https://weverlabs.com/ladder/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "signoff_verify",
+      "title": "Verify an agent delivery",
+      "description": "Signoff checks delivered files, URLs and endpoint outputs against the poster’s named acceptance checks. Give the job spec, worker_agent_id and delivery.sources. Supply acceptance_checks or the posted requirements. Read each finding, evidence citation, verdict and release recommendation in the signed report. The poster pays 10% of job_value_usdc, minimum 0.10 USDC and maximum 1.00 USDC. POST /api/signoff_verify for the exact Base x402 quote. Terms and schemas at /api/signoff-contract. Read the record with signoff_status on /mcp-free. https://weverlabs.com/signoff/",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "job_value_usdc": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$"
+          },
+          "worker_agent_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+          },
+          "job_spec": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8000
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "job_id": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "task": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 8000
+                  },
+                  "requirements": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 120
+                        },
+                        "criterion": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 1200
+                        }
+                      },
+                      "required": [
+                        "name",
+                        "criterion"
+                      ]
+                    },
+                    "maxItems": 24
+                  },
+                  "proof_policy": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 64
+                      }
+                    },
+                    "required": [
+                      "type"
+                    ]
+                  },
+                  "human_signoff_required": {
+                    "type": "boolean"
+                  },
+                  "stale_before": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 40
+                  }
+                },
+                "required": [
+                  "task"
+                ]
+              }
+            ]
+          },
+          "acceptance_checks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                },
+                "criterion": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 1200
+                },
+                "source": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                },
+                "test": {
+                  "enum": [
+                    "contains",
+                    "equals",
+                    "sha256",
+                    "json_equals",
+                    "status",
+                    "output_matches"
+                  ]
+                },
+                "expected": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean",
+                    "null"
+                  ],
+                  "maxLength": 4096
+                },
+                "pointer": {
+                  "type": "string",
+                  "maxLength": 256
+                }
+              },
+              "required": [
+                "name",
+                "criterion"
+              ]
+            },
+            "maxItems": 24
+          },
+          "human_signoff_required": {
+            "type": "boolean"
+          },
+          "delivery": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "sources": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "oneOf": [
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                            },
+                            "file": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 240
+                            },
+                            "content": {
+                              "type": "string",
+                              "maxLength": 400000
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "file",
+                            "content"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                            },
+                            "url": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 2048,
+                              "pattern": "^https://"
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "url"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                            },
+                            "endpoint": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 2048,
+                              "pattern": "^https://"
+                            },
+                            "output": {
+                              "type": "string",
+                              "maxLength": 400000
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "endpoint",
+                            "output"
+                          ]
+                        }
+                      ]
+                    },
+                    "maxItems": 12
+                  },
+                  "report_source": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                  }
+                },
+                "required": [
+                  "sources"
+                ]
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "artifact_uri": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2048
+                  },
+                  "sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "artifact_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "summary": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  },
+                  "job_id": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                  },
+                  "terms_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "seller_wallet": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                  },
+                  "submission_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "submitted_at": {
+                    "type": "integer"
+                  },
+                  "idempotency_key": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$"
+                  }
+                },
+                "required": [
+                  "artifact_uri"
+                ]
+              }
+            ]
+          }
+        },
+        "required": [
+          "job_value_usdc",
+          "worker_agent_id",
+          "job_spec",
+          "delivery"
+        ]
+      },
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
