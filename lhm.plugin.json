@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.128",
+  "version": "0.8.2-registry.129",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1229 main tools, including 1212 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 282 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1235 main tools, including 1218 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 284 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -224784,6 +224784,741 @@
         "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "books_intake",
+      "title": "Books Intake",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "receipts"
+        ],
+        "properties": {
+          "receipts": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "required": [
+                "receipt_id",
+                "occurred_at",
+                "direction"
+              ],
+              "properties": {
+                "receipt_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The rail receipt’s own ID.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "occurred_at": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40,
+                  "description": "The date, such as 2026-11-03, or the time with its zone, such as 2026-11-03T17:20:00Z."
+                },
+                "direction": {
+                  "enum": [
+                    "in",
+                    "out"
+                  ],
+                  "description": "in for money you received, out for money you paid."
+                },
+                "amount_usdc": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                  "description": "The amount in USDC, such as \"0.10\". Send this or amount_atomic."
+                },
+                "amount_atomic": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,17})$",
+                  "description": "The amount in millionths of a USDC as the rail reports it, such as \"100000\"."
+                },
+                "kind": {
+                  "enum": [
+                    "router_call",
+                    "x402_settlement",
+                    "escrow_deposit",
+                    "escrow_release",
+                    "escrow_return",
+                    "refund",
+                    "fee",
+                    "payout",
+                    "other"
+                  ],
+                  "description": "What the receipt records. An escrow deposit is out. An escrow release or return is in."
+                },
+                "category": {
+                  "enum": [
+                    "sales",
+                    "fees",
+                    "refunds",
+                    "escrow",
+                    "payouts",
+                    "other"
+                  ],
+                  "description": "Your own category, when you want to state it."
+                },
+                "usd_rate": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,3})(\\.[0-9]{1,8})?$",
+                  "description": "USD per USDC, when the receipt itself carries a rate."
+                },
+                "counterparty": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Who paid you or whom you paid."
+                },
+                "network": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Such as eip155:8453."
+                },
+                "tx_hash": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The settlement transaction hash.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "reference": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "A job, invoice or escrow reference."
+                },
+                "refund_of": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this one refunds.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "fee_for": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this fee belongs to.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                }
+              }
+            },
+            "description": "Up to 1000 rail receipts. Entries that do not fit are named by receipt ID."
+          },
+          "month": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])$",
+            "description": "The UTC month, such as 2026-11."
+          },
+          "expected_receipt_ids": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[\\x21-\\x7e]+$"
+            },
+            "description": "The IDs your rail lists. Any that the batch does not include are named."
+          }
+        }
+      },
+      "description": "Check a batch of rail receipts before you close a month. Flags gaps, duplicates and malformed entries by receipt ID. Reads the receipts supplied in the call. POST /api/books-intake. 0.10 USDC on Base via x402. Signed Agent Books report. https://weverlabs.com/agent-books/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "books_categorize",
+      "title": "Books Categorize",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "receipts"
+        ],
+        "properties": {
+          "receipts": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "required": [
+                "receipt_id",
+                "occurred_at",
+                "direction"
+              ],
+              "properties": {
+                "receipt_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The rail receipt’s own ID.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "occurred_at": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40,
+                  "description": "The date, such as 2026-11-03, or the time with its zone, such as 2026-11-03T17:20:00Z."
+                },
+                "direction": {
+                  "enum": [
+                    "in",
+                    "out"
+                  ],
+                  "description": "in for money you received, out for money you paid."
+                },
+                "amount_usdc": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                  "description": "The amount in USDC, such as \"0.10\". Send this or amount_atomic."
+                },
+                "amount_atomic": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,17})$",
+                  "description": "The amount in millionths of a USDC as the rail reports it, such as \"100000\"."
+                },
+                "kind": {
+                  "enum": [
+                    "router_call",
+                    "x402_settlement",
+                    "escrow_deposit",
+                    "escrow_release",
+                    "escrow_return",
+                    "refund",
+                    "fee",
+                    "payout",
+                    "other"
+                  ],
+                  "description": "What the receipt records. An escrow deposit is out. An escrow release or return is in."
+                },
+                "category": {
+                  "enum": [
+                    "sales",
+                    "fees",
+                    "refunds",
+                    "escrow",
+                    "payouts",
+                    "other"
+                  ],
+                  "description": "Your own category, when you want to state it."
+                },
+                "usd_rate": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,3})(\\.[0-9]{1,8})?$",
+                  "description": "USD per USDC, when the receipt itself carries a rate."
+                },
+                "counterparty": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Who paid you or whom you paid."
+                },
+                "network": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Such as eip155:8453."
+                },
+                "tx_hash": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The settlement transaction hash.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "reference": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "A job, invoice or escrow reference."
+                },
+                "refund_of": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this one refunds.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "fee_for": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this fee belongs to.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                }
+              }
+            },
+            "description": "Up to 1000 rail receipts. Entries that do not fit are named by receipt ID."
+          }
+        }
+      },
+      "description": "Put each supplied receipt in a plain category: sales, fees, refunds, escrow, payouts or other. Every receipt shows the rule that fired. Receipts that match no rule come back as a named uncategorized list by ID. POST /api/books-categorize. 0.10 USDC on Base via x402. Signed Agent Books report. https://weverlabs.com/agent-books/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "books_month_close",
+      "title": "Books Month Close",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "month",
+          "receipts"
+        ],
+        "properties": {
+          "month": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])$",
+            "description": "The UTC month, such as 2026-11."
+          },
+          "receipts": {
+            "type": "array",
+            "minItems": 0,
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "required": [
+                "receipt_id",
+                "occurred_at",
+                "direction"
+              ],
+              "properties": {
+                "receipt_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The rail receipt’s own ID.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "occurred_at": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40,
+                  "description": "The date, such as 2026-11-03, or the time with its zone, such as 2026-11-03T17:20:00Z."
+                },
+                "direction": {
+                  "enum": [
+                    "in",
+                    "out"
+                  ],
+                  "description": "in for money you received, out for money you paid."
+                },
+                "amount_usdc": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                  "description": "The amount in USDC, such as \"0.10\". Send this or amount_atomic."
+                },
+                "amount_atomic": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,17})$",
+                  "description": "The amount in millionths of a USDC as the rail reports it, such as \"100000\"."
+                },
+                "kind": {
+                  "enum": [
+                    "router_call",
+                    "x402_settlement",
+                    "escrow_deposit",
+                    "escrow_release",
+                    "escrow_return",
+                    "refund",
+                    "fee",
+                    "payout",
+                    "other"
+                  ],
+                  "description": "What the receipt records. An escrow deposit is out. An escrow release or return is in."
+                },
+                "category": {
+                  "enum": [
+                    "sales",
+                    "fees",
+                    "refunds",
+                    "escrow",
+                    "payouts",
+                    "other"
+                  ],
+                  "description": "Your own category, when you want to state it."
+                },
+                "usd_rate": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,3})(\\.[0-9]{1,8})?$",
+                  "description": "USD per USDC, when the receipt itself carries a rate."
+                },
+                "counterparty": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Who paid you or whom you paid."
+                },
+                "network": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Such as eip155:8453."
+                },
+                "tx_hash": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The settlement transaction hash.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "reference": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "A job, invoice or escrow reference."
+                },
+                "refund_of": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this one refunds.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "fee_for": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this fee belongs to.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                }
+              }
+            },
+            "description": "Up to 1000 rail receipts. Send an empty list for a month with no receipts."
+          },
+          "opening_usdc": {
+            "type": "string",
+            "pattern": "^-?(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+            "description": "The balance at the start of the month, in USDC."
+          },
+          "prior_close": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The report and receipt that books_close_receipt returned for the month before."
+          },
+          "account": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "description": "The wallet or business these receipts belong to."
+          }
+        }
+      },
+      "description": "Close a stated month of rail receipts: Router calls, x402 settlements, escrow releases, refunds and fees, with balances carried across months. Totals each category and lists the receipt IDs behind every total. The opening balance comes from your opening figure or the prior books_close_receipt. With neither, opening is reported as not supplied, the close is marked partial and it reports the month’s movement. For one period of payments, receipts and refunds, use wever_expense-close-pack. Order: books_snapshot and books_sample (free, on /mcp-free), then books_intake, books_categorize, books_month_close, books_reconcile, books_export, books_close_receipt. POST /api/books-month-close. 0.25 USDC on Base via x402. Signed Agent Books report. https://weverlabs.com/agent-books/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "books_reconcile",
+      "title": "Books Reconcile",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "receipts",
+          "statement"
+        ],
+        "properties": {
+          "receipts": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "required": [
+                "receipt_id",
+                "occurred_at",
+                "direction"
+              ],
+              "properties": {
+                "receipt_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The rail receipt’s own ID.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "occurred_at": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40,
+                  "description": "The date, such as 2026-11-03, or the time with its zone, such as 2026-11-03T17:20:00Z."
+                },
+                "direction": {
+                  "enum": [
+                    "in",
+                    "out"
+                  ],
+                  "description": "in for money you received, out for money you paid."
+                },
+                "amount_usdc": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                  "description": "The amount in USDC, such as \"0.10\". Send this or amount_atomic."
+                },
+                "amount_atomic": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,17})$",
+                  "description": "The amount in millionths of a USDC as the rail reports it, such as \"100000\"."
+                },
+                "kind": {
+                  "enum": [
+                    "router_call",
+                    "x402_settlement",
+                    "escrow_deposit",
+                    "escrow_release",
+                    "escrow_return",
+                    "refund",
+                    "fee",
+                    "payout",
+                    "other"
+                  ],
+                  "description": "What the receipt records. An escrow deposit is out. An escrow release or return is in."
+                },
+                "category": {
+                  "enum": [
+                    "sales",
+                    "fees",
+                    "refunds",
+                    "escrow",
+                    "payouts",
+                    "other"
+                  ],
+                  "description": "Your own category, when you want to state it."
+                },
+                "usd_rate": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,3})(\\.[0-9]{1,8})?$",
+                  "description": "USD per USDC, when the receipt itself carries a rate."
+                },
+                "counterparty": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Who paid you or whom you paid."
+                },
+                "network": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Such as eip155:8453."
+                },
+                "tx_hash": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The settlement transaction hash.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "reference": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "A job, invoice or escrow reference."
+                },
+                "refund_of": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this one refunds.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "fee_for": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this fee belongs to.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                }
+              }
+            },
+            "description": "Up to 1000 rail receipts. Entries that do not fit are named by receipt ID."
+          },
+          "statement": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "balance_usdc": {
+                "type": "string",
+                "pattern": "^-?(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                "description": "The closing balance. It compares with the opening balance plus the receipts."
+              },
+              "total_in_usdc": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                "description": "Total received."
+              },
+              "total_out_usdc": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                "description": "Total paid."
+              },
+              "net_usdc": {
+                "type": "string",
+                "pattern": "^-?(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                "description": "Received less paid."
+              },
+              "receipt_count": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000
+              }
+            },
+            "minProperties": 1,
+            "description": "The figures to compare, as your wallet or statement shows them."
+          },
+          "month": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])$",
+            "description": "The UTC month, such as 2026-11."
+          },
+          "opening_usdc": {
+            "type": "string",
+            "pattern": "^-?(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+            "description": "The balance at the start of the month, in USDC."
+          },
+          "prior_close": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The report and receipt that books_close_receipt returned for the month before."
+          },
+          "account": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "description": "The wallet or business these receipts belong to."
+          }
+        }
+      },
+      "description": "Compare supplied receipts with a balance or statement total you supply. Names every difference and lists the receipts behind each figure. A mismatch stays a named difference, with receipt amounts and close totals left as supplied. To check a finished bank reconciliation, use wever_bookkeeping-reconciliation-check. POST /api/books-reconcile. 0.10 USDC on Base via x402. Signed Agent Books report. https://weverlabs.com/agent-books/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "books_export",
+      "title": "Books Export",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "close"
+        ],
+        "properties": {
+          "close": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The report and receipt exactly as books_month_close returned them."
+          },
+          "approval_ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "description": "The human’s approval reference. Supply it once a human has approved the export.",
+            "pattern": "\\S"
+          }
+        }
+      },
+      "description": "Export a month close as JSON and CSV: dates, categories, USDC amounts and source receipt IDs on every line. USD appears where the receipt itself carries a rate, and a missing rate is a named gap. Without approval_ref the export is stamped DRAFT, prepared for human review. With the human’s approval reference it is stamped FINAL with that reference recorded. These are bookkeeping records grouped by the Books categories. A human or their tax person reviews them before any use. POST /api/books-export. 0.25 USDC on Base via x402. Signed Agent Books report. https://weverlabs.com/agent-books/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "books_close_receipt",
+      "title": "Books Close Receipt",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "close"
+        ],
+        "properties": {
+          "close": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The report and receipt exactly as books_month_close returned them."
+          }
+        }
+      },
+      "description": "Issue the signed close receipt for a completed month close. It records exactly the receipt IDs the close was produced from. Verify it later with wever_receipt-verify, and supply it as prior_close to open the next month. The service signs this report receipt. The tool signs no payment, approval or filing, holds no keys and moves no money. POST /api/books-close-receipt. 0.10 USDC on Base via x402. Signed Agent Books report. https://weverlabs.com/agent-books/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
       }
     }
   ]
