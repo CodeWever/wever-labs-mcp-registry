@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.131",
+  "version": "0.8.2-registry.132",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1241 main tools, including 1224 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 287 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1245 main tools, including 1228 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 290 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -225937,6 +225937,573 @@
         "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "taxprep_categorize",
+      "title": "Map records to return lines",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "profile"
+        ],
+        "properties": {
+          "profile": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "entity",
+              "tax_year",
+              "state"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S",
+                "description": "A name or label for this principal."
+              },
+              "entity": {
+                "enum": [
+                  "sole_proprietor",
+                  "s_corp",
+                  "partnership",
+                  "individual"
+                ],
+                "description": "The principal’s tax shape."
+              },
+              "tax_year": {
+                "type": "integer",
+                "minimum": 2000,
+                "maximum": 2100,
+                "description": "The calendar year to prepare. 2026 is open."
+              },
+              "state": {
+                "type": "string",
+                "pattern": "^(none|[A-Z]{2})$",
+                "description": "The state the principal files in, as its two-letter code, or none. CA has mapped lines."
+              },
+              "registered_as": {
+                "enum": [
+                  "llc",
+                  "lp",
+                  "llp",
+                  null
+                ],
+                "description": "State this when the business is an LLC, LP or LLP."
+              },
+              "first_year": {
+                "type": "boolean",
+                "description": "True in an S corporation’s first taxable year."
+              },
+              "owners": {
+                "type": "array",
+                "maxItems": 100,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "name"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "maxLength": 120,
+                      "pattern": "\\S",
+                      "description": "The owner’s name or label."
+                    },
+                    "share_percent": {
+                      "type": "string",
+                      "pattern": "^(100(\\.0{1,4})?|[1-9]?[0-9](\\.[0-9]{1,4})?)$",
+                      "description": "The owner’s share, such as \"50\" or \"33.3333\"."
+                    },
+                    "state": {
+                      "type": "string",
+                      "pattern": "^(none|[A-Z]{2})$",
+                      "description": "The state this owner files in, when it differs."
+                    },
+                    "accounts": {
+                      "type": "array",
+                      "maxItems": 10,
+                      "items": {
+                        "type": "string",
+                        "maxLength": 120,
+                        "pattern": "\\S"
+                      },
+                      "description": "Wallets or names the owner is paid at. Payouts to them count as paid to this owner."
+                    },
+                    "owner_id": {
+                      "type": "string",
+                      "maxLength": 20,
+                      "description": "Added by the service."
+                    }
+                  }
+                },
+                "description": "The shareholders or partners with their shares. A sole proprietor or individual can list one person with accounts."
+              },
+              "shape": {
+                "type": "string",
+                "maxLength": 40,
+                "description": "Added by the service."
+              },
+              "state_lines": {
+                "type": "string",
+                "maxLength": 20,
+                "description": "Added by the service."
+              }
+            },
+            "description": "The principal, as you gave it to taxprep_intake or as any report returned it."
+          },
+          "books_exports": {
+            "type": "array",
+            "maxItems": 48,
+            "items": {
+              "type": "object",
+              "required": [
+                "report",
+                "receipt"
+              ],
+              "properties": {
+                "report": {
+                  "type": "object"
+                },
+                "receipt": {
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Each report and receipt exactly as books_export returned them, one for each month and account."
+          },
+          "receipts": {
+            "type": "array",
+            "minItems": 0,
+            "maxItems": 3000,
+            "items": {
+              "type": "object",
+              "required": [
+                "receipt_id",
+                "occurred_at",
+                "direction"
+              ],
+              "properties": {
+                "receipt_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The rail receipt’s own ID.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "occurred_at": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40,
+                  "description": "The date, such as 2026-11-03, or the time with its zone, such as 2026-11-03T17:20:00Z."
+                },
+                "direction": {
+                  "enum": [
+                    "in",
+                    "out"
+                  ],
+                  "description": "in for money you received, out for money you paid."
+                },
+                "amount_usdc": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+                  "description": "The amount in USDC, such as \"0.10\". Send this or amount_atomic."
+                },
+                "amount_atomic": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,17})$",
+                  "description": "The amount in millionths of a USDC as the rail reports it, such as \"100000\"."
+                },
+                "kind": {
+                  "enum": [
+                    "router_call",
+                    "x402_settlement",
+                    "escrow_deposit",
+                    "escrow_release",
+                    "escrow_return",
+                    "refund",
+                    "fee",
+                    "payout",
+                    "other"
+                  ],
+                  "description": "What the receipt records. An escrow deposit is out. An escrow release or return is in."
+                },
+                "category": {
+                  "enum": [
+                    "sales",
+                    "fees",
+                    "refunds",
+                    "escrow",
+                    "payouts",
+                    "other"
+                  ],
+                  "description": "Your own category, when you want to state it."
+                },
+                "usd_rate": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,3})(\\.[0-9]{1,8})?$",
+                  "description": "USD per USDC, when the receipt itself carries a rate."
+                },
+                "counterparty": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "Who paid you or whom you paid."
+                },
+                "tx_hash": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The settlement transaction hash.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "reference": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "description": "A job, invoice or escrow reference."
+                },
+                "refund_of": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this one refunds.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "fee_for": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "The receipt this fee belongs to.",
+                  "pattern": "^[\\x21-\\x7e]+$"
+                }
+              }
+            },
+            "description": "Rail receipts, up to 3000 in one call with the exports. Rows that do not fit are named."
+          },
+          "usd_rate": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,3})(\\.[0-9]{1,8})?$",
+            "description": "USD per USDC for receipts that carry no rate, such as \"1.0000\"."
+          },
+          "placements": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "purpose"
+              ],
+              "properties": {
+                "receipt_ids": {
+                  "type": "array",
+                  "maxItems": 3000,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 128,
+                    "pattern": "^[\\x21-\\x7e]+$"
+                  },
+                  "minItems": 1
+                },
+                "counterparty": {
+                  "type": "string",
+                  "maxLength": 120,
+                  "pattern": "\\S",
+                  "description": "Applies to every receipt with this counterparty."
+                },
+                "purpose": {
+                  "enum": [
+                    "gross_receipts",
+                    "other_income",
+                    "returns_and_allowances",
+                    "cost_of_goods_sold",
+                    "advertising",
+                    "commissions_and_fees",
+                    "contract_labor",
+                    "insurance",
+                    "interest",
+                    "legal_and_professional",
+                    "office_expense",
+                    "equipment_rent",
+                    "property_rent",
+                    "repairs",
+                    "supplies",
+                    "taxes_and_licenses",
+                    "travel",
+                    "utilities",
+                    "wages",
+                    "officer_compensation",
+                    "guaranteed_payments",
+                    "software_and_data",
+                    "other_expense",
+                    "owner_distribution",
+                    "owner_contribution",
+                    "own_transfer",
+                    "income_tax_payment"
+                  ]
+                }
+              }
+            },
+            "description": "What receipts were for, by receipt ID or by counterparty. An ID comes first when both match."
+          }
+        }
+      },
+      "description": "Map a year of Books exports or rail receipts into the lines of the principal’s 2026 returns: Schedule C, Form 1120-S or Form 1065 with each Schedule K-1, Form 1040, and California Forms 540, 100S and 565. Every line lists its source receipt IDs. A receipt with no stated purpose is named and stays off the lines until you place it. Open the profile with taxprep_intake and see the mapping with taxprep_sample, both free on /mcp-free. POST /api/taxprep-categorize. 0.10 USDC on Base via x402. Signed Agent Tax Prep report. https://weverlabs.com/agent-tax-prep/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "taxprep_estimates",
+      "title": "Track estimated payments",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "categorized"
+        ],
+        "properties": {
+          "categorized": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The report and receipt exactly as taxprep_categorize returned them."
+          },
+          "figures": {
+            "type": "array",
+            "maxItems": 201,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "schedule_id"
+              ],
+              "properties": {
+                "schedule_id": {
+                  "type": "string",
+                  "maxLength": 128,
+                  "pattern": "^[\\x21-\\x7e]+$",
+                  "description": "A schedule from taxprep_intake, such as us-1040-es."
+                },
+                "annual_tax_usd": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,2})?$",
+                  "description": "The principal’s expected tax for the year."
+                },
+                "percent_of_net": {
+                  "type": "string",
+                  "pattern": "^(100(\\.0{1,4})?|[1-9]?[0-9](\\.[0-9]{1,4})?)$",
+                  "description": "Or the principal’s percentage of net income."
+                }
+              },
+              "minProperties": 2,
+              "maxProperties": 2
+            },
+            "description": "The principal’s own figure for each schedule. Give annual_tax_usd or percent_of_net."
+          },
+          "payments": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "installment_id",
+                "amount_usd",
+                "paid_on"
+              ],
+              "properties": {
+                "installment_id": {
+                  "type": "string",
+                  "maxLength": 128,
+                  "pattern": "^[\\x21-\\x7e]+$",
+                  "description": "The payment from the schedule, such as us-1040-es:1."
+                },
+                "amount_usd": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,2})?$",
+                  "description": "The amount paid."
+                },
+                "paid_on": {
+                  "type": "string",
+                  "pattern": "^20\\d\\d-\\d\\d-\\d\\d$",
+                  "description": "The date paid, such as 2026-04-15."
+                },
+                "reference": {
+                  "type": "string",
+                  "maxLength": 120,
+                  "pattern": "\\S",
+                  "description": "The confirmation number."
+                }
+              }
+            },
+            "description": "Payments made since the prior report."
+          },
+          "prior": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The last taxprep_estimates report and receipt for this principal. Its payments and figures carry forward."
+          }
+        }
+      },
+      "description": "Build the estimated-payment schedule from the categorized report: each due date by jurisdiction, the net income behind it and the amount, using the annual tax or percentage the principal states. Record payments as they are made by sending the last report back as prior. Each one shows as paid, part paid or unpaid. To check payments against a filed return, use wever_tax-estimate-check. POST /api/taxprep-estimates. 0.10 USDC on Base via x402. Signed Agent Tax Prep report. https://weverlabs.com/agent-tax-prep/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "taxprep_package",
+      "title": "Assemble a return package",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "categorized",
+          "estimates"
+        ],
+        "properties": {
+          "categorized": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The report and receipt exactly as taxprep_categorize returned them."
+          },
+          "estimates": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The report and receipt exactly as taxprep_estimates returned them."
+          },
+          "documents": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "on_file": {
+                "type": "array",
+                "maxItems": 60,
+                "items": {
+                  "type": "string",
+                  "maxLength": 128,
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "description": "Document IDs from the list that the principal has."
+              },
+              "not_applicable": {
+                "type": "array",
+                "maxItems": 60,
+                "items": {
+                  "type": "string",
+                  "maxLength": 128,
+                  "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "description": "Document IDs that do not apply."
+              }
+            },
+            "description": "What the principal has already gathered."
+          },
+          "approval_ref": {
+            "type": "string",
+            "maxLength": 200,
+            "pattern": "\\S",
+            "description": "The principal’s approval reference. Supply it once the principal has approved the package."
+          }
+        }
+      },
+      "description": "Assemble the return package from the categorized and estimates reports: every form with its lines and receipt IDs, the forms map, the payment record, the deadline calendar and the missing-document list. Without approval_ref it is stamped DRAFT, prepared for human review. With the principal’s approval reference it is stamped FINAL. Signing and filing stay with the principal, or with an agent whose mandate covers filing. POST /api/taxprep-package. 0.25 USDC on Base via x402. Signed Agent Tax Prep report. https://weverlabs.com/agent-tax-prep/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "taxprep_close_receipt",
+      "title": "Close a return package",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "package"
+        ],
+        "properties": {
+          "package": {
+            "type": "object",
+            "required": [
+              "report",
+              "receipt"
+            ],
+            "properties": {
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "description": "The FINAL report and receipt exactly as taxprep_package returned them."
+          }
+        }
+      },
+      "description": "Issue the closing receipt for a FINAL package: each amount by form and line, the approval reference, the payments recorded, the return due dates and what is still open. The principal or its filing agent carries it into filing. Verify it later with wever_receipt-verify. POST /api/taxprep-close-receipt. 0.10 USDC on Base via x402. Signed Agent Tax Prep report. https://weverlabs.com/agent-tax-prep/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
       }
     }
   ]
