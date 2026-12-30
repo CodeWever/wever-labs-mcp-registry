@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.130",
+  "version": "0.8.2-registry.131",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1238 main tools, including 1221 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 285 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1241 main tools, including 1224 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 287 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -225704,6 +225704,238 @@
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "launch_plan",
+      "title": "Create a launch plan",
+      "description": "Launch a business for your human in a fixed order: identity approval, a Bridge adapter for the website, a directory listing, Ladder steps, first receipts in Agent Books and a Signoff check. The first call is free and returns the plan, its total and the budget message for the principal’s wallet to sign. Call again with the ticket and approval to pay 0.50 USDC on Base and receive plan_id, a read token and the signed plan. Outline it first with launch_intake on /mcp-free. POST /api/launch-plan for the exact Base x402 quote. Steps, inputs and approval messages at /api/launch-contract. https://weverlabs.com/agent-launch-kit/",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "goal",
+          "business",
+          "principal_address",
+          "cap_atomic",
+          "payer_address"
+        ],
+        "properties": {
+          "goal": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500,
+            "pattern": "\\S",
+            "description": "What this launch should achieve."
+          },
+          "business": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000,
+            "pattern": "\\S",
+            "description": "One paragraph about the business."
+          },
+          "principal_address": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "The Base wallet of the human this business is for. It signs the approvals and is a different wallet from the one that pays."
+          },
+          "cap_atomic": {
+            "type": "string",
+            "pattern": "^[1-9][0-9]{0,11}$",
+            "description": "The most this launch may spend, in millionths of a USDC, such as \"6000000\" for 6.00 USDC."
+          },
+          "website": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "^https://[A-Za-z0-9.-]+\\.[A-Za-z]{2,63}(?:/[^\\s#]*)?$",
+            "description": "The business’s public HTTPS site. Bridge, the listing and Ladder steps use it."
+          },
+          "mcp_url": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "^https://[A-Za-z0-9.-]+\\.[A-Za-z]{2,63}(?:/[^\\s#]*)?$",
+            "description": "The business’s public HTTPS MCP endpoint. The Ladder steps use it."
+          },
+          "defer": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "books",
+                "signoff"
+              ]
+            },
+            "description": "Name books when there are no receipts to categorize, or signoff when there is no delivery to check. The plan records those steps as deferred and leaves out their cost."
+          },
+          "payer_address": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "The Base wallet that pays for this plan and every step in it."
+          },
+          "agent_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_:.@-]{1,128}$",
+            "description": "The business’s own agent identifier, when it has one."
+          },
+          "ticket": {
+            "type": "string",
+            "maxLength": 2048,
+            "description": "The ticket from the first call. Send it back with the same inputs and the approval."
+          },
+          "approval": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "decision",
+              "expires_at",
+              "signature"
+            ],
+            "properties": {
+              "decision": {
+                "enum": [
+                  "approve",
+                  "decline"
+                ]
+              },
+              "expires_at": {
+                "type": "string",
+                "pattern": "^20\\d\\d-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\dZ$",
+                "description": "The expiry in the signed message, at most 24 hours away."
+              },
+              "signature": {
+                "type": "string",
+                "pattern": "^0x[0-9a-fA-F]{130}$",
+                "description": "The principal wallet’s personal_sign signature of the exact message."
+              }
+            },
+            "description": "The principal’s signed decision. A call without one returns the exact message to sign."
+          }
+        }
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "launch_step",
+      "title": "Run one launch step",
+      "description": "Run one named step of a launch plan. The answer names what the step waits for: the principal’s approval message, a choice for the owner, or the department’s exact request and quote. The launch fee, 0.10 USDC on Base, settles when the step ends done, and the department settles its own quoted price from the same payer wallet. Returns the department’s full result with a signed step receipt. Send the same request and payments again to finish an interrupted step. Read progress with launch_status on /mcp-free. POST /api/launch-step for the exact Base x402 quote. Steps, inputs and approval messages at /api/launch-contract. https://weverlabs.com/agent-launch-kit/",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "plan_id",
+          "step_id"
+        ],
+        "properties": {
+          "plan_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "The plan_id from launch_plan."
+          },
+          "step_id": {
+            "enum": [
+              "identity",
+              "bridge_scan",
+              "bridge_adapter_build",
+              "bridge_verify",
+              "listing",
+              "ladder_endpoint_probe",
+              "ladder_endpoint_watch",
+              "ladder_claim_guide",
+              "ladder_declaration_prep",
+              "books_intake",
+              "books_categorize",
+              "signoff_verify",
+              "monitoring"
+            ],
+            "description": "The one step to run. Steps run in this order."
+          },
+          "arguments": {
+            "type": "object",
+            "maxProperties": 16,
+            "description": "That step’s own inputs, listed under steps at /api/launch-contract and in launch_intake."
+          },
+          "approval": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "decision",
+              "expires_at",
+              "signature"
+            ],
+            "properties": {
+              "decision": {
+                "enum": [
+                  "approve",
+                  "decline"
+                ]
+              },
+              "expires_at": {
+                "type": "string",
+                "pattern": "^20\\d\\d-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\dZ$",
+                "description": "The expiry in the signed message, at most 24 hours away."
+              },
+              "signature": {
+                "type": "string",
+                "pattern": "^0x[0-9a-fA-F]{130}$",
+                "description": "The principal wallet’s personal_sign signature of the exact message."
+              }
+            },
+            "description": "The principal’s signed decision. A call without one returns the exact message to sign."
+          },
+          "department_payment_signature": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 16384,
+            "description": "The x402 Payment-Signature for the department request this tool quoted, from the plan’s payer wallet."
+          },
+          "read_token": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "The read token that launch_plan returned."
+          }
+        }
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "launch_record",
+      "title": "Close a launch",
+      "description": "Close a launch plan and get one signed record: each step’s final state and receipt digest, the total spent and the cap. 0.10 USDC on Base, reserved when the plan was created. Steps that never ran are listed as not_run with the reason. POST /api/launch-record for the exact Base x402 quote. Steps, inputs and approval messages at /api/launch-contract. https://weverlabs.com/agent-launch-kit/",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "plan_id"
+        ],
+        "properties": {
+          "plan_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "The plan_id from launch_plan."
+          },
+          "read_token": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "The read token that launch_plan returned."
+          }
+        }
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
         "openWorldHint": true
       }
     }
