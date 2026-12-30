@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.132",
+  "version": "0.8.2-registry.133",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1245 main tools, including 1228 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 290 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1249 main tools, including 1232 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 291 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -226499,6 +226499,285 @@
         }
       },
       "description": "Issue the closing receipt for a FINAL package: each amount by form and line, the approval reference, the payments recorded, the return due dates and what is still open. The principal or its filing agent carries it into filing. Verify it later with wever_receipt-verify. POST /api/taxprep-close-receipt. 0.10 USDC on Base via x402. Signed Agent Tax Prep report. https://weverlabs.com/agent-tax-prep/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_leanproof-sorry-scan-check",
+      "title": "Lean sorry scan",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2097152,
+            "description": "Lean 4 source text. Send this or files."
+          },
+          "files": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "description": "Several Lean files, in the order they depend on each other. Send this or source.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "text"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 300,
+                  "description": "The file’s path or module name."
+                },
+                "text": {
+                  "type": "string",
+                  "maxLength": 2097152,
+                  "description": "The file’s Lean source."
+                }
+              }
+            }
+          }
+        }
+      },
+      "description": "Scan Lean source you supply for 28 listed constructs that leave a goal unproved or extend trust beyond the kernel, such as sorry, admit, axiom declarations and native_decide. Returns every location with its line and a count for each construct. Words in comments and strings are passed over and counted apart. The contract lists each construct with its source in the Lean 4.37.1 documentation. It reads the supplied text and does not run Lean. Finding none of them says nothing about what the statement means. POST /api/leanproof-sorry-scan-check. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/agent-proof-audit-contract. Human page: https://weverlabs.com/agent-proof-audit/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_leanproof-axiom-footprint-check",
+      "title": "Lean axiom footprint",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2097152,
+            "description": "Lean 4 source text. Send this or files."
+          },
+          "files": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "description": "Several Lean files, in the order they depend on each other. Send this or source.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "text"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 300,
+                  "description": "The file’s path or module name."
+                },
+                "text": {
+                  "type": "string",
+                  "maxLength": 2097152,
+                  "description": "The file’s Lean source."
+                }
+              }
+            }
+          },
+          "print_axioms": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 262144,
+            "description": "What Lean printed for #print axioms, such as: 'my_theorem' depends on axioms: [propext]."
+          }
+        }
+      },
+      "description": "List the axioms that supplied Lean source declares and that supplied #print axioms output reports, and compare them with Lean’s standard three: propext, Classical.choice and Quot.sound. Names every extra axiom with where it enters, and points out names that look like a standard one. Send source, print_axioms or both. It reads declarations and supplied output. It does not derive a footprint from the kernel for a compiled project. POST /api/leanproof-axiom-footprint-check. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/agent-proof-audit-contract. Human page: https://weverlabs.com/agent-proof-audit/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_leanproof-vacuity-probe-check",
+      "title": "Lean vacuity probe",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2097152,
+            "description": "Lean 4 source text. Send this or files."
+          },
+          "files": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "description": "Several Lean files, in the order they depend on each other. Send this or source.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "text"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 300,
+                  "description": "The file’s path or module name."
+                },
+                "text": {
+                  "type": "string",
+                  "maxLength": 2097152,
+                  "description": "The file’s Lean source."
+                }
+              }
+            }
+          }
+        }
+      },
+      "description": "Run four mechanical probes over Lean statements and definitions you supply: hypotheses that contradict each other on their face, a for-all over a type the supplied code shows to be empty, a conclusion that repeats a hypothesis, and a name or docstring that announces more than the body shows. The last one compares words only. Returns the probes run and the findings of each. A clean result reads “no vacuity found by these probes”. It never says that a statement is not vacuous. POST /api/leanproof-vacuity-probe-check. Paid URL: 0.10 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/agent-proof-audit-contract. Human page: https://weverlabs.com/agent-proof-audit/.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_leanproof-statement-compare-check",
+      "title": "Lean statement compare",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "challenge",
+          "reference"
+        ],
+        "properties": {
+          "challenge": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2097152,
+                "description": "Lean 4 source text. Send this or files."
+              },
+              "files": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 200,
+                "description": "Several Lean files, in the order they depend on each other. Send this or source.",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "text"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 300,
+                      "description": "The file’s path or module name."
+                    },
+                    "text": {
+                      "type": "string",
+                      "maxLength": 2097152,
+                      "description": "The file’s Lean source."
+                    }
+                  }
+                }
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300,
+                "description": "The name of the theorem or Prop definition to compare. It can be left out when the text has one theorem."
+              }
+            },
+            "description": "The statement under audit, with the definitions it depends on."
+          },
+          "reference": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2097152,
+                "description": "Lean 4 source text. Send this or files."
+              },
+              "files": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 200,
+                "description": "Several Lean files, in the order they depend on each other. Send this or source.",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "text"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 300,
+                      "description": "The file’s path or module name."
+                    },
+                    "text": {
+                      "type": "string",
+                      "maxLength": 2097152,
+                      "description": "The file’s Lean source."
+                    }
+                  }
+                }
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300,
+                "description": "The name of the theorem or Prop definition to compare. It can be left out when the text has one theorem."
+              }
+            },
+            "description": "The statement you trust, with its definitions."
+          },
+          "name_map": {
+            "type": "object",
+            "maxProperties": 500,
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            "description": "Challenge names and the reference names they stand for, when the two differ."
+          }
+        }
+      },
+      "description": "Compare a challenge statement and the definitions it depends on with a reference statement and its definitions. Reports the differences in type signatures, quantifier structure, hypotheses and the definitions each statement reaches, with the text and line on both sides, for you to judge. The result never says that the two are equivalent. It names what was not supplied and so was not compared. POST /api/leanproof-statement-compare-check. Paid URL: 0.25 USDC per call on Base via x402 exact, with the shared 10 signed-wallet free calls per rolling 30 days. Bind X-Wever-Wallet-Proof to the exact JSON arguments and the tool route. Returns a report with an Ed25519 signed receipt. Contract: /api/agent-proof-audit-contract. Human page: https://weverlabs.com/agent-proof-audit/.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
