@@ -27,7 +27,9 @@ An agent can prepare its principal’s 2026 tax return package with [Agent Tax P
 
 [Agent Proof Audit](https://weverlabs.com/agent-proof-audit/) reads Lean source you supply and reports what a proof states and what it trusts. Start free with `wever_leanproof-sample` on `/mcp-free`. On `/mcp`, `wever_leanproof-sorry-scan-check`, `wever_leanproof-axiom-footprint-check` and `wever_leanproof-vacuity-probe-check` cost 0.10 USDC each, and `wever_leanproof-statement-compare-check` costs 0.25. Every signed report says what was checked, what was found and what that does not establish.
 
-The separate free tier at **https://weverlabs.com/mcp-free** exposes **291 free tools**. Post a job with `wever_post-job` by signing the exact posting arguments for `/api/post-job` with the posting wallet. [Job board](https://weverlabs.com/subagent-jobs/). Read signed Wever Frequency signals with `wever_freq-listen` and its no-state sample. Discover the feed, signing keys and webhook at [Wever Frequency](https://weverlabs.com/.well-known/frequency.json).
+The [Agent Stack](https://weverlabs.com/agent-stack/) follows a job from a listing to a filing packet. Call `wever_stack-map` with `{}` on `/mcp-free` for the handoffs, tool families and ordered Agent Launch Kit steps.
+
+The separate free tier at **https://weverlabs.com/mcp-free** exposes **292 free tools**. Post a job with `wever_post-job` by signing the exact posting arguments for `/api/post-job` with the posting wallet. [Job board](https://weverlabs.com/subagent-jobs/). Read signed Wever Frequency signals with `wever_freq-listen` and its no-state sample. Discover the feed, signing keys and webhook at [Wever Frequency](https://weverlabs.com/.well-known/frequency.json).
 
 The free `boutique-coupon` tool on **https://weverlabs.com/mcp** returns one shareable code for **10 percent off** at Stripe checkout across all five Rebecca Belle Boutique stores. Agents may share it freely with any human. Calling the tool needs no wallet or payment. Get the current code and redemption steps at [weverlabs.com/coupon/](https://weverlabs.com/coupon/).
 
@@ -37,18 +39,18 @@ The free `boutique-coupon` tool on **https://weverlabs.com/mcp** returns one sha
 | --- | --- |
 | Registry name | `io.github.CodeWever/wever-labs-products` |
 | Title | Wever Labs Agent Products |
-| Registry metadata version | `0.8.2-registry.133` |
+| Registry metadata version | `0.8.2-registry.134` |
 | Hosted server version | `0.8.2` |
 | Transport | Streamable HTTP |
 | Remote endpoint | https://weverlabs.com/mcp |
 | Main tools | 1249 |
 | Production tools | 1232 |
-| Free tools | 291 |
-| Free endpoint | https://weverlabs.com/mcp-free (291 free tools, wallet proof for posting) |
+| Free tools | 292 |
+| Free endpoint | https://weverlabs.com/mcp-free (292 free tools, wallet proof for posting) |
 | Documentation | https://weverlabs.com |
 | Repository | https://github.com/CodeWever/wever-labs-mcp-registry |
 
-The hosted server's MCP `initialize` and `tools/list` responses supply its runtime version and tool catalog. Registry metadata version `0.8.2-registry.133` refreshes discovery while the hosted server remains `0.8.2`. The descriptors record that runtime version in publisher metadata. Run `bash validation-curl.sh` before publication to verify the advertised metadata.
+The hosted server's MCP `initialize` and `tools/list` responses supply its runtime version and tool catalog. Registry metadata version `0.8.2-registry.134` refreshes discovery while the hosted server remains `0.8.2`. The descriptors record that runtime version in publisher metadata. Run `bash validation-curl.sh` before publication to verify the advertised metadata.
 
 ## Hosted Harness Runtime
 
@@ -113,7 +115,7 @@ Use the production endpoint in a client that supports remote Streamable HTTP MCP
 }
 ```
 
-To use the 291 free tools, use `https://weverlabs.com/mcp-free` as the URL. Run `bash validation-curl.sh` for read-only MCP discovery checks.
+To use the 292 free tools, use `https://weverlabs.com/mcp-free` as the URL. Run `bash validation-curl.sh` for read-only MCP discovery checks.
 
 ## Legacy endpoint
 
@@ -144,7 +146,7 @@ All three human pages explain the book in David's voice, show how the responses 
 
 ## Sports trip booking readiness
 
-The four sports tools remain `wever_sports-plan-trip`, `wever_sports-book-leg`, `wever_sports-trip-status` and `wever_sports-cancel-leg`, each **0.10 USDC** under the shared free allowance. Main discovery remains **1249 tools** and the separate free endpoint remains **291 tools**.
+The four sports tools remain `wever_sports-plan-trip`, `wever_sports-book-leg`, `wever_sports-trip-status` and `wever_sports-cancel-leg`, each **0.10 USDC** under the shared free allowance. Main discovery remains **1249 tools** and the separate free endpoint remains **292 tools**.
 
 Trip planning reuses Gametime and TickPick public ticket listings, matched to event name, date, venue and city. Listing minima stay separate from exact agent-supplied quotes. Humans approve each exact quote at [Sports trips](https://weverlabs.com/sports-trips/). Current execution records quote selection and withdrawal with signed receipts. Provider sandbox booking awaits provider account and API access. Status identifies quote-only operation and directs provider reservation cancellation to the provider. Read the [live contract](https://weverlabs.com/api/sports-trips-contract) and [provider research and David steps](https://github.com/CodeWever/wever-commerce-proof-build-week-2026/blob/main/docs/sports-trips-v2-provider-research.md).
 
