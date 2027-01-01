@@ -25,7 +25,7 @@ SITE_PATHS = ('/agents.json', '/llms.txt', '/.well-known/mcp.json',
 MAX_BYTES = 2 * 1024 * 1024
 OPENAPI_MAX_BYTES = 5 * 1024 * 1024
 MAX_PAGES = 20
-MAX_TOOLS = 1249
+MAX_TOOLS = 1250
 MAX_NON_MAIN_TOOLS = 1000
 
 
@@ -246,9 +246,26 @@ def check_current_registry(files, tools, free_count, priced_count, checks, label
     expected = re.findall(r'^\s*expected_count=(\d+)$', files['validation-curl.sh'], re.MULTILINE)
     checks.equal([int(value) for value in expected], [total, free_count], f'{label}/validation-curl.sh:counts')
 
+def declaration_document(document):
+    # harness-discovery injects the live public board at the top level.
+    # Never remove any declaration, including similarly named nested extensions.
+    if 'x-wever-job-board' not in document:
+        return document
+    result = document.copy()
+    board = result.pop('x-wever-job-board')
+    require(isinstance(board, dict) and set(board) ==
+            {'open_jobs', 'board_url', 'message', 'jobs', 'recent_completions'} and
+            type(board['open_jobs']) is int and board['open_jobs'] >= 0 and
+            board['board_url'] == ORIGIN + '/subagent-jobs/#open-board' and
+            isinstance(board['message'], str) and isinstance(board['jobs'], list) and
+            isinstance(board['recent_completions'], list), 'openapi.json: invalid live board')
+    return result
+
+
 def check_declared_openapi(document, checks):
+    document = declaration_document(document)
     # Pinned to the exact generated declaration document reviewed with this release.
-    # The application suite validates schemas and all 126 source declarations.
+    # The application suite validates schemas and every source declaration.
     review = json.loads((Path(__file__).parent / 'openapi-review.json').read_text())
     checks.equal(sorted(document['paths']), review['paths'], 'openapi.json:declared_paths')
     encoded = json.dumps(document, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode()
@@ -306,8 +323,12 @@ def check_site(site, tools, checks):
         'free boutique catalog reads': read_names,
         'boutique checkout simulation and acceptance tools': {
             name for name in names if name.startswith('wever_boutique-')} - read_names,
-        'agent purchase tools': {name for name in names if name.startswith('wever_purchase-')},
+        'agent purchase tools': set(names) & {
+            'wever_purchase-create-intent', 'wever_purchase-status',
+            'wever_purchase-execute', 'wever_purchase-dispute'},
     }
+    if 'wever_feedback-submit' in names:
+        groups['free feedback intake tool'] = {'wever_feedback-submit'}
     if 'edge-alert' in names:
         groups['free Edge Alert tool'] = {'edge-alert'}
     if 'boutique-coupon' in names:
@@ -327,12 +348,18 @@ def check_site(site, tools, checks):
                      lambda item: item.get('transport', {}).get('url') == MAIN, 'mcp.json')
     detailed = site['/.well-known/wever-labs-mcp.json']
     for label, data in (('mcp.json', descriptor), ('wever-labs-mcp.json', detailed)):
-        for field in ('toolCount', 'productionToolCount'):
-            checks.equal(data[field], total, f'{label}:{field}')
+        checks.equal(data['toolCount'], total, f'{label}:toolCount')
+        checks.equal(data['productionToolCount'], len(paid_names), f'{label}:productionToolCount')
         checks.equal(data['productCount'], product_count, f'{label}:productCount')
-    checks.counts(detailed['description'], r'MCP access to (\d+) Wever Labs product adapters', product_count, 1, 'wever-labs-mcp.json:product_description')
-    checks.counts(detailed['description'], r'main /mcp endpoint declares (\d+) tools', total, 1, 'wever-labs-mcp.json:main_description')
-    checks.counts(detailed['description'], r'(\d+) priced tools advertise', len(paid_names), 1, 'wever-labs-mcp.json:priced_description')
+    if detailed['description'].startswith('MCP access to the Wever Labs catalog for AI agents'):
+        checks.counts(detailed['description'], r'(\d+) tools on the main /mcp endpoint', total, 1, 'wever-labs-mcp.json:main_description')
+        checks.counts(detailed['description'], r'(\d+) of them priced production tools', len(paid_names), 1, 'wever-labs-mcp.json:priced_description')
+        free = one(site['/.well-known/mcp.json']['servers'], lambda server: server.get('transport', {}).get('url') == FREE, 'free MCP')
+        checks.counts(detailed['description'], r'/mcp-free carrying (\d+) tools', free['toolCount'], 1, 'wever-labs-mcp.json:free_description')
+    else:
+        checks.counts(detailed['description'], r'MCP access to (\d+) Wever Labs product adapters', product_count, 1, 'wever-labs-mcp.json:product_description')
+        checks.counts(detailed['description'], r'main /mcp endpoint declares (\d+) tools', total, 1, 'wever-labs-mcp.json:main_description')
+        checks.counts(detailed['description'], r'(\d+) priced tools advertise', len(paid_names), 1, 'wever-labs-mcp.json:priced_description')
     checks.counts(detailed['availability'], r'main MCP endpoint declares (\d+) tools', total, 1, 'wever-labs-mcp.json:availability_count')
     checks.counts(detailed['availability'], r'Its (\d+) priced tools', len(paid_names), 1, 'wever-labs-mcp.json:availability_priced')
     checks.counts(detailed['dailyBrief']['scope'], r'current (\d+)-tool MCP surface', total, 1, 'wever-labs-mcp.json:brief_main_count')

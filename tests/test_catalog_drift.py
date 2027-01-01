@@ -17,9 +17,9 @@ drift = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(drift)
 
 
-def fixture(total=57, products=29, priced=None, free=6, edge_alert=False, boutique_coupon=False, fair_value=False, mandate_controls=False):
+def fixture(total=57, products=29, priced=None, free=6, edge_alert=False, boutique_coupon=False, fair_value=False, mandate_controls=False, feedback=False):
     """Keep categories distinct while allowing a fully aligned live count change."""
-    priced = total - 10 - int(edge_alert) - int(boutique_coupon) - int(fair_value) - 3 * int(mandate_controls) if priced is None else priced
+    priced = total - 10 - int(edge_alert) - int(boutique_coupon) - int(fair_value) - 3 * int(mandate_controls) - int(feedback) if priced is None else priced
     tools = [{
         'name': f'wever_product-{index}', 'description': f'Tool {index}',
         'inputSchema': {'type': 'object', 'properties': {
@@ -41,6 +41,9 @@ def fixture(total=57, products=29, priced=None, free=6, edge_alert=False, boutiq
         unpriced_names.append('fair-value')
     if mandate_controls:
         unpriced_names.extend(['wever_mandate-status', 'wever_mandate-halt', 'wever_mandate-revoke'])
+    if feedback:
+        tools[priced - 1]['name'] = 'wever_purchase-record-check'
+        unpriced_names.append('wever_feedback-submit')
     for tool, name in zip(tools[priced:], unpriced_names):
         tool['name'] = name
     free_tools = [{**copy.deepcopy(tools[index]), 'name': f'wever_free-{index}'}
@@ -66,7 +69,7 @@ def fixture(total=57, products=29, priced=None, free=6, edge_alert=False, boutiq
         'CURSOR_MARKETPLACE.md': 'Dated observation: 20 tools.\n',
     }
     detailed = {
-        'toolCount': total, 'productionToolCount': total, 'productCount': products,
+        'toolCount': total, 'productionToolCount': priced, 'productCount': products,
         'description': (f'MCP access to {products} Wever Labs product adapters; '
                         f'main /mcp endpoint declares {total} tools; '
                         f'{priced} priced tools advertise terms'),
@@ -98,7 +101,7 @@ def fixture(total=57, products=29, priced=None, free=6, edge_alert=False, boutiq
         '/.well-known/mcp.json': {'servers': [
             {'transport': {'url': drift.FREE}, 'toolCount': free},
             {'transport': {'url': drift.MAIN}, 'toolCount': total,
-             'productionToolCount': total, 'productCount': products}]},
+             'productionToolCount': priced, 'productCount': products}]},
         '/.well-known/wever-labs-mcp.json': detailed,
         '/openapi.json': {
             'x-wever-current-production-discovery': {
@@ -133,6 +136,8 @@ def fixture(total=57, products=29, priced=None, free=6, edge_alert=False, boutiq
         site['/llms.txt'] = site['/llms.txt'].replace('0 demo labels', '1 free fair-value lookup and 0 demo labels')
     if mandate_controls:
         site['/llms.txt'] = site['/llms.txt'].replace('0 demo labels', '3 free mandate controls and 0 demo labels')
+    if feedback:
+        site['/llms.txt'] = site['/llms.txt'].replace('0 demo labels', '1 free feedback intake tool and 0 demo labels')
     return registry, site, tools, free_tools
 
 
@@ -165,6 +170,27 @@ class CompactDescriptionTests(unittest.TestCase):
 
 
 class CatalogAuditTests(unittest.TestCase):
+    def test_only_the_live_board_is_excluded_from_declaration_digest(self):
+        base = {'paths': {'/api/a': {'x-wever-job-board': 'unchanged'}}, 'x-else': 42}
+        board = dict(open_jobs=0, board_url=drift.ORIGIN + '/subagent-jobs/#open-board',
+                     message='', jobs=[], recent_completions=[])
+        live = {**base, 'x-wever-job-board': board}
+        self.assertEqual(drift.declaration_document(base), base)
+        self.assertEqual(drift.declaration_document(live), base)
+        self.assertIn('x-wever-job-board', live)
+        for bad in [None, {}, dict(board, open_jobs=-1), dict(board, paths={})]:
+            with self.assertRaises(drift.DriftError):
+                drift.declaration_document({'x-wever-job-board': bad})
+
+    def test_paid_purchase_record_is_separate_from_four_purchase_tools_and_feedback(self):
+        registry, site, tools, free_tools = fixture(feedback=True)
+        result = drift.audit(registry, site, tools, free_tools)
+        self.assertIn('llms.txt:free feedback intake tool[0]', result['surfaces'])
+        self.assertEqual(result['priced_tools'], 46)
+        site['/llms.txt'] = site['/llms.txt'].replace('4 agent purchase tools', '5 agent purchase tools')
+        with self.assertRaises(drift.DriftError):
+            drift.audit(registry, site, tools, free_tools)
+
     def test_three_free_mandate_controls_have_exact_category_and_counts(self):
         registry, site, tools, free_tools = fixture(83, priced=67, free=16,
             edge_alert=True, boutique_coupon=True, fair_value=True, mandate_controls=True)
@@ -521,8 +547,8 @@ class ProtocolTests(unittest.TestCase):
         with self.assertRaisesRegex(drift.DriftError, 'pagination exceeds'):
             drift.collect_tools(drift.MAIN, endless)
 
-    def test_only_main_accepts_1249_tools_across_pages(self):
-        tools = [dict(self.tools[0], name=f'check-{i}') for i in range(1250)]
+    def test_only_main_accepts_1250_tools_across_pages(self):
+        tools = [dict(self.tools[0], name=f'check-{i}') for i in range(1251)]
 
         def pages(count):
             def request(endpoint, payload):
@@ -532,7 +558,7 @@ class ProtocolTests(unittest.TestCase):
                 return {'jsonrpc': '2.0', 'id': payload['id'], 'result': result}
             return request
 
-        for endpoint, limit in [(drift.MAIN, 1249), (drift.FREE, 1000)]:
+        for endpoint, limit in [(drift.MAIN, 1250), (drift.FREE, 1000)]:
             with self.subTest(endpoint=endpoint):
                 self.assertEqual(drift.collect_tools(endpoint, pages(limit)), tools[:limit])
                 with self.assertRaisesRegex(drift.DriftError, f'expected 1..{limit}'):
