@@ -1,5 +1,5 @@
 {
-  "source_commit": "f972b586a19ee3a13a261c0bb331d3388317c119",
+  "source_commit": "2aba02d806afaef7feeaec2031e9671ff1d456f2",
   "paths": [
     "/api/accessibility-evidence-check",
     "/api/action-threshold-check",
@@ -103,6 +103,7 @@
     "/api/bakery-waste-record-check",
     "/api/bazaar-declaration-check",
     "/api/benchmark-evidence-check",
+    "/api/billpack-prepare",
     "/api/bizverify-capacity-check",
     "/api/bizverify-certification-check",
     "/api/bizverify-founding-check",
@@ -1171,5 +1172,5 @@
     "/api/winery-operator-record-check",
     "/api/winery-racking-record-check"
   ],
-  "sha256": "c5398eaa54698e2bb2e4026de8604a29a5969e0859dcac98523f697563552def"
+  "sha256": "69086d4fcac5aa569f6b381b0df8d84f8db50dcc643106f6f50ec7d45340720d"
 }
