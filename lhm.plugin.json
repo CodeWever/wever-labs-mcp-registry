@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.137",
+  "version": "0.8.2-registry.138",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1252 main tools, including 1235 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 296 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1254 main tools, including 1237 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 297 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -225198,6 +225198,13 @@
                   "maxLength": 128,
                   "description": "The receipt this fee belongs to.",
                   "pattern": "^[\\x21-\\x7e]+$"
+                },
+                "asset": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "description": "Asset identifier on this receipt, such as USDC or a token address. Amounts remain in USDC.",
+                  "pattern": "^[\\x21-\\x7e]+$"
                 }
               }
             },
@@ -225229,6 +225236,16 @@
             "minLength": 1,
             "maxLength": 120,
             "description": "The wallet or business these receipts belong to."
+          },
+          "stated_closing_usdc": {
+            "type": "string",
+            "pattern": "^-?(0|[1-9][0-9]{0,11})(\\.[0-9]{1,6})?$",
+            "description": "Your end-of-month balance in USDC. Books keeps the computed closing and records the stated balance minus the computed balance."
+          },
+          "amends": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "The report_sha256 of the earlier books_month_close for this account and month. Find it in the earlier export under close.report_sha256."
           }
         }
       },
@@ -227362,6 +227379,140 @@
         ]
       },
       "description": "Record stated purposes, owners, fees and refunds by receipt ID in one signed Base USDC review sheet. Keep unanswered questions open. POST /api/receiptnote-prepare. 0.10 USDC on Base via x402 exact per batch. No free allowance. https://weverlabs.com/agent-receipt-notes/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "periodreport_compare",
+      "title": "Compare Books Closes",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "principal_ref": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+          },
+          "account": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "pattern": "\\S"
+          },
+          "network": {
+            "const": "eip155:8453"
+          },
+          "asset": {
+            "const": "USDC"
+          },
+          "period": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}(-Q[1-4])?$",
+            "description": "UTC year or quarter, such as 2026 or 2026-Q4."
+          },
+          "books_exports": {
+            "type": "array",
+            "maxItems": 24,
+            "description": "Original signed books_export pairs with account and both balances. An empty list reports every month missing.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "report": {
+                  "type": "object"
+                },
+                "receipt": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "report",
+                "receipt"
+              ]
+            }
+          }
+        },
+        "required": [
+          "principal_ref",
+          "account",
+          "network",
+          "asset",
+          "period",
+          "books_exports"
+        ]
+      },
+      "description": "Compare one account’s supplied Books closes across a quarter or year. Trace movements, missing months, rates and differences. POST /api/periodreport-compare. 0.10 USDC on Base via x402 exact per period. No free allowance. https://weverlabs.com/agent-principal-statements/",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "periodreport_packet",
+      "title": "Principal Statement",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "principal_ref": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+          },
+          "account": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "pattern": "\\S"
+          },
+          "network": {
+            "const": "eip155:8453"
+          },
+          "asset": {
+            "const": "USDC"
+          },
+          "period": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}(-Q[1-4])?$",
+            "description": "UTC year or quarter, such as 2026 or 2026-Q4."
+          },
+          "books_exports": {
+            "type": "array",
+            "maxItems": 24,
+            "description": "Original signed books_export pairs with account and both balances. An empty list reports every month missing.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "report": {
+                  "type": "object"
+                },
+                "receipt": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "report",
+                "receipt"
+              ]
+            }
+          }
+        },
+        "required": [
+          "principal_ref",
+          "account",
+          "network",
+          "asset",
+          "period",
+          "books_exports"
+        ]
+      },
+      "description": "Present the supplied quarter or year as one signed principal statement with a source index. POST /api/periodreport-packet. 0.10 USDC on Base via x402 exact per period. No free allowance. https://weverlabs.com/agent-principal-statements/",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,

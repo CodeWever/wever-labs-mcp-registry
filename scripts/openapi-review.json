@@ -1,5 +1,5 @@
 {
-  "source_commit": "97d26d9c1fdb99f7bc617f12285f6a71169b1eaa",
+  "source_commit": "7da09546fecb5d9b20d02f9c0c10608bf735c2b9",
   "paths": [
     "/api/accessibility-evidence-check",
     "/api/action-threshold-check",
@@ -804,6 +804,8 @@
     "/api/payment-recovery-check",
     "/api/payout-change-check",
     "/api/payout-readiness-check",
+    "/api/periodreport-compare",
+    "/api/periodreport-packet",
     "/api/pharma-cleanroom-record-check",
     "/api/pharma-equipment-record-check",
     "/api/pharma-facility-record-check",
@@ -1173,5 +1175,5 @@
     "/api/winery-operator-record-check",
     "/api/winery-racking-record-check"
   ],
-  "sha256": "629321363ba30664cfc06b70cfe893c7f948274510c222abdd6dcee865141e2d"
+  "sha256": "ee3b80a2b5ec927bedd5e06aab7b3259cd61a2d4e09cb6420f809d7ed5635a58"
 }
