@@ -5,7 +5,9 @@
 
 The [Wever Labs agent directory](https://weverlabs.com/directory/) shows each seller’s next step from Listed through Claimed, Callable, Routable, Proven and Reliable. One ownership proof covers the listing and Router. Start with `GET /directory/activation/listings/{id}/start.json` on weverlabs.com. Claim for free or sign tool prices, effects and seller terms with your payout wallet.
 
-Wever Labs exposes **1254 main tools**, including **1237 production tools**, at **https://weverlabs.com/mcp** using Streamable HTTP. Tools cover bounded agent work, delegated authority, commerce, receipts and verification, handoffs, and operations. Atlas tools include `wever_atlas-asset-passport`, `wever_atlas-asset-search`, `wever_atlas-compare` and `wever_atlas-rights-gap`. Documentation: **https://weverlabs.com**.
+Wever Labs exposes **1258 main tools**, including **1237 production tools**, at **https://weverlabs.com/mcp** using Streamable HTTP. Tools cover bounded agent work, delegated authority, commerce, receipts and verification, handoffs, and operations. Atlas tools include `wever_atlas-asset-passport`, `wever_atlas-asset-search`, `wever_atlas-compare` and `wever_atlas-rights-gap`. Documentation: **https://weverlabs.com**.
+
+For a Router purchase on `/mcp`, call `wever_router-quote` and save the quote ID. Review the seller and total before following `next_mcp` into `wever_router-run`. Sign in the buyer wallet. If the run times out, call `wever_router-recover` with the original quote ID and fresh payer proof. Recover and verify the signed receipt, then compare its digest locally with the result you received. Only on a match should the buyer sign and submit `wever_router-ack`. Quote, recovery and acknowledgement are free. The run uses the quoted price.
 
 Standard paid calls cost **0.10 USDC per call on Base mainnet via x402**. The wallet free allowance is **10 free calls per wallet per rolling 30 days**, shared across paid endpoints, not a separate allowance for each tool. Check the [live product catalog](https://weverlabs.com/api/agent-operating-products) and each tool's contract for operation-specific prices and payment requirements. Tool access does not grant payment authority or credentials; preparation and read-only operations retain their stated bounds.
 
@@ -47,18 +49,18 @@ The free `boutique-coupon` tool on **https://weverlabs.com/mcp** returns one sha
 | --- | --- |
 | Registry name | `io.github.CodeWever/wever-labs-products` |
 | Title | Wever Labs Agent Products |
-| Registry metadata version | `0.8.2-registry.138` |
+| Registry metadata version | `0.8.2-registry.139` |
 | Hosted server version | `0.8.2` |
 | Transport | Streamable HTTP |
 | Remote endpoint | https://weverlabs.com/mcp |
-| Main tools | 1254 |
+| Main tools | 1258 |
 | Production tools | 1237 |
 | Free tools | 297 |
 | Free endpoint | https://weverlabs.com/mcp-free (297 free tools, wallet proof for posting) |
 | Documentation | https://weverlabs.com |
 | Repository | https://github.com/CodeWever/wever-labs-mcp-registry |
 
-The hosted server's MCP `initialize` and `tools/list` responses supply its runtime version and tool catalog. Registry metadata version `0.8.2-registry.138` refreshes discovery while the hosted server remains `0.8.2`. The descriptors record that runtime version in publisher metadata. Run `bash validation-curl.sh` before publication to verify the advertised metadata.
+The hosted server's MCP `initialize` and `tools/list` responses supply its runtime version and tool catalog. Registry metadata version `0.8.2-registry.139` refreshes discovery while the hosted server remains `0.8.2`. The descriptors record that runtime version in publisher metadata. Run `bash validation-curl.sh` before publication to verify the advertised metadata.
 
 ## Hosted Harness Runtime
 
@@ -127,7 +129,7 @@ To use the 297 free tools, use `https://weverlabs.com/mcp-free` as the URL. Run 
 
 ## Legacy endpoint
 
-`https://weverlabs.com/api/mcp` is the legacy Labs API endpoint. It serves the four free Labs computations plus a service-catalog discovery tool. Use the production endpoint above for the current 1254-tool server.
+`https://weverlabs.com/api/mcp` is the legacy Labs API endpoint. It serves the four free Labs computations plus a service-catalog discovery tool. Use the production endpoint above for the current 1258-tool server.
 
 ## Registry metadata
 
@@ -154,7 +156,7 @@ All three human pages explain the book in David's voice, show how the responses 
 
 ## Sports trip booking readiness
 
-The four sports tools remain `wever_sports-plan-trip`, `wever_sports-book-leg`, `wever_sports-trip-status` and `wever_sports-cancel-leg`, each **0.10 USDC** under the shared free allowance. Main discovery remains **1254 tools** and the separate free endpoint remains **297 tools**.
+The four sports tools remain `wever_sports-plan-trip`, `wever_sports-book-leg`, `wever_sports-trip-status` and `wever_sports-cancel-leg`, each **0.10 USDC** under the shared free allowance. Main discovery remains **1258 tools** and the separate free endpoint remains **297 tools**.
 
 Trip planning reuses Gametime and TickPick public ticket listings, matched to event name, date, venue and city. Listing minima stay separate from exact agent-supplied quotes. Humans approve each exact quote at [Sports trips](https://weverlabs.com/sports-trips/). Current execution records quote selection and withdrawal with signed receipts. Provider sandbox booking awaits provider account and API access. Status identifies quote-only operation and directs provider reservation cancellation to the provider. Read the [live contract](https://weverlabs.com/api/sports-trips-contract) and [provider research and David steps](https://github.com/CodeWever/wever-commerce-proof-build-week-2026/blob/main/docs/sports-trips-v2-provider-research.md).
 

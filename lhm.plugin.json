@@ -1,14 +1,14 @@
 {
   "identifier": "codewever-wever-labs-mcp-registry",
   "name": "Wever Labs MCP",
-  "version": "0.8.2-registry.138",
+  "version": "0.8.2-registry.139",
   "author": "Wever Labs",
   "authorUrl": "https://github.com/CodeWever",
   "category": "developer",
   "cloudEndpoint": "https://weverlabs.com/mcp",
   "homepage": "https://weverlabs.com",
   "icon": "https://weverlabs.com/icon-192.png",
-  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1254 main tools, including 1237 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 297 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
+  "description": "Hosted remote MCP server for agent workflow and commerce infrastructure with 1258 main tools, including 1237 production tools. Agent directory, seller ladder and one-proof claim for Router. Atlas compares asset stages and rights and lists disclosure gaps with source evidence from its current dataset. Router purchases use the signed quote total. Standard paid calls cost 0.10 USDC on Base mainnet via x402, with a shared allowance of 10 free calls per wallet per 30 days. The free endpoint at https://weverlabs.com/mcp-free provides 297 tools, including three anonymous self-help book reflections, not therapy or diagnosis. Signed goals, buyer gates and Base receipt verification are available through the Hosted Harness Runtime at https://weverlabs.com/harness-runtime/. Free job posting requires a wallet proof.",
   "tags": [
     "agents",
     "mcp",
@@ -227517,6 +227517,420 @@
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_router-quote",
+      "title": "Quote a Router purchase",
+      "description": "Get a free ten-minute quote. Select a Routable seller by route_id and key inputs by tool name. Review seller, data use, effect and total. Save quote_id and follow next_mcp for signed delivery.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "job": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 512
+          },
+          "budget_atomic": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "description": "Maximum total in millionths of USDC. Use \"0\" for zero price only."
+          },
+          "inputs": {
+            "type": "object",
+            "description": "Exact arguments keyed by tool name. Use an empty object to request input schemas."
+          },
+          "route_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "job_id": {
+            "type": "string",
+            "pattern": "^sj_[a-f0-9]{64}$"
+          },
+          "facts": {
+            "type": "object",
+            "maxProperties": 32,
+            "propertyNames": {
+              "pattern": "^[A-Za-z0-9_.-]{1,64}$"
+            }
+          },
+          "constraints": {
+            "type": "object",
+            "properties": {
+              "route_type": {
+                "type": "string",
+                "enum": [
+                  "external",
+                  "wever"
+                ]
+              },
+              "verification": {
+                "type": "string",
+                "enum": [
+                  "Wever Labs signed",
+                  "Wever signed",
+                  "schema verified",
+                  "shape checked"
+                ]
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "side_effect_consent": {
+            "type": "string",
+            "enum": [
+              "writes",
+              "money_moving"
+            ],
+            "description": "Only after approving that effect on this exact route."
+          },
+          "category": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "job",
+          "budget_atomic"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "wever_router-run",
+      "title": "Run a Router purchase",
+      "description": "Execute the exact quote once. Set X-Wever-Payer for the challenge, then sign in the buyer wallet and send Payment-Signature, even at zero. Price is the quoted total. On timeout use wever_router-recover with the original quote_id. Anonymous eligible calls have no signed receipt or credit.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "token": {
+            "type": "string",
+            "description": "Complete signed token from the quote."
+          },
+          "inputs": {
+            "type": "object",
+            "description": "Exact arguments keyed by tool name. Use an empty object to request input schemas."
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{8,128}$"
+          },
+          "anonymous": {
+            "type": "boolean",
+            "const": true
+          },
+          "permission_credential": {
+            "type": "object"
+          },
+          "downstream_consent": {
+            "type": "string",
+            "description": "Original buyer wallet personal_sign signature over the exact prepared UTF-8 message."
+          }
+        },
+        "required": [
+          "token",
+          "inputs",
+          "idempotency_key"
+        ],
+        "additionalProperties": false,
+        "if": {
+          "required": [
+            "anonymous"
+          ]
+        },
+        "then": {
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "permission_credential"
+                ]
+              },
+              {
+                "required": [
+                  "downstream_consent"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "wever_router-recover",
+      "title": "Recover or verify a Router delivery",
+      "description": "Free. Prepare with wallet and either the original quote_id or execution_id, then sign and submit the proof for the saved result and receipt. Use action verify with the unchanged report and receipt. Anonymous runs use anonymous_status with token and original key.",
+      "inputSchema": {
+        "type": "object",
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "wallet": {
+                "type": "string",
+                "pattern": "^0x[0-9a-fA-F]{40}$"
+              },
+              "quote_id": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9-]{36}$"
+              },
+              "execution_id": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9-]{36}$"
+              },
+              "prepare": {
+                "type": "boolean",
+                "const": true
+              }
+            },
+            "required": [
+              "wallet",
+              "prepare"
+            ],
+            "additionalProperties": false,
+            "oneOf": [
+              {
+                "required": [
+                  "quote_id"
+                ]
+              },
+              {
+                "required": [
+                  "execution_id"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "proof": {
+                "type": "object",
+                "properties": {
+                  "wallet": {
+                    "type": "string",
+                    "pattern": "^0x[0-9a-fA-F]{40}$"
+                  },
+                  "quote_id": {
+                    "type": "string",
+                    "pattern": "^[a-fA-F0-9-]{36}$"
+                  },
+                  "execution_id": {
+                    "type": "string",
+                    "pattern": "^[a-fA-F0-9-]{36}$"
+                  },
+                  "at": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "wallet",
+                  "at"
+                ],
+                "additionalProperties": false,
+                "oneOf": [
+                  {
+                    "required": [
+                      "quote_id"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "execution_id"
+                    ]
+                  }
+                ]
+              },
+              "signature": {
+                "type": "string",
+                "description": "Original buyer wallet personal_sign signature over the exact prepared UTF-8 message."
+              }
+            },
+            "required": [
+              "proof",
+              "signature"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "action": {
+                "type": "string",
+                "const": "verify"
+              },
+              "report": {
+                "type": "object"
+              },
+              "receipt": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "action",
+              "report",
+              "receipt"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "action": {
+                "type": "string",
+                "const": "anonymous_status"
+              },
+              "token": {
+                "type": "string",
+                "description": "Complete signed token from the quote."
+              },
+              "idempotency_key": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{8,128}$"
+              }
+            },
+            "required": [
+              "action",
+              "token",
+              "idempotency_key"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wever_router-ack",
+      "title": "Acknowledge a Router delivery",
+      "description": "Free. After recovery and verification, compare the received result digest locally. Only on a match prepare and sign the acknowledgement with the original buyer wallet. Submit proof and signature within 60 seconds to acknowledge delivery.",
+      "inputSchema": {
+        "type": "object",
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "wallet": {
+                "type": "string",
+                "pattern": "^0x[0-9a-fA-F]{40}$"
+              },
+              "quote_id": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9-]{36}$"
+              },
+              "execution_id": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9-]{36}$"
+              },
+              "result_digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "prepare": {
+                "type": "boolean",
+                "const": true
+              }
+            },
+            "required": [
+              "wallet",
+              "result_digest",
+              "prepare"
+            ],
+            "additionalProperties": false,
+            "oneOf": [
+              {
+                "required": [
+                  "quote_id"
+                ]
+              },
+              {
+                "required": [
+                  "execution_id"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "proof": {
+                "type": "object",
+                "properties": {
+                  "wallet": {
+                    "type": "string",
+                    "pattern": "^0x[0-9a-fA-F]{40}$"
+                  },
+                  "quote_id": {
+                    "type": "string",
+                    "pattern": "^[a-fA-F0-9-]{36}$"
+                  },
+                  "execution_id": {
+                    "type": "string",
+                    "pattern": "^[a-fA-F0-9-]{36}$"
+                  },
+                  "result_digest": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "at": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "wallet",
+                  "result_digest",
+                  "at"
+                ],
+                "additionalProperties": false,
+                "oneOf": [
+                  {
+                    "required": [
+                      "quote_id"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "execution_id"
+                    ]
+                  }
+                ]
+              },
+              "signature": {
+                "type": "string",
+                "description": "Original buyer wallet personal_sign signature over the exact prepared UTF-8 message."
+              }
+            },
+            "required": [
+              "proof",
+              "signature"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
         "openWorldHint": false
       }
     }
