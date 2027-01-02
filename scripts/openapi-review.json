@@ -1,5 +1,5 @@
 {
-  "source_commit": "2aba02d806afaef7feeaec2031e9671ff1d456f2",
+  "source_commit": "97d26d9c1fdb99f7bc617f12285f6a71169b1eaa",
   "paths": [
     "/api/accessibility-evidence-check",
     "/api/action-threshold-check",
@@ -876,6 +876,7 @@
     "/api/realty-title-check",
     "/api/realty-valuation-check",
     "/api/receipt-verify",
+    "/api/receiptnote-prepare",
     "/api/receiver-identity-check",
     "/api/recommendation-disclosure-check",
     "/api/recovery-readiness-check",
@@ -1172,5 +1173,5 @@
     "/api/winery-operator-record-check",
     "/api/winery-racking-record-check"
   ],
-  "sha256": "69086d4fcac5aa569f6b381b0df8d84f8db50dcc643106f6f50ec7d45340720d"
+  "sha256": "629321363ba30664cfc06b70cfe893c7f948274510c222abdd6dcee865141e2d"
 }
